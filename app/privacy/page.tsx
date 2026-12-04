@@ -19,6 +19,7 @@ export default function Privacy() {
         <li><strong>이메일 문의:</strong> 이용자가 문의 메일을 보내면 발신자 이메일 주소, 이름(서명한 경우), 메시지 본문과 첨부파일이 처리됩니다. 문의 답변과 데이터 오류 확인 목적으로만 사용합니다.</li>
         <li><strong>광고 관련 정보:</strong> Google AdSense가 광고를 게재할 때 쿠키와 유사 기술을 통해 브라우저 정보, 대략적인 위치, 광고 상호작용 기록이 처리될 수 있습니다. 자세한 내용은 5항에서 설명합니다.</li>
       </ul>
+      <p>이용자는 개인정보 처리에 동의하지 않을 권리가 있습니다. 광고 쿠키를 거부해도 데이터 열람 기능은 그대로 이용할 수 있으나, 맞춤광고는 표시되지 않습니다.</p>
     </section>
     <section>
       <h2>2. 개인정보의 처리 목적</h2>
@@ -67,7 +68,7 @@ export default function Privacy() {
         <caption>처리위탁 및 국외 이전</caption>
         <thead><tr><th scope="col">수탁자</th><th scope="col">이전 국가</th><th scope="col">이전 항목·목적</th></tr></thead>
         <tbody>
-          <tr><th scope="row">Google LLC (AdSense, Google Analytics 등 사용 시)</th><td>미국</td><td>접속·광고 관련 쿠키와 기기 정보, 광고 게재와 성과 측정</td></tr>
+          <tr><th scope="row">Google LLC (Google AdSense 광고)</th><td>미국</td><td>접속·광고 관련 쿠키와 기기 정보, 광고 게재와 성과 측정</td></tr>
           <tr><th scope="row">GitHub, Inc. (GitHub Pages 호스팅)</th><td>미국</td><td>웹 서버 접속 기록, 사이트 제공과 보안</td></tr>
         </tbody>
       </table>
