@@ -25,7 +25,6 @@ const populationKpis: KpiDatum[] = [
   { labelKey: "kpi.total", indicatorId: "population_total", value: latestPopulationObservation.value, unit: "person", referencePeriod: latestPopulationObservation.reference_period, change: null, quality: "VERIFIED", source: latestPopulationObservation.source_org },
   { labelKey: "kpi.change", indicatorId: "population_change", value: latestChange.absolute, unit: "person", referencePeriod: `${Number(latestPopulationObservation.reference_period) - 1}–${latestPopulationObservation.reference_period}`, change: null, quality: "VERIFIED", source: latestPopulationObservation.source_org },
   { labelKey: "kpi.changeRate", indicatorId: "population_change_percent", value: latestChange.percent, unit: "percent", referencePeriod: `${Number(latestPopulationObservation.reference_period) - 1}–${latestPopulationObservation.reference_period}`, change: null, quality: "VERIFIED", source: latestPopulationObservation.source_org },
-  { labelKey: "kpi.age65", indicatorId: "population_age_65_plus", value: null, unit: "percent", referencePeriod: null, change: null, quality: "PENDING", source: null },
 ];
 
 const sparklineValues = populationObservations.slice(-12).map((item) => item.value);

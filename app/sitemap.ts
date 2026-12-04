@@ -1,15 +1,42 @@
 import type { MetadataRoute } from "next";
+import { verifiedDataRecords } from "@/lib/data/verified-records";
+import { populationObservations } from "@/lib/data/population";
+import { explainers } from "@/lib/content/explainers";
 
 export const dynamic = "force-static";
 
+const origin = "https://indexworld.app";
+// Editorial pages are revised by hand; data pages follow the retrieval date of
+// their verified source record so crawlers see the real freshness of each value.
+const editorialRevision = new Date("2026-12-05T00:00:00+09:00");
+
+function retrievedAt(indicatorIds: string[]) {
+  const stamps = indicatorIds.map(id => {
+    const record = verifiedDataRecords.find(item => item.id === id);
+    const raw = record?.ingested_at ?? populationObservations[0].ingested_at;
+    const time = Date.parse(raw);
+    if (Number.isNaN(time)) throw new Error(`Unparsable retrieval date for ${id}`);
+    return time;
+  });
+  return new Date(Math.max(...stamps));
+}
+
 export default function sitemap(): MetadataRoute.Sitemap {
   if ((process.env.NEXT_PUBLIC_BASE_PATH ?? "") === "/preview") return [];
-  const lastModified = new Date("2026-10-07");
+  const latestData = retrievedAt([...verifiedDataRecords.map(record => record.id), "population_total"]);
   return [
-    { url: "https://indexworld.app/", lastModified, changeFrequency: "weekly", priority: 1 },
-    { url: "https://indexworld.app/about/", lastModified, changeFrequency: "monthly", priority: 0.5 },
-    { url: "https://indexworld.app/methodology/", lastModified, changeFrequency: "monthly", priority: 0.7 },
-    { url: "https://indexworld.app/privacy/", lastModified, changeFrequency: "yearly", priority: 0.3 },
-    { url: "https://indexworld.app/terms/", lastModified, changeFrequency: "yearly", priority: 0.3 },
+    { url: `${origin}/`, lastModified: latestData, changeFrequency: "weekly", priority: 1 },
+    { url: `${origin}/guides/`, lastModified: editorialRevision, changeFrequency: "monthly", priority: 0.8 },
+    ...explainers.map(explainer => ({
+      url: `${origin}/korea/${explainer.slug}/`,
+      lastModified: retrievedAt([explainer.indicatorId]),
+      changeFrequency: "monthly" as const,
+      priority: 0.8,
+    })),
+    { url: `${origin}/about/`, lastModified: editorialRevision, changeFrequency: "monthly", priority: 0.5 },
+    { url: `${origin}/methodology/`, lastModified: editorialRevision, changeFrequency: "monthly", priority: 0.6 },
+    { url: `${origin}/contact/`, lastModified: editorialRevision, changeFrequency: "monthly", priority: 0.5 },
+    { url: `${origin}/privacy/`, lastModified: editorialRevision, changeFrequency: "yearly", priority: 0.3 },
+    { url: `${origin}/terms/`, lastModified: editorialRevision, changeFrequency: "yearly", priority: 0.3 },
   ];
 }

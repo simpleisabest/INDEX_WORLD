@@ -7,6 +7,7 @@ import type { TranslationKey } from "@/lib/i18n/dictionaries/en";
 import { DiscoveryBlock } from "@/components/discovery-block";
 import type { ReactNode } from "react";
 import { latestPopulationObservation, populationObservations } from "@/lib/data/population";
+import { operator, operatorSummary } from "@/lib/site";
 
 const iconBasePath = process.env.NEXT_PUBLIC_BASE_PATH ?? "";
 
@@ -38,7 +39,7 @@ export function HeaderBlock() {
         <BrandLogo />
       </a>
       <nav className="header-nav" aria-label="주요 메뉴">
-        <label className="country-selector"><span>COUNTRY</span><select value="kr" aria-label="Country" onChange={()=>undefined}><option value="kr">{t("nav.korea")}</option><option disabled>INDEX JAPAN · SOON</option><option disabled>INDEX AMERICA · SOON</option><option disabled>GLOBAL · SOON</option></select></label>
+        <span className="country-selector" aria-label="Country"><span>COUNTRY</span><strong>{t("nav.korea")}</strong></span>
         <label className="language">
           <span className="sr-only">Language</span>
           <span aria-hidden="true">○</span>
@@ -115,9 +116,10 @@ export function ShareBlock() {
         <a className="footer-logo-link" href={`${iconBasePath}/`} aria-label="INDEX WORLD Home"><BrandLogo footer /></a>
         <div className="footer-center">
           <p>{t("footer.statement")}</p>
-          <nav aria-label="Footer"><a href={`${iconBasePath}/about/`}>About</a><a href={`${iconBasePath}/methodology/`}>Data & Methodology</a><a href={`${iconBasePath}/privacy/`}>Privacy</a><a href={`${iconBasePath}/terms/`}>Terms</a><a href="mailto:simpleisabest@gmail.com">{t("footer.advertising")} · simpleisabest@gmail.com</a></nav>
+          <nav aria-label="Footer"><a href={`${iconBasePath}/guides/`}>지표 해설</a><a href={`${iconBasePath}/about/`}>About</a><a href={`${iconBasePath}/methodology/`}>Data & Methodology</a><a href={`${iconBasePath}/privacy/`}>Privacy</a><a href={`${iconBasePath}/terms/`}>Terms</a><a href={`${iconBasePath}/contact/`}>Contact</a><a href={`mailto:${operator.email}`}>{t("footer.advertising")} · {operator.email}</a></nav>
+          <p className="footer-operator">{operatorSummary} · <a href={`tel:+82${operator.phone.replace(/-/g, "").slice(1)}`}>{operator.phone}</a></p>
         </div>
-        <span>V1.0 · VERIFIED DATA SPRINT</span>
+        <span>© 2026 BIZAITO · INDEX WORLD</span>
       </footer>
     </section>
   );
