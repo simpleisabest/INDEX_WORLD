@@ -6,7 +6,6 @@ import {
 } from "@/components/blocks";
 import { SearchBlock } from "@/components/search-block";
 import { KPIBlock } from "@/components/kpi-block";
-import { MapBlock } from "@/components/map-block";
 import { AdSlot } from "@/components/ad-slot";
 import { PopulationTimeSeriesBlock } from "@/components/population-timeseries-block";
 import { CompareBlock } from "@/components/compare-block";
@@ -17,7 +16,7 @@ import { QuestionDeck } from "@/components/question-deck";
 import { CategoryCatalog } from "@/components/category-catalog";
 import { IndicatorExplorer } from "@/components/indicator-explorer";
 import { DataSnapshot } from "@/components/data-snapshot";
-import { RankingFoundation } from "@/components/ranking-foundation";
+import { ExplainerIndex } from "@/components/explainer-index";
 import { latestPopulationObservation, populationObservations, populationSource } from "@/lib/data/population";
 
 const structuredData = [
@@ -36,13 +35,12 @@ export default function Home() {
       <CategoryCatalog />
       <AdSlot id="A" placement="after-search" format="responsive" />
       <DataSnapshot />
+      <ExplainerIndex />
       <IndicatorExplorer />
       <QuestionDeck />
       <KPIBlock />
-      <RankingFoundation />
       <CompareBlock />
       <PopulationTimeSeriesBlock />
-      <MapBlock />
       <AdSlot id="B" placement="after-map" format="responsive" />
       <PopularDataBlock />
       <AdSlot id="C" placement="before-related-data" format="adaptive-banner" />

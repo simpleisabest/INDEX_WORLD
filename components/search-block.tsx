@@ -5,6 +5,9 @@ import { searchDemandContract, discoveryHref, type DiscoveryTarget } from "@/lib
 import {populationObservations} from "@/lib/data/population";
 import { useLocale } from "@/components/locale-provider";
 import { categoryRegistry } from "@/lib/data/catalog";
+import { explainers } from "@/lib/content/explainers";
+
+const basePath = process.env.NEXT_PUBLIC_BASE_PATH ?? "";
 
 type SearchIntent = "REGION" | "INDICATOR" | "RANKING" | "COMPARE" | "QUESTION";
 
@@ -98,8 +101,7 @@ export function SearchBlock() {
           ))}
         </nav>
         <div className="search-topics" role="group" aria-label="Data topics">
-          {categoryRegistry.slice(0,5).map((category,index)=><a key={category.id} href={index===0?"#population-kpi":"#data-catalog"} className={`tone-${category.color}`}><span>{t(category.labelKey)}</span><small>{index===0?"LIVE":"SOURCE REVIEW"}</small></a>)}
-          <a href="#data-catalog" className="tone-orange"><span>{locale==="ko"?"물가":"Prices"}</span><small>SOURCE REVIEW</small></a>
+          {explainers.slice(0,6).map(category=><a key={category.slug} href={`${basePath}/korea/${category.slug}/`} className={`tone-${categoryRegistry.find(item=>item.id===category.category)?.color ?? "blue"}`}><span>{category.title.ko}</span><small>{locale==="ko"?"해설":"GUIDE"}</small></a>)}
         </div>
 
         {isOpen && (
@@ -118,9 +120,9 @@ export function SearchBlock() {
 
         <div className="search-status" id={statusId} aria-live="polite">
           {submittedQuery && suggestions.some(item=>item.label.toLocaleLowerCase(locale)===submittedQuery.toLocaleLowerCase(locale)) ? <p>{suggestions.filter(item=>item.label.toLocaleLowerCase(locale)===submittedQuery.toLocaleLowerCase(locale)).map(item=><a key={item.contentId} href={discoveryHref(item.contentId,populationObservations[0].reference_period,populationObservations.at(-1)!.reference_period,populationObservations.at(-2)!.reference_period)}>{item.label} ↗</a>)}</p> : submittedQuery ? (
-            <p><span>{t("search.pending")}</span> {t("search.pendingText", { query: submittedQuery })}</p>
+            <p><span>{t("search.pending")}</span> {locale==="ko"?`“${submittedQuery}”에 맞는 검증 지표를 찾지 못했습니다. 아래 해설 목록에서 지표를 선택해 주세요.`:`No verified indicator matches “${submittedQuery}”. Choose one from the guides below.`}</p>
           ) : (
-            <p><span>{t("search.contract")}</span> {t("search.contractText")}</p>
+            <p><span>{locale==="ko"?"VERIFIED · 18 지표":"VERIFIED · 18 INDICATORS"}</span> {locale==="ko"?"인구·주거·경제·고용·보건 지표를 지금 바로 검색할 수 있습니다. 추천 검색어를 누르거나 아래 해설에서 지표를 골라 보세요.":"Population, housing, economy, labour and health indicators are searchable now. Pick a suggestion or open an indicator guide below."}</p>
           )}
         </div>
       </div>
