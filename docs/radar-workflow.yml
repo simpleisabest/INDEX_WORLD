@@ -1,3 +1,9 @@
+# INSTALL: this file could not be pushed to .github/workflows/ because Pickle's GitHub App
+# lacks the `workflows` permission. To activate the daily radar, add it as
+# `.github/workflows/index-world-radar.yml` (GitHub web UI: Add file → Create new file),
+# or grant the App the workflows permission and push this file there.
+# Until then the collector still runs manually: node scripts/radar-collect.mjs
+
 name: INDEX WORLD Radar
 
 # Zero-cost daily collection of official World Bank WDI readings.
