@@ -116,7 +116,7 @@ export function ShareBlock() {
         <a className="footer-logo-link" href={`${iconBasePath}/`} aria-label="INDEX WORLD Home"><BrandLogo footer /></a>
         <div className="footer-center">
           <p>{t("footer.statement")}</p>
-          <nav aria-label="Footer"><a href={`${iconBasePath}/guides/`}>지표 해설</a><a href={`${iconBasePath}/about/`}>About</a><a href={`${iconBasePath}/methodology/`}>Data & Methodology</a><a href={`${iconBasePath}/privacy/`}>Privacy</a><a href={`${iconBasePath}/terms/`}>Terms</a><a href={`${iconBasePath}/contact/`}>Contact</a><a href={`mailto:${operator.email}`}>{t("footer.advertising")} · {operator.email}</a></nav>
+          <nav aria-label="Footer"><a href={`${iconBasePath}/guides/`}>지표 해설</a><a href={`${iconBasePath}/blog/`}>블로그</a><a href={`${iconBasePath}/about/`}>About</a><a href={`${iconBasePath}/methodology/`}>Data & Methodology</a><a href={`${iconBasePath}/privacy/`}>Privacy</a><a href={`${iconBasePath}/terms/`}>Terms</a><a href={`${iconBasePath}/contact/`}>Contact</a><a href={`mailto:${operator.email}`}>{t("footer.advertising")} · {operator.email}</a></nav>
           <p className="footer-operator">{operatorSummary} · <a href={`tel:+82${operator.phone.replace(/-/g, "").slice(1)}`}>{operator.phone}</a></p>
         </div>
         <span>© 2026 BIZAITO · INDEX WORLD</span>
