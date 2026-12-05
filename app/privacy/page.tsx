@@ -87,7 +87,7 @@ export default function Privacy() {
       <p>개인정보 처리와 관련한 문의, 열람·정정·삭제 요구, 불만 처리는 아래로 연락해 주십시오.</p>
       <ul>
         <li>개인정보 보호책임자: {operator.representative}</li>
-        <li>상호: {operator.company} · 사업자등록번호 {operator.businessNumber}</li>
+        <li>상호: {operator.company} · 사업자등록번호 {operator.businessNumber} · 통신판매업 신고번호 {operator.mailOrderNumber}</li>
         <li>이메일: <a href={`mailto:${operator.email}`}>{operator.email}</a></li>
         <li>전화: {operator.phone}</li>
       </ul>
