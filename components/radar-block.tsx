@@ -38,7 +38,7 @@ export function RadarBlock() {
     const options: Intl.NumberFormatOptions = entry.unit === "usd" || entry.unit === "usd_per_person"
       ? { notation: "compact", maximumFractionDigits: 2 }
       : { maximumFractionDigits: entry.decimals };
-    const noSpace = unit === "%" || (isKo && unit === "세");
+    const noSpace = unit === "%" || (isKo && ["세", "명", "건"].includes(unit));
     return `${format.number(value, options)}${noSpace ? "" : " "}${unit}`;
   };
   const formatDelta = (entry: RadarEntry) => entry.change_percent === null
@@ -143,6 +143,7 @@ export function RadarBlock() {
             </p>
           </div>
 
+          <div className="radar-side">
           <aside className="radar-feed" aria-labelledby="radar-feed-heading">
             <h3 id="radar-feed-heading">{snapshot.changes.length ? t("radar.feedHeading") : t("radar.feedLatest")}</h3>
             <p>{snapshot.changes.length ? t("radar.feedDescription") : t("radar.feedLatestDescription")}</p>
@@ -161,6 +162,16 @@ export function RadarBlock() {
               {t("radar.sourceLine")} ↗
             </a>
           </aside>
+          <aside className="radar-legend" aria-labelledby="radar-legend-heading">
+            <h3 id="radar-legend-heading">{t("radar.legendHeading")}</h3>
+            <ul>
+              <li><span>{t("radar.feedObservation")}</span>{t("radar.legendObservation")}</li>
+              <li><span>{t("radar.feedRevision")}</span>{t("radar.legendRevision")}</li>
+              <li><span>{t("radar.feedRemoved")}</span>{t("radar.legendRemoved")}</li>
+              <li><span>{t("radar.feedRelease")}</span>{t("radar.legendRelease")}</li>
+            </ul>
+          </aside>
+          </div>
         </div>
       </div>
     </section>

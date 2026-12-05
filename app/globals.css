@@ -844,6 +844,12 @@ body { background:#f3f4f0; }
 .cat-infrastructure { background:var(--orange); } .cat-energy { background:#2f7b52; }
 .radar-note { margin:12px 0 0; color:var(--muted); font-size:9px; line-height:1.65; }
 .radar-note a { color:var(--blue); text-decoration:underline; text-underline-offset:2px; }
+.radar-side { display:grid; gap:12px; align-content:start; }
+.radar-legend { padding:16px 18px; border:1px solid #d9dbd3; border-radius:14px; background:#fff; }
+.radar-legend h3 { margin:0 0 9px; font-size:11px; letter-spacing:-.01em; }
+.radar-legend ul { display:grid; gap:7px; margin:0; padding:0; list-style:none; }
+.radar-legend li { display:grid; grid-template-columns:auto minmax(0,1fr); gap:8px; align-items:baseline; color:var(--muted); font-size:9px; line-height:1.5; }
+.radar-legend li span { padding:2px 5px; border-radius:3px; background:#eef1e7; color:var(--ink); font-size:7px; font-weight:700; letter-spacing:.04em; white-space:nowrap; }
 .radar-feed { padding:18px 18px 16px; border-radius:14px; background:#14231d; color:#fff; }
 .radar-feed h3 { margin:0 0 6px; font-size:13px; letter-spacing:-.01em; }
 .radar-feed > p { margin:0 0 12px; color:#a6b8ad; font-size:9px; line-height:1.6; }
@@ -855,5 +861,5 @@ body { background:#f3f4f0; }
 .radar-feed li small { color:#a6b8ad; font-size:8px; font-variant-numeric:tabular-nums; }
 .radar-feed-empty { margin:0; padding:12px; border:1px dashed #ffffff33; border-radius:8px; color:#c4d0c8; font-size:10px; }
 .radar-feed-source { display:block; margin-top:12px; color:var(--lime); font-size:8px; font-weight:700; letter-spacing:.06em; }
-@media(max-width:960px){ .radar-heading{flex-direction:column;gap:14px} .radar-status{width:100%} .radar-body{grid-template-columns:1fr} }
-@media(max-width:760px){ .radar-table-wrap{overflow-x:auto; padding:2px 12px 10px} .radar-table{min-width:600px} .radar-section{padding:40px 0 44px} }
+@media(max-width:960px){ .radar-heading{flex-direction:column;gap:14px} .radar-status{width:100%} .radar-body{grid-template-columns:1fr} .radar-side{grid-template-columns:1fr 1fr} }
+@media(max-width:760px){ .radar-table-wrap{overflow-x:auto; padding:2px 12px 10px} .radar-table{min-width:600px} .radar-section{padding:40px 0 44px} .radar-side{grid-template-columns:1fr} }
