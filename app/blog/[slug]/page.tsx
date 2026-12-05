@@ -1,0 +1,211 @@
+import type { Metadata } from "next";
+import { notFound } from "next/navigation";
+import { BlogShell } from "@/components/blog-shell";
+import {
+  articleJsonLd,
+  blogChrome,
+  blogDisclaimer,
+  blogPost,
+  blogPosts,
+  breadcrumbJsonLd,
+  faqJsonLd,
+  postPath,
+  relatedPosts,
+  type BlogBlock,
+} from "@/lib/content/blog";
+
+const basePath = process.env.NEXT_PUBLIC_BASE_PATH ?? "";
+
+type PageProps = { params: Promise<{ slug: string }> };
+
+export const dynamicParams = false;
+
+export function generateStaticParams() {
+  return blogPosts.map((post) => ({ slug: post.slug }));
+}
+
+export async function generateMetadata({ params }: PageProps): Promise<Metadata> {
+  const { slug } = await params;
+  const post = blogPost(slug);
+  if (!post) return {};
+  return {
+    title: `${post.title} | INDEX WORLD`,
+    description: post.description,
+    keywords: post.keywords,
+    alternates: { canonical: postPath(post.slug) },
+    openGraph: {
+      type: "article",
+      title: post.title,
+      description: post.description,
+      url: postPath(post.slug),
+      siteName: "INDEX WORLD",
+      locale: "ko_KR",
+      publishedTime: `${post.publishedAt}T09:00:00+09:00`,
+      modifiedTime: `${post.revisedAt}T09:00:00+09:00`,
+    },
+  };
+}
+
+function readableDate(date: string) {
+  return date.replaceAll("-", ".");
+}
+
+function Block({ block }: { block: BlogBlock }) {
+  switch (block.type) {
+    case "p":
+      return <p>{block.text}</p>;
+    case "h3":
+      return <h3>{block.text}</h3>;
+    case "list":
+      return (
+        <ul>
+          {block.items.map((item) => (
+            <li key={item}>{item}</li>
+          ))}
+        </ul>
+      );
+    case "steps":
+      return (
+        <ol>
+          {block.items.map((item) => (
+            <li key={item}>{item}</li>
+          ))}
+        </ol>
+      );
+    case "note":
+      return (
+        <div className="blog-note">
+          <strong>{block.title}</strong>
+          <p>{block.text}</p>
+        </div>
+      );
+    case "table":
+      return (
+        <table>
+          <caption>{block.caption}</caption>
+          <thead>
+            <tr>
+              {block.head.map((cell) => (
+                <th key={cell} scope="col">
+                  {cell}
+                </th>
+              ))}
+            </tr>
+          </thead>
+          <tbody>
+            {block.rows.map((row) => (
+              <tr key={row.join("|")}>
+                {row.map((cell, index) => (index === 0 ? <th key={cell} scope="row">{cell}</th> : <td key={`${cell}-${index}`}>{cell}</td>))}
+              </tr>
+            ))}
+          </tbody>
+        </table>
+      );
+  }
+}
+
+export default async function BlogPostPage({ params }: PageProps) {
+  const { slug } = await params;
+  const post = blogPost(slug);
+  if (!post) notFound();
+  const related = relatedPosts(post);
+  const faq = faqJsonLd(post);
+
+  return (
+    <BlogShell>
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(articleJsonLd(post)).replace(/</g, "\\u003c") }} />
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(breadcrumbJsonLd(post)).replace(/</g, "\\u003c") }} />
+      {faq ? <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(faq).replace(/</g, "\\u003c") }} /> : null}
+
+      <article className="policy-content shell blog-article">
+        <p className="policy-eyebrow">{post.category}</p>
+        <h1>{post.title}</h1>
+        <p className="policy-summary">{post.description}</p>
+        <p className="blog-meta">
+          <time dateTime={post.publishedAt}>{readableDate(post.publishedAt)}</time>
+          <span>
+            {post.readingMinutes}
+            {blogChrome.minutesLabel}
+          </span>
+          <span>{blogChrome.updatedLabel} {readableDate(post.revisedAt)}</span>
+        </p>
+
+        <section className="blog-summary-block" aria-labelledby="blog-summary-title">
+          <h2 id="blog-summary-title">{blogChrome.summaryTitle}</h2>
+          <ul>
+            {post.summary.map((line) => (
+              <li key={line}>{line}</li>
+            ))}
+          </ul>
+        </section>
+
+        <nav className="blog-toc" aria-labelledby="blog-toc-title">
+          <strong id="blog-toc-title">{blogChrome.tocTitle}</strong>
+          <ol>
+            {post.sections.map((section) => (
+              <li key={section.id}>
+                <a href={`#${section.id}`}>{section.heading}</a>
+              </li>
+            ))}
+          </ol>
+        </nav>
+
+        <div className="blog-body">
+          {post.sections.map((section) => (
+            <section key={section.id} id={section.id}>
+              <h2>{section.heading}</h2>
+              {section.blocks.map((block) => (
+                <Block key={`${block.type}:${"text" in block ? block.text.slice(0, 24) : "items" in block ? block.items[0].slice(0, 24) : block.caption}`} block={block} />
+              ))}
+            </section>
+          ))}
+        </div>
+
+        <section className="blog-faq" aria-labelledby="blog-faq-title">
+          <h2 id="blog-faq-title">{blogChrome.faqTitle}</h2>
+          {post.faq.map((entry) => (
+            <details key={entry.q}>
+              <summary>{entry.q}</summary>
+              <p>{entry.a}</p>
+            </details>
+          ))}
+        </section>
+
+        <section aria-labelledby="blog-sources-title">
+          <h2 id="blog-sources-title">{blogChrome.sourcesTitle}</h2>
+          <ul>
+            {post.sources.map((source) => (
+              <li key={source.url}>
+                <a href={source.url} target="_blank" rel="noopener noreferrer">
+                  {source.publisher} — {source.title}
+                </a>
+              </li>
+            ))}
+          </ul>
+        </section>
+
+        <p className="blog-disclaimer">{blogDisclaimer}</p>
+
+        <section className="blog-related" aria-labelledby="blog-related-title">
+          <h2 id="blog-related-title">{blogChrome.relatedTitle}</h2>
+          <ul>
+            {related.map((item) => (
+              <li key={item.slug}>
+                <a href={`${basePath}${postPath(item.slug)}`}>{item.title}</a>
+              </li>
+            ))}
+          </ul>
+          <p className="blog-cta">
+            <strong>{blogChrome.ctaTitle}</strong>
+            {blogChrome.ctaBody}
+            <span>
+              <a href={`${basePath}${blogChrome.guidesHref}`}>지표 해설</a>
+              <a href={`${basePath}${blogChrome.methodologyHref}`}>데이터 방법론</a>
+              <a href={`${basePath}${blogChrome.blogHref}`}>{blogChrome.backToBlog}</a>
+            </span>
+          </p>
+        </section>
+      </article>
+    </BlogShell>
+  );
+}
