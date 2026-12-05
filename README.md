@@ -19,6 +19,10 @@ Open `http://localhost:3000`. Production validation is available through `npm ru
 
 The `main` branch deploys GitHub Pages at https://indexworld.app/. `npm run build:pages` exports Production at the root and a separate Preview at `/preview/` (`INDEX_PREVIEW=true`). Each has independent assets and manifest scope. Both remain noindex with robots disallow. Share, QR, CSV, citation, and embed original links use the official HTTPS root. The artifact includes the custom-domain CNAME.
 
+## V1.0 Radar — daily official open data
+
+[Radar source, licence and contracts](docs/data-sources/radar.md): 18 World Bank WDI indicators × World/Korea, collected daily at 06:00 KST by `.github/workflows/index-world-radar.yml` from the unauthenticated World Bank API (CC BY 4.0), with licence and response-shape gates, change detection and stale carry-over. Radar readings are shown separately from verified publications and never feed comparisons, rankings or exports.
+
 ## Population UX and regional verification
 
 See [national Population UX](docs/data-sources/population-ux.md) and [V0.6 verification](docs/data-sources/v0.6-verification.md). Region Map/Ranking remain blocked; national period selection, calculated annual change, citations, and CSV downloads use only the preserved World Bank snapshot.
