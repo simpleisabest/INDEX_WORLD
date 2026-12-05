@@ -1,6 +1,7 @@
 import type { Metadata, Viewport } from "next";
 import "./globals.css";
 import { LocaleProvider } from "@/components/locale-provider";
+import { PixelTracker } from "@/components/pixel/pixel-tracker";
 
 const basePath = process.env.NEXT_PUBLIC_BASE_PATH ?? "";
 const isPreview = basePath === "/preview";
@@ -45,7 +46,7 @@ export default function RootLayout({ children }: Readonly<{ children: React.Reac
   return (
     <html lang="ko">
       <head>{!isPreview && <script async src={`https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=${adsenseClient}`} crossOrigin="anonymous" />}</head>
-      <body><LocaleProvider>{children}</LocaleProvider></body>
+      <body><LocaleProvider>{children}</LocaleProvider><PixelTracker /></body>
     </html>
   );
 }
