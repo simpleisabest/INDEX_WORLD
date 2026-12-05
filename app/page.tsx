@@ -18,6 +18,7 @@ import { IndicatorExplorer } from "@/components/indicator-explorer";
 import { DataSnapshot } from "@/components/data-snapshot";
 import { RadarBlock } from "@/components/radar-block";
 import { ExplainerIndex } from "@/components/explainer-index";
+import { PartnerCta } from "@/components/partner-cta";
 import { latestPopulationObservation, populationObservations, populationSource } from "@/lib/data/population";
 
 const structuredData = [
@@ -48,6 +49,7 @@ export default function Home() {
       <PopularDataBlock />
       <AdSlot id="C" placement="before-related-data" format="adaptive-banner" />
       <DiscoveryBlock />
+      <PartnerCta />
       <ShareBlock />
     </main>
   );
