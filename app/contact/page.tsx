@@ -19,8 +19,8 @@ export default function Contact() {
   return <PolicyPage eyebrow="CONTACT · 문의" title="문의하기" summary="INDEX WORLD는 공식 출처의 데이터를 검증해 공개합니다. 데이터 오류 제보와 정정 요청을 가장 중요하게 처리하며, 어떤 문의든 확인 후 회신합니다." updated="2026-12-05">
     <section>
       <h2>이메일 문의</h2>
-      <p>모든 문의는 <a href={`mailto:${operator.email}`}>{operator.email}</a>로 받습니다. 제목에 문의 유형을 적어 주시면 더 빠르게 담당을 확인할 수 있습니다. 예: <code>[데이터 오류] 아파트 매매가격지수 2026-09</code>.</p>
-      <p>전화 문의: {operator.phone} (평일 10:00–18:00, 통화가 어려운 경우 이메일을 남겨 주시면 순서대로 회신합니다.)</p>
+      <p>모든 문의는 <a href={`mailto:${operator.email}`}>{operator.email}</a> 또는 <a href="https://pf.kakao.com/_TxhpeX" target="_blank" rel="noopener noreferrer">카카오톡 채널</a>로 받습니다. 제목에 문의 유형을 적어 주시면 더 빠르게 담당을 확인할 수 있습니다. 예: <code>[데이터 오류] 아파트 매매가격지수 2026-09</code>.</p>
+      <p>고객 문의는 이메일과 카카오톡 채널로만 운영합니다. 사업자 정보에 표기된 전화번호 {operator.phone}은(는) 법정 고지용이며, 문의 창구로 사용하지 않습니다.</p>
     </section>
     <section>
       <h2>문의 유형과 준비할 정보</h2>
@@ -44,7 +44,8 @@ export default function Contact() {
         <li>대표: {operator.representative}</li>
         <li>사업자등록번호: {operator.businessNumber}</li>
         <li>통신판매업 신고번호: {operator.mailOrderNumber}</li>
-        <li>이메일: <a href={`mailto:${operator.email}`}>{operator.email}</a> · 전화: {operator.phone}</li>
+        <li>이메일: <a href={`mailto:${operator.email}`}>{operator.email}</a> · 카카오톡 채널: <a href="https://pf.kakao.com/_TxhpeX" target="_blank" rel="noopener noreferrer">pf.kakao.com/_TxhpeX</a></li>
+        <li>전화(법정 고지): {operator.phone}</li>
       </ul>
       <p>사업장 방문 상담은 운영하지 않습니다. 우편물이 필요한 경우 위 이메일로 먼저 연락해 주시면 수령 주소를 안내합니다.</p>
     </section>

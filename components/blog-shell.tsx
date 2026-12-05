@@ -1,3 +1,4 @@
+import { FamilyGrid } from "@/components/family-grid";
 import Image from "next/image";
 import type { ReactNode } from "react";
 import { operator, operatorSummary } from "@/lib/site";
@@ -23,6 +24,7 @@ export function BlogShell({ children }: { children: ReactNode }) {
         </nav>
       </header>
       {children}
+      <FamilyGrid current="index-world" />
       <footer className="policy-footer shell">
         <div>
           <a href={`${basePath}/`}>← INDEX WORLD</a>
@@ -30,7 +32,7 @@ export function BlogShell({ children }: { children: ReactNode }) {
         </div>
         <div className="policy-contact-links">
           <a href={`mailto:${operator.email}`}>{operator.email}</a>
-          <a href={`tel:+82${operator.phone.replace(/-/g, "").slice(1)}`}>{operator.phone}</a>
+          <span className="policy-contact-phone">{operator.phone}</span>
         </div>
       </footer>
     </main>
