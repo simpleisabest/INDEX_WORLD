@@ -61,4 +61,5 @@ const ja: Partial<Record<TranslationKey,string>> = {"hero.line1":"世界を","he
   "discovery.searchPlaceholder":"韓国の最新人口、人口の長期推移…",
   "question.latest":"韓国の人口は現在何人？","question.decade":"10年前からどれだけ変化した？","question.compare":"2024年と2025年を比べると？","question.history":"1960年以降どう変化した？",
   "catalog.populationHousehold":"人口・世帯","catalog.realEstateHousing":"不動産・住宅","catalog.economyIncome":"経済・所得","catalog.jobsEmployment":"仕事・雇用","catalog.businessStartup":"企業・起業","catalog.financeAssets":"金融・資産","catalog.education":"教育","catalog.healthMedical":"健康・医療","catalog.societyLife":"社会・生活","catalog.transportVehicles":"交通・自動車","catalog.environmentEnergy":"環境・エネルギー","catalog.countryWorld":"国・世界",
+  "partners.eyebrow":"同じチームが運営する有料サービス","partners.title":"無料ツールだけでは足りないとき","partners.body":"3つとも、このサイトと同じ運営者が直接運営しています。登録前に各サイトで提供内容と料金をご確認ください。","partners.bizaitoTagline":"AIショップ・電子書籍・すぐ使える自動化","partners.bizaitoCta":"BIZAITOストアを見る","partners.dbtalkTagline":"7業種の適法なファネルと顧客データ自動化","partners.dbtalkCta":"dbtalkを見る","partners.backlinkTagline":"グローバルSEOの被リンクと持続的な検索露出","partners.backlinkCta":"BACKLINK-SIGNALを見る",
 }; export default ja;

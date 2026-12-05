@@ -116,4 +116,5 @@ const ko: Partial<Record<TranslationKey,string>> = {
   "radar.category.infrastructure":"인프라",
   "radar.category.energy":"에너지",
   "catalog.populationHousehold":"인구·가구","catalog.realEstateHousing":"부동산·주거","catalog.economyIncome":"경제·소득","catalog.jobsEmployment":"일자리·고용","catalog.businessStartup":"사업·창업","catalog.financeAssets":"금융·자산","catalog.education":"교육","catalog.healthMedical":"건강·의료","catalog.societyLife":"사회·생활","catalog.transportVehicles":"교통·자동차","catalog.environmentEnergy":"환경·에너지","catalog.countryWorld":"국가·세계",
+  "partners.eyebrow":"같은 팀이 운영하는 유료 서비스","partners.title":"무료 도구로는 부족할 때","partners.body":"세 서비스 모두 이 사이트와 같은 운영자가 직접 운영합니다. 가입 전에 각 사이트에서 제공 범위와 가격을 먼저 확인하세요.","partners.bizaitoTagline":"AI 쇼핑몰·전자책·바로 쓰는 자동화","partners.bizaitoCta":"BIZAITO 스토어 보기","partners.dbtalkTagline":"7대 업종 합법 퍼널·고객 DB 자동화","partners.dbtalkCta":"dbtalk 살펴보기","partners.backlinkTagline":"글로벌 SEO 백링크·지속 노출 자산","partners.backlinkCta":"BACKLINK-SIGNAL 살펴보기",
 }; export default ko;

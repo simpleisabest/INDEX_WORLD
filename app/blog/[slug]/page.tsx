@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import { notFound } from "next/navigation";
 import { BlogShell } from "@/components/blog-shell";
+import { PartnerCtaKo } from "@/components/partner-cta-ko";
 import {
   articleJsonLd,
   blogChrome,
@@ -205,6 +206,7 @@ export default async function BlogPostPage({ params }: PageProps) {
             </span>
           </p>
         </section>
+        <PartnerCtaKo />
       </article>
     </BlogShell>
   );

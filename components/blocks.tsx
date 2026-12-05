@@ -3,9 +3,7 @@
 import Image from "next/image";
 import { useLocale } from "@/components/locale-provider";
 import { localeNames, locales, type Locale } from "@/lib/i18n/config";
-import type { TranslationKey } from "@/lib/i18n/dictionaries/en";
 import { DiscoveryBlock } from "@/components/discovery-block";
-import type { ReactNode } from "react";
 import { latestPopulationObservation, populationObservations } from "@/lib/data/population";
 import { operator, operatorSummary } from "@/lib/site";
 
@@ -24,12 +22,6 @@ function BrandLogo({ footer = false }: { footer?: boolean }) {
     />
   );
 }
-
-const categories = [
-  { number: "01", id: "population", title: "category.population", note: "category.populationNote", icon: "◎" },
-  { number: "02", id: "household", title: "category.household", note: "category.householdNote", icon: "◇" },
-  { number: "03", id: "housing", title: "category.housing", note: "category.housingNote", icon: "□" },
-] as const;
 
 export function HeaderBlock() {
   const { locale, setLocale, isLoading, t } = useLocale();
@@ -77,25 +69,6 @@ export function HeroBlock() {
   );
 }
 
-export function DataCategoryBlock() {
-  const { t } = useLocale();
-  return (
-    <section className="section shell" aria-labelledby="category-heading">
-      <SectionTitle kicker={t("category.kicker")} title={t("category.heading")} id="category-heading" />
-      <div className="category-grid">
-        {categories.map((item) => (
-          <article className="category-card" key={item.id}>
-            <div className="card-top"><span>{item.number}</span><b aria-hidden="true">{item.icon}</b></div>
-            <p>{item.id.toUpperCase()}</p>
-            <h3>{t(item.title as TranslationKey)}</h3>
-            <div className="card-bottom"><span>{t(item.note as TranslationKey)}</span><b aria-hidden="true">↗</b></div>
-          </article>
-        ))}
-      </div>
-    </section>
-  );
-}
-
 export function PopularDataBlock() { return <DiscoveryBlock popular />; }
 
 export function ShareBlock() {
@@ -122,14 +95,5 @@ export function ShareBlock() {
         <span>© 2026 BIZAITO · INDEX WORLD</span>
       </footer>
     </section>
-  );
-}
-
-function SectionTitle({ kicker, title, id, side, action }: { kicker: string; title: string; id: string; side?: string; action?: ReactNode }) {
-  return (
-    <div className="section-title">
-      <div><p>{kicker}</p><h2 id={id}>{title}</h2></div>
-      {(side || action) && <div className="section-title-side">{side && <span>{side}</span>}{action}</div>}
-    </div>
   );
 }

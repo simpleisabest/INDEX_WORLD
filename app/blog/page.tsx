@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import { BlogShell } from "@/components/blog-shell";
 import { blogChrome, blogDisclaimer, blogIndexJsonLd, postPath, sortedPosts } from "@/lib/content/blog";
+import { PartnerCtaKo } from "@/components/partner-cta-ko";
 
 const basePath = process.env.NEXT_PUBLIC_BASE_PATH ?? "";
 
@@ -70,6 +71,7 @@ export default function BlogIndexPage() {
 
         <p className="blog-disclaimer">{blogDisclaimer}</p>
         <p className="policy-updated">{blogChrome.updatedLabel} · 2026-12-05</p>
+        <PartnerCtaKo />
       </article>
     </BlogShell>
   );

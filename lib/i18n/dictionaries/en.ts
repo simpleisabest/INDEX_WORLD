@@ -119,6 +119,7 @@ const en = {
   "radar.category.infrastructure":"INFRA",
   "radar.category.energy":"ENERGY",
   "catalog.populationHousehold":"Population & households","catalog.realEstateHousing":"Real estate & housing","catalog.economyIncome":"Economy & income","catalog.jobsEmployment":"Jobs & employment","catalog.businessStartup":"Business & startups","catalog.financeAssets":"Finance & assets","catalog.education":"Education","catalog.healthMedical":"Health & medical","catalog.societyLife":"Society & life","catalog.transportVehicles":"Transport & vehicles","catalog.environmentEnergy":"Environment & energy","catalog.countryWorld":"Countries & world",
+  "partners.eyebrow":"PAID SERVICES FROM THE SAME TEAM","partners.title":"When a free tool is not enough","partners.body":"These three paid services are run by the same operator as this site. Check what each one covers and what it costs before you sign up.","partners.bizaitoTagline":"AI shop, e-books and ready-to-use automation","partners.bizaitoCta":"Open the BIZAITO store","partners.dbtalkTagline":"Compliant sales funnels and customer database automation for seven industries","partners.dbtalkCta":"Explore dbtalk","partners.backlinkTagline":"Global SEO backlinks and lasting search visibility","partners.backlinkCta":"Explore BACKLINK-SIGNAL",
 } as const;
 export default en;
 export type TranslationKey = keyof typeof en;
