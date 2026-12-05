@@ -83,7 +83,7 @@ const en = {
   "radar.kicker":"INDEX WORLD RADAR",
   "radar.heading":"The world, moving now",
   "radar.description":"Economy, technology, population and infrastructure readings the world publishes every year, collected automatically from the World Bank's open API. Every row keeps its own reference year, so nothing looks newer than it is.",
-  "radar.collected":"Last automatic collection",
+  "radar.collected":"Last collection",
   "radar.release":"Latest source release",
   "radar.indicators":"Indicators",
   "radar.series":"{n} series · World + Korea",

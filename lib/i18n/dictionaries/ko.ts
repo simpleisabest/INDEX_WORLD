@@ -80,7 +80,7 @@ const ko: Partial<Record<TranslationKey,string>> = {
   "radar.kicker":"INDEX WORLD RADAR",
   "radar.heading":"지금 움직이는 세계 지표",
   "radar.description":"세계은행 공개 API에서 경제·기술·인구·인프라 지표를 매일 자동으로 수집합니다. 모든 행은 각자의 기준연도를 그대로 표시해, 실제보다 최신으로 보이는 일이 없도록 합니다.",
-  "radar.collected":"마지막 자동 수집",
+  "radar.collected":"마지막 수집",
   "radar.release":"최신 원자료 릴리스",
   "radar.indicators":"수집 지표",
   "radar.series":"{n}개 시계열 · 세계+한국",
