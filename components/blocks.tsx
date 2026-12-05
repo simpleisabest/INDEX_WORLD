@@ -2,6 +2,7 @@
 
 import Image from "next/image";
 import { useLocale } from "@/components/locale-provider";
+import { FamilyGrid } from "@/components/family-grid";
 import { localeNames, locales, type Locale } from "@/lib/i18n/config";
 import { DiscoveryBlock } from "@/components/discovery-block";
 import { latestPopulationObservation, populationObservations } from "@/lib/data/population";
@@ -74,6 +75,7 @@ export function PopularDataBlock() { return <DiscoveryBlock popular />; }
 export function ShareBlock() {
   const { t } = useLocale();
   return (
+    <>
     <section className="share-section">
       <div className="shell share-grid">
         <div>
@@ -85,15 +87,17 @@ export function ShareBlock() {
           <a className="export-jump" href="#population-timeseries">{t("export.menu")} ↗</a>
         </div>
       </div>
+      </section>
+      <FamilyGrid current="index-world" />
       <footer className="shell footer">
         <a className="footer-logo-link" href={`${iconBasePath}/`} aria-label="INDEX WORLD Home"><BrandLogo footer /></a>
         <div className="footer-center">
           <p>{t("footer.statement")}</p>
           <nav aria-label="Footer"><a href={`${iconBasePath}/guides/`}>지표 해설</a><a href={`${iconBasePath}/blog/`}>블로그</a><a href={`${iconBasePath}/about/`}>About</a><a href={`${iconBasePath}/methodology/`}>Data & Methodology</a><a href={`${iconBasePath}/privacy/`}>Privacy</a><a href={`${iconBasePath}/terms/`}>Terms</a><a href={`${iconBasePath}/contact/`}>Contact</a><a href={`mailto:${operator.email}`}>{t("footer.advertising")} · {operator.email}</a></nav>
-          <p className="footer-operator">{operatorSummary} · <a href={`tel:+82${operator.phone.replace(/-/g, "").slice(1)}`}>{operator.phone}</a></p>
+          <p className="footer-operator">{operatorSummary} · {operator.phone}</p>
         </div>
         <span>© 2026 BIZAITO · INDEX WORLD</span>
       </footer>
-    </section>
+    </>
   );
 }
