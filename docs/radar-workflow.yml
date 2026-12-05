@@ -39,6 +39,8 @@ jobs:
         run: npm ci
 
       - name: Collect official readings
+        env:
+          RADAR_SCHEDULE_ACTIVE: "true"
         run: node scripts/radar-collect.mjs
 
       - name: Validate radar contracts

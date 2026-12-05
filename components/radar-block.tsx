@@ -95,7 +95,7 @@ export function RadarBlock() {
             </div>
             <div>
               <dt>{t("radar.next")}</dt>
-              <dd>{t("radar.nextValue")}</dd>
+              <dd>{snapshot.schedule.active ? t("radar.nextValue") : t("radar.nextManual")}</dd>
             </div>
           </dl>
         </div>

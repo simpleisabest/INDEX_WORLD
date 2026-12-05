@@ -50,6 +50,7 @@ export type RadarSnapshot = {
   source: typeof radarSource;
   licence_check: { checked_at: string; url: string; evidence_sha256: string };
   status: "live" | "partial";
+  schedule: { cadence: "daily"; time_kst: string; active: boolean };
   entries: RadarEntry[];
   changes: RadarChange[];
   failures: { entry_id: string; reason: string }[];
@@ -243,6 +244,8 @@ export function validateRadarSnapshot(snapshot: RadarSnapshot): true {
   if (!ISO_DATE.test(snapshot.licence_check?.checked_at.slice(0, 10)) || !snapshot.licence_check?.evidence_sha256) throw new Error("radar: licence evidence missing");
   if (!snapshot.entries.length) throw new Error("radar: empty snapshot");
   if (snapshot.status !== "live" && snapshot.status !== "partial") throw new Error("radar: invalid status");
+  // Older snapshots predate the schedule block; when present it must be exact.
+  if (snapshot.schedule !== undefined && (snapshot.schedule.cadence !== "daily" || !/^([01]\d|2[0-3]):[0-5]\d$/.test(snapshot.schedule.time_kst ?? "") || typeof snapshot.schedule.active !== "boolean")) throw new Error("radar: schedule invalid");
   const ids = new Set<string>();
   for (const entry of snapshot.entries) {
     if (!entry.id || ids.has(entry.id)) throw new Error("radar: duplicate entry");

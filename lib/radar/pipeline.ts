@@ -32,9 +32,10 @@ export type CollectRadarOptions = {
   fetchOnce: RadarFetcher;
   previous: RadarSnapshot | null;
   now?: Date;
+  scheduleActive?: boolean;
 };
 
-export async function collectRadar({ fetchOnce, previous, now = new Date() }: CollectRadarOptions): Promise<RadarSnapshot> {
+export async function collectRadar({ fetchOnce, previous, now = new Date(), scheduleActive = false }: CollectRadarOptions): Promise<RadarSnapshot> {
   const generatedAt = now.toISOString();
 
   // 1. Licence gate. The radar may only carry data whose public licence is
@@ -114,6 +115,7 @@ export async function collectRadar({ fetchOnce, previous, now = new Date() }: Co
     source: radarSource,
     licence_check: { checked_at: generatedAt, url: radarSource.datasetUrl, evidence_sha256: licenceEvidence },
     status: failures.length ? "partial" : "live",
+    schedule: { cadence: "daily", time_kst: "06:00", active: scheduleActive },
     entries,
     changes,
     failures,

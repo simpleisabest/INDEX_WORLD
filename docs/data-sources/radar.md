@@ -10,7 +10,8 @@ licence recorded beside it.
 - Collector: `scripts/radar-collect.mjs` (pipeline in `lib/radar/pipeline.ts`, contracts in
   `lib/radar/core.ts`, curated indicator list in `lib/radar/specs.ts`)
 - Tests: `tests/radar.test.mjs` (runs fully offline; 11 contracts)
-- Schedule: `.github/workflows/index-world-radar.yml` — daily at `21:00 UTC` (06:00 KST)
+- Schedule: daily at `21:00 UTC` (06:00 KST) once `docs/radar-workflow.yml` is installed as
+  `.github/workflows/index-world-radar.yml` (the App's `workflows` permission is currently withheld)
 
 ## Source and licence
 
@@ -116,6 +117,11 @@ node scripts/radar-collect.mjs --check     # fetch, validate, print, write nothi
 node scripts/radar-collect.mjs             # write data/radar/
 node --test tests/radar.test.mjs           # offline contracts
 ```
+
+The site states its collection cadence from the snapshot: while the snapshot was produced without
+`RADAR_SCHEDULE_ACTIVE=true` (i.e. manually), the panel reads "수동 실행 · 매일 06:00 KST 예약 대기"
+instead of promising a schedule that is not installed. The workflow sets that variable, so the first
+scheduled run flips the label to "매일 · 06:00 KST" honestly.
 
 The CI job runs `node scripts/radar-collect.mjs`, `npm run typecheck` and the radar tests, commits
 `data/radar/` as `INDEX WORLD RADAR <noreply@…>` only when something changed, then dispatches

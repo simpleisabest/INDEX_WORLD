@@ -83,7 +83,7 @@ async function writeAtomic(fileName, contents) {
 }
 
 const previous = await readPrevious();
-const snapshot = await collectRadar({ fetchOnce, previous, now });
+const snapshot = await collectRadar({ fetchOnce, previous, now, scheduleActive: process.env.RADAR_SCHEDULE_ACTIVE === "true" });
 validateRadarSnapshot(snapshot);
 
 const summary = [

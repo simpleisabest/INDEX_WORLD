@@ -139,6 +139,9 @@ test('the collector verifies the licence, then every indicator and geography', a
   assert.equal(snapshot.source.licence, 'CC BY 4.0');
   assert.match(snapshot.licence_check.evidence_sha256, /^[a-f0-9]{64}$/);
   assert.deepEqual(snapshot.changes, []);
+  assert.deepEqual(snapshot.schedule, { cadence: 'daily', time_kst: '06:00', active: false });
+  const scheduled = await collectRadar({ fetchOnce: fakeFetcher().fetcher, previous: null, now: new Date('2026-12-06T00:00:00.000Z'), scheduleActive: true });
+  assert.equal(scheduled.schedule.active, true);
   assert.ok(calls.includes(radarSource.datasetUrl));
   assert.ok(calls.includes(radarApiUrl('SP.POP.TOTL', 'WLD')));
   for (const entry of snapshot.entries) {
@@ -187,6 +190,9 @@ test('the snapshot gate rejects tampered radar data', async () => {
     (draft) => { draft.entries[0].observations.push({ period: '2020', value: 1 }); },
     (draft) => { draft.entries.push({ ...draft.entries[0] }); },
     (draft) => { draft.counts.live = 99; },
+    (draft) => { draft.schedule = { cadence: 'weekly', time_kst: '06:00', active: true }; },
+    (draft) => { draft.schedule = { cadence: 'daily', time_kst: '25:00', active: true }; },
+    (draft) => { draft.schedule = { cadence: 'daily', time_kst: '06:00', active: 'yes' }; },
     (draft) => { draft.changes.push({ entry_id: 'missing', kind: 'revision', indicator_code: 'X', geography: 'world', title: { ko: 'x', en: 'x' }, period: '2025', previous_value: 1, value: 2, detected_at: snapshot.generated_at, source_last_updated: '2026-11-11' }); },
   ];
   for (const mutate of tamper) {
@@ -201,6 +207,8 @@ test('committed radar snapshot validates and covers every spec and geography', a
   assert.equal(validateRadarSnapshot(snapshot), true);
   assert.equal(snapshot.status, 'live');
   assert.equal(snapshot.counts.entries, radarIndicatorSpecs.length * radarGeographies.length);
+  assert.equal(typeof snapshot.schedule.active, 'boolean');
+  assert.equal(snapshot.schedule.time_kst, '06:00');
   assert.ok(snapshot.counts.live >= snapshot.counts.entries - 6, 'most entries should be live');
   const ids = new Set(snapshot.entries.map((entry) => entry.id));
   for (const spec of radarIndicatorSpecs) for (const geography of radarGeographies) assert.ok(ids.has(`${geography.id}_${spec.id}`), spec.id);

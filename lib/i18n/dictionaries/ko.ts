@@ -86,6 +86,7 @@ const ko: Partial<Record<TranslationKey,string>> = {
   "radar.series":"{n}개 시계열 · 세계+한국",
   "radar.next":"다음 수집",
   "radar.nextValue":"매일 · 06:00 KST",
+  "radar.nextManual":"수동 실행 · 매일 06:00 KST 예약 대기",
   "radar.indicator":"지표",
   "radar.period":"기준연도",
   "radar.world":"세계",

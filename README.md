@@ -21,7 +21,7 @@ The `main` branch deploys GitHub Pages at https://indexworld.app/. `npm run buil
 
 ## V1.0 Radar — daily official open data
 
-[Radar source, licence and contracts](docs/data-sources/radar.md): 18 World Bank WDI indicators × World/Korea, collected daily at 06:00 KST by `.github/workflows/index-world-radar.yml` from the unauthenticated World Bank API (CC BY 4.0), with licence and response-shape gates, change detection and stale carry-over. Radar readings are shown separately from verified publications and never feed comparisons, rankings or exports.
+[Radar source, licence and contracts](docs/data-sources/radar.md): 18 World Bank WDI indicators × World/Korea, collected daily at 06:00 KST from the unauthenticated World Bank API once `docs/radar-workflow.yml` is installed (CC BY 4.0), with licence and response-shape gates, change detection and stale carry-over. Radar readings are shown separately from verified publications and never feed comparisons, rankings or exports.
 
 ## Population UX and regional verification
 

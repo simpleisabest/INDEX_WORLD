@@ -89,6 +89,7 @@ const en = {
   "radar.series":"{n} series · World + Korea",
   "radar.next":"Next collection",
   "radar.nextValue":"Daily · 06:00 KST",
+  "radar.nextManual":"Manual runs · daily 06:00 KST pending",
   "radar.indicator":"Indicator",
   "radar.period":"Reference year",
   "radar.world":"World",
