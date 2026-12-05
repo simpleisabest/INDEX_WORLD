@@ -1,0 +1,70 @@
+{
+  "record": "INDEX WORLD RADAR source review",
+  "reviewed_at": "2026-12-06",
+  "reviewed_by": "Pickle (background task) for 유광호 / simpleisabest",
+  "purpose": "Zero-cost, unauthenticated collection of global economy, technology, population, infrastructure and energy indicators for the INDEX WORLD radar layer.",
+  "candidate": {
+    "id": "world_bank_wdi",
+    "organization": "World Bank",
+    "dataset": "World Development Indicators (WDI)",
+    "api": "https://api.worldbank.org/v2",
+    "api_version": "v2",
+    "authentication_required": false,
+    "cost": "0",
+    "documentation": "https://datahelpdesk.worldbank.org/knowledgebase/topics/125589",
+    "dataset_catalog_page": "https://datacatalog.worldbank.org/search/dataset/0037712/world-development-indicators",
+    "licence": "CC BY 4.0",
+    "licence_name": "Creative Commons Attribution 4.0",
+    "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+    "licence_evidence": {
+      "checked_by": "scripts/radar-collect.mjs on every run",
+      "required_string": "Creative Commons Attribution 4.0",
+      "page_sha256_at_review": "57087bfd5fa4c202b938b4daecc45b44b65c4d8f14a93f7be2a72b012f6ae381",
+      "observed_attribution_text": "License: Creative Commons Attribution 4.0"
+    }
+  },
+  "runtime_evidence": {
+    "checked_at": "2026-12-06T03:29:42+09:00",
+    "source_last_updated": "2026-11-11",
+    "series_collected": 36,
+    "observations_stored": 878,
+    "live_entries": 36,
+    "stale_entries": 0,
+    "failures": 0
+  },
+  "indicator_codes": [
+    "NY.GDP.MKTP.CD",
+    "NY.GDP.PCAP.CD",
+    "NY.GDP.MKTP.KD.ZG",
+    "FP.CPI.TOTL.ZG",
+    "NE.TRD.GNFS.ZS",
+    "SP.POP.TOTL",
+    "SP.URB.TOTL.IN.ZS",
+    "SP.DYN.LE00.IN",
+    "IT.NET.USER.ZS",
+    "IT.CEL.SETS.P2",
+    "IT.NET.BBND.P2",
+    "GB.XPD.RSDV.GD.ZS",
+    "IP.PAT.RESD",
+    "TX.VAL.TECH.MF.ZS",
+    "EG.ELC.ACCS.ZS",
+    "EG.USE.ELEC.KH.PC",
+    "IS.AIR.PSGR",
+    "EG.FEC.RNEW.ZS"
+  ],
+  "geographies": ["WLD", "KOR"],
+  "open_source_first": {
+    "search": "Existing repository World Bank fetch, retry and licence-verification patterns reused (scripts/collect-verified-wdi.mjs, scripts/verify-world-bank-source.mjs).",
+    "license": "Dataset CC BY 4.0 with attribution; no third-party code imported.",
+    "security": "Read-only public HTTPS GET; no credentials, cookies or user data.",
+    "maintenance": "Documented public API v2; response shape validated on every run and failures fail closed.",
+    "cost": "Zero: no key, no paid tier, standard GitHub Actions minutes.",
+    "decision": "ADOPT with zero new dependencies."
+  },
+  "rejected_alternatives": [
+    { "candidate": "FRED API", "reason": "Requires a free API key; the radar's zero-key principle stays intact." },
+    { "candidate": "IMF SDMX", "reason": "Added structural complexity for no additional indicator coverage at this stage." },
+    { "candidate": "Commercial data aggregators", "reason": "Paid and licence-restricted; contradicts cost-zero and legal-risk-zero rules." }
+  ],
+  "publication_boundary": "Radar readings never enter lib/data/catalog.ts, lib/data/publication.ts, comparisons, rankings, exports or citations. They are displayed separately with their own reference year and release date."
+}

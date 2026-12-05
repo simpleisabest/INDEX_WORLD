@@ -815,3 +815,45 @@ body { background:#f3f4f0; }
 .blog-cta span { display:flex; flex-wrap:wrap; gap:10px; margin-top:10px; }
 .blog-cta span a { font-weight:800; color:var(--blue); }
 @media(max-width:760px){ .blog-list > li { padding:16px 16px; } .blog-body { font-size:15px; } }
+
+/* ---------- INDEX WORLD RADAR ---------- */
+.radar-section { padding:54px 0 58px; background:linear-gradient(180deg,#f4f3ee,#eef0e8); border-top:1px solid var(--line); border-bottom:1px solid var(--line); }
+.radar-heading { display:flex; align-items:flex-start; justify-content:space-between; gap:36px; margin-bottom:22px; }
+.radar-heading > div > p:first-child { margin:0 0 6px; color:var(--blue); font-size:8px; font-weight:700; letter-spacing:.13em; }
+.radar-heading h2 { margin:0 0 8px; font-size:clamp(26px,3vw,40px); letter-spacing:-.045em; }
+.radar-lede { max-width:540px; margin:0; color:var(--muted); font-size:12px; line-height:1.7; }
+.radar-status { display:grid; grid-template-columns:repeat(2,minmax(150px,1fr)); gap:1px; margin:0; border:1px solid #d8dad2; background:#d8dad2; }
+.radar-status > div { padding:10px 12px; background:#fbfbf8; }
+.radar-status dt { color:var(--muted); font-size:8px; font-weight:700; letter-spacing:.08em; text-transform:uppercase; }
+.radar-status dd { margin:4px 0 0; font-size:12px; font-weight:600; white-space:nowrap; }
+.radar-body { display:grid; grid-template-columns:minmax(0,1fr) 310px; gap:14px; align-items:start; }
+.radar-table-wrap { min-width:0; padding:4px 16px 14px; border:1px solid #d9dbd3; border-radius:14px; background:#fff; box-shadow:0 8px 24px rgba(20,46,91,.05); }
+.radar-table { width:100%; border-collapse:collapse; font-size:11px; }
+.radar-table thead th { padding:13px 8px 9px; border-bottom:1px solid var(--ink); color:var(--muted); font-size:8px; font-weight:700; letter-spacing:.08em; text-transform:uppercase; text-align:right; white-space:nowrap; }
+.radar-table thead th:first-child { text-align:left; }
+.radar-table tbody th { padding:10px 8px; border-bottom:1px solid #eceee6; text-align:left; font-size:11px; font-weight:600; }
+.radar-table tbody td { padding:10px 8px; border-bottom:1px solid #eceee6; text-align:right; white-space:nowrap; font-variant-numeric:tabular-nums; }
+.radar-table tbody tr:last-child th,.radar-table tbody tr:last-child td { border-bottom:0; }
+.radar-table tbody tr:hover th,.radar-table tbody tr:hover td { background:#f7f9f1; }
+.radar-table td.radar-period { color:var(--muted); font-size:10px; }
+.radar-table td.up { color:#2f7b52; font-weight:600; }
+.radar-table td.down { color:#c2410c; font-weight:600; }
+.radar-table td.flat { color:var(--muted); }
+.radar-cat { display:inline-block; margin-right:7px; padding:2px 5px; border-radius:3px; color:#fff; font-size:6.5px; font-weight:700; letter-spacing:.06em; vertical-align:1.5px; }
+.cat-economy { background:var(--blue); } .cat-population { background:var(--cyan); } .cat-tech { background:var(--purple); }
+.cat-infrastructure { background:var(--orange); } .cat-energy { background:#2f7b52; }
+.radar-note { margin:12px 0 0; color:var(--muted); font-size:9px; line-height:1.65; }
+.radar-note a { color:var(--blue); text-decoration:underline; text-underline-offset:2px; }
+.radar-feed { padding:18px 18px 16px; border-radius:14px; background:#14231d; color:#fff; }
+.radar-feed h3 { margin:0 0 6px; font-size:13px; letter-spacing:-.01em; }
+.radar-feed > p { margin:0 0 12px; color:#a6b8ad; font-size:9px; line-height:1.6; }
+.radar-feed ol { display:grid; margin:0; padding:0; list-style:none; }
+.radar-feed li { display:grid; grid-template-columns:auto minmax(0,1fr); gap:3px 8px; padding:9px 0; border-bottom:1px solid #ffffff1a; }
+.radar-feed li:last-child { border-bottom:0; }
+.radar-feed li span { grid-row:1 / span 2; align-self:start; padding:2px 5px; border-radius:3px; background:#ffffff1a; color:var(--lime); font-size:7px; font-weight:700; letter-spacing:.05em; white-space:nowrap; }
+.radar-feed li strong { font-size:10px; font-weight:600; line-height:1.4; }
+.radar-feed li small { color:#a6b8ad; font-size:8px; font-variant-numeric:tabular-nums; }
+.radar-feed-empty { margin:0; padding:12px; border:1px dashed #ffffff33; border-radius:8px; color:#c4d0c8; font-size:10px; }
+.radar-feed-source { display:block; margin-top:12px; color:var(--lime); font-size:8px; font-weight:700; letter-spacing:.06em; }
+@media(max-width:960px){ .radar-heading{flex-direction:column;gap:14px} .radar-status{width:100%} .radar-body{grid-template-columns:1fr} }
+@media(max-width:760px){ .radar-table-wrap{overflow-x:auto; padding:2px 12px 10px} .radar-table{min-width:600px} .radar-section{padding:40px 0 44px} }
