@@ -3,6 +3,7 @@
 import Image from "next/image";
 import { useLocale } from "@/components/locale-provider";
 import { FamilyGrid } from "@/components/family-grid";
+import { MascotMark } from "@/components/brand/mascot-mark";
 import { localeNames, locales, type Locale } from "@/lib/i18n/config";
 import { DiscoveryBlock } from "@/components/discovery-block";
 import { latestPopulationObservation, populationObservations } from "@/lib/data/population";
@@ -12,15 +13,16 @@ const iconBasePath = process.env.NEXT_PUBLIC_BASE_PATH ?? "";
 
 function BrandLogo({ footer = false }: { footer?: boolean }) {
   return (
-    <Image
-      className={footer ? "footer-brand-logo" : "brand-logo"}
-      src={`${iconBasePath}/brand/index-world-logo.webp`}
-      alt=""
-      width={2172}
-      height={724}
-      sizes={footer ? "(max-width: 360px) 135px, 180px" : "(max-width: 360px) 140px, (max-width: 760px) 165px, 220px"}
-      priority={!footer}
-    />
+    <>
+      <MascotMark size={footer ? 30 : 36} iconSrc={`${iconBasePath}/icons/icon-192.png`} />
+      <span className="brand-copy">
+        <span className="brand-wordmark">
+          <b>INDEX</b>
+          <em>WORLD</em>
+          <small>™</small>
+        </span>
+      </span>
+    </>
   );
 }
 
