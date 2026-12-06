@@ -73,7 +73,7 @@ export default function BlogIndexPage() {
         </section>
 
         <p className="blog-disclaimer">{blogDisclaimer}</p>
-        <p className="policy-updated">{blogChrome.updatedLabel} · 2026-12-05</p>
+        <p className="policy-updated">{blogChrome.updatedLabel} · {readableDate(posts[0]?.revisedAt ?? "2026-12-06")}</p>
         <PartnerCtaKo />
       </article>
     </BlogShell>
