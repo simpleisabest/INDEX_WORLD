@@ -10,6 +10,12 @@ export const localeNames: Record<Locale, string> = {
   hi: "हिन्दी", id: "Bahasa Indonesia", it: "Italiano", vi: "Tiếng Việt",
 };
 
+/** Standard Unicode flag emoji per locale — country and language match 1:1. */
+export const localeFlags: Record<Locale, string> = {
+  en: "🇺🇸", ko: "🇰🇷", ja: "🇯🇵", es: "🇪🇸", pt: "🇵🇹", de: "🇩🇪", fr: "🇫🇷",
+  "zh-CN": "🇨🇳", "zh-TW": "🇹🇼", hi: "🇮🇳", id: "🇮🇩", it: "🇮🇹", vi: "🇻🇳",
+};
+
 export function isLocale(value: string): value is Locale {
   return locales.includes(value as Locale);
 }

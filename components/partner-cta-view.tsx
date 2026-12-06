@@ -1,4 +1,5 @@
 import type { TranslationKey } from "@/lib/i18n/dictionaries/en";
+import { RewardBannerView } from "@/components/reward-banner-view";
 
 // Paid services run by the same operator as INDEX WORLD. The links and brand
 // names live here; all visible copy stays in lib/i18n/dictionaries so the locale
@@ -38,6 +39,7 @@ export function PartnerCtaView({ tr, id = "paid-services" }: { tr: Translate; id
           {tr("partners.title")}
         </h2>
         <p className="partner-cta__body">{tr("partners.body")}</p>
+        <RewardBannerView tr={tr} id={`${id}-reward`} />
         <ul className="partner-cta__list">
           {partnerServices.map((service) => (
             <li className="partner-cta__item" key={service.id}>

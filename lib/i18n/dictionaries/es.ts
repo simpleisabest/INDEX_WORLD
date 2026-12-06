@@ -97,4 +97,5 @@ const es: Partial<Record<TranslationKey,string>> = {"hero.line1":"Mira el mundo"
   "family.desc.6":"Utilidades web gratuitas que cuidan tus datos",
   "family.desc.7":"APIs de trading y monitoreo de estrategias",
   "family.desc.8":"Plataforma de pedidos de floristería y coronas",
+  "reward.eyebrow":"RECOMPENSA DE PRIMER USO","reward.title":"Primer uso de pago: recompensa 1+1","reward.body":"Añadimos puntos gratuitos equivalentes al 100% de tu pago. Si pagas 100.000 wones (70 $ o más), añadimos 300.000 puntos extra.","reward.case1":"Pago de 100.000 wones → +400.000 puntos · 500.000 wones de valor total","reward.case2":"Pago de 1.000.000 wones → +1.300.000 puntos · 2.300.000 wones de valor total","reward.terms":"Solo puntos gratuitos · Sin reembolso en efectivo · Uso solo en la plataforma · Una vez por empresa · 90 días desde la emisión",
 }; export default es;
