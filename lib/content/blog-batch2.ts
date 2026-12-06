@@ -11,6 +11,7 @@ import { gdpVsGni } from "./guides/gdp-vs-gni.ts";
 import { leadingCoincidentLagging } from "./guides/leading-coincident-lagging.ts";
 import { purchasingPowerParity } from "./guides/purchasing-power-parity.ts";
 import { unemploymentThreeRates } from "./guides/unemployment-three-rates.ts";
+import { worldBankDataLatestYear } from "./guides/world-bank-data-latest-year.ts";
 
 export const batch2Posts: BlogPost[] = [
   gdpVsGni,
@@ -21,5 +22,6 @@ export const batch2Posts: BlogPost[] = [
   unemploymentThreeRates,
   baseVsMarketRate,
   leadingCoincidentLagging,
-  debtToGdpMeaning
+  debtToGdpMeaning,
+  worldBankDataLatestYear
 ];
