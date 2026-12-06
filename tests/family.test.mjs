@@ -25,7 +25,7 @@ test('the family card grid sits directly above the home footer and links the nin
   const family = await readFile(new URL('../lib/family.ts', import.meta.url), 'utf8');
   for (const url of [
     'https://www.bizaito.com', 'https://www.dbtalk.biz', 'https://backlinksignal.com', 'https://primecodinglab.com',
-    'https://fixworld.app', 'https://indexworld.app', 'https://neostools.com', 'https://winnertradingx.com', 'https://kkotbaro.vercel.app',
+    'https://fixworld.app', 'https://indexworld.app', 'https://neostools.com', 'https://winnertradingx.com', 'https://kkotbaro.tiny-rice-0de9.workers.dev',
   ]) assert.ok(family.includes(url), url);
 });
 
