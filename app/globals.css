@@ -937,3 +937,7 @@ body { background:#f3f4f0; }
 @media (min-width:600px) { .family-grid { grid-template-columns:repeat(2,minmax(0,1fr)); } }
 @media (min-width:960px) { .family-grid { grid-template-columns:repeat(3,minmax(0,1fr)); } }
 @media (max-width:760px) { .family { padding-top:52px; } .family-card { min-height:0; } }
+
+@media (prefers-color-scheme: dark) {
+  .family-icon, .mascot-mark { filter: drop-shadow(0 0 6px rgba(255, 255, 255, .38)); }
+}
