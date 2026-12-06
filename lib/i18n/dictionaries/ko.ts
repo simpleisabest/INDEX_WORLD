@@ -117,6 +117,7 @@ const ko: Partial<Record<TranslationKey,string>> = {
   "radar.category.energy":"에너지",
   "catalog.populationHousehold":"인구·가구","catalog.realEstateHousing":"부동산·주거","catalog.economyIncome":"경제·소득","catalog.jobsEmployment":"일자리·고용","catalog.businessStartup":"사업·창업","catalog.financeAssets":"금융·자산","catalog.education":"교육","catalog.healthMedical":"건강·의료","catalog.societyLife":"사회·생활","catalog.transportVehicles":"교통·자동차","catalog.environmentEnergy":"환경·에너지","catalog.countryWorld":"국가·세계",
   "partners.eyebrow":"같은 팀이 운영하는 유료 서비스","partners.title":"무료 도구로는 부족할 때","partners.body":"세 서비스 모두 이 사이트와 같은 운영자가 직접 운영합니다. 가입 전에 각 사이트에서 제공 범위와 가격을 먼저 확인하세요.","partners.bizaitoTagline":"AI 쇼핑몰·전자책·바로 쓰는 자동화","partners.bizaitoCta":"BIZAITO 스토어 보기","partners.dbtalkTagline":"7대 업종 합법 퍼널·고객 DB 자동화","partners.dbtalkCta":"dbtalk 살펴보기","partners.backlinkTagline":"글로벌 SEO 백링크·지속 노출 자산","partners.backlinkCta":"BACKLINK-SIGNAL 살펴보기",
+  "reward.eyebrow":"첫 이용 리워드","reward.title":"첫 유상 이용 1+1 리워드","reward.body":"결제 금액의 100%를 무상 포인트로 더 드립니다. 10만 원($70 이상) 이상 결제하면 30만 포인트를 추가로 드립니다.","reward.case1":"10만 원 결제 → 40만 포인트 추가 · 총 50만 원 규모 이용","reward.case2":"100만 원 결제 → 130만 포인트 추가 · 총 230만 원 규모 이용","reward.terms":"무상 포인트 · 현금 환급 불가 · 자사 플랫폼 전용 · 사업자당 1회 · 지급일로부터 90일",
   // family ecosystem
   "family.eyebrow":"BIZAITO FAMILY",
   "family.title":"함께 만드는 서비스 생태계",

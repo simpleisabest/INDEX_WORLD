@@ -97,4 +97,5 @@ const id: Partial<Record<TranslationKey,string>> = {"hero.line1":"Lihat dunia","
   "family.desc.6":"Alat web gratis yang menjaga privasi data Anda",
   "family.desc.7":"API trading dan pemantauan strategi",
   "family.desc.8":"Platform pesanan toko bunga dan karangan bunga",
+  "reward.eyebrow":"REWARD PEMAKAIAN PERTAMA","reward.title":"Pemakaian berbayar pertama: reward 1+1","reward.body":"Kami menambahkan poin gratis sebesar 100% dari pembayaran Anda. Bayar 100.000 won (US$70 atau lebih) dan dapatkan tambahan 300.000 poin.","reward.case1":"Pembayaran 100.000 won → +400.000 poin · total nilai 500.000 won","reward.case2":"Pembayaran 1.000.000 won → +1.300.000 poin · total nilai 2.300.000 won","reward.terms":"Hanya poin gratis · Tidak dapat diuangkan · Hanya untuk platform ini · Sekali per usaha · 90 hari sejak diterbitkan",
 }; export default id;

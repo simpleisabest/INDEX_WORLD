@@ -97,4 +97,5 @@ const vi: Partial<Record<TranslationKey,string>> = {"hero.line1":"Nhìn thế gi
   "family.desc.6":"Bộ công cụ web miễn phí bảo vệ dữ liệu của bạn",
   "family.desc.7":"API giao dịch và giám sát chiến lược",
   "family.desc.8":"Nền tảng đặt hoa và vòng hoa cho cửa hàng hoa",
+  "reward.eyebrow":"THƯỞNG LẦN DÙNG ĐẦU","reward.title":"Lần sử dụng trả phí đầu tiên: thưởng 1+1","reward.body":"Chúng tôi cộng điểm miễn phí bằng 100% số tiền bạn thanh toán. Thanh toán từ 100.000 won (70 USD trở lên) được cộng thêm 300.000 điểm.","reward.case1":"Thanh toán 100.000 won → +400.000 điểm · dùng được tổng 500.000 won","reward.case2":"Thanh toán 1.000.000 won → +1.300.000 điểm · dùng được tổng 2.300.000 won","reward.terms":"Chỉ là điểm miễn phí · Không hoàn tiền mặt · Chỉ dùng trên nền tảng · Mỗi doanh nghiệp một lần · 90 ngày kể từ ngày cấp",
 }; export default vi;

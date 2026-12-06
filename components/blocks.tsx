@@ -4,7 +4,7 @@ import Image from "next/image";
 import { useLocale } from "@/components/locale-provider";
 import { FamilyGrid } from "@/components/family-grid";
 import { HeaderShareButton } from "@/components/header-share-button";
-import { localeNames, locales, type Locale } from "@/lib/i18n/config";
+import { LanguagePicker } from "@/components/language-picker";
 import { DiscoveryBlock } from "@/components/discovery-block";
 import { latestPopulationObservation, populationObservations } from "@/lib/data/population";
 import { operator, operatorSummary } from "@/lib/site";
@@ -26,7 +26,7 @@ function BrandLogo({ footer = false }: { footer?: boolean }) {
 }
 
 export function HeaderBlock() {
-  const { locale, setLocale, isLoading, t } = useLocale();
+  const { t } = useLocale();
   return (
     <header className="site-header shell">
       <a className="brand" href={`${iconBasePath}/`} aria-label="INDEX WORLD Home">
@@ -34,13 +34,7 @@ export function HeaderBlock() {
       </a>
       <nav className="header-nav" aria-label="주요 메뉴">
         <span className="country-selector" aria-label="Country"><span>COUNTRY</span><strong>{t("nav.korea")}</strong></span>
-        <label className="language">
-          <span className="sr-only">Language</span>
-          <span aria-hidden="true">○</span>
-          <select value={locale} onChange={(event) => setLocale(event.target.value as Locale)} aria-label="Language" disabled={isLoading}>
-            {locales.map((code) => <option key={code} value={code}>{localeNames[code]}</option>)}
-          </select>
-        </label>
+        <LanguagePicker />
         <HeaderShareButton label={t("share.action")} copied={t("share.copied")} failed={t("share.failed")} title="INDEX WORLD" />
       </nav>
     </header>

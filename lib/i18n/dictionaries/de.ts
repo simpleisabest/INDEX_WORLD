@@ -97,4 +97,5 @@ const de: Partial<Record<TranslationKey,string>> = {"hero.line1":"Die Welt","her
   "family.desc.6":"Kostenlose Web-Werkzeuge, die Ihre Daten schützen",
   "family.desc.7":"Trading-APIs und Strategie-Monitoring",
   "family.desc.8":"Bestellplattform für Blumenläden und Kränze",
+  "reward.eyebrow":"ERSTE-NUTZUNG-PRÄMIE","reward.title":"Erste bezahlte Nutzung: 1+1-Prämie","reward.body":"Wir schreiben dir Gratis-Punkte in Höhe von 100 % deiner Zahlung gut. Ab 100.000 Won (70 $ oder mehr) kommen 300.000 Punkte extra dazu.","reward.case1":"Zahlung 100.000 Won → +400.000 Punkte · 500.000 Won Gesamtwert","reward.case2":"Zahlung 1.000.000 Won → +1.300.000 Punkte · 2.300.000 Won Gesamtwert","reward.terms":"Nur Gratis-Punkte · Keine Barauszahlung · Nur auf der Plattform nutzbar · Einmal je Unternehmen · 90 Tage ab Vergabe",
 }; export default de;
