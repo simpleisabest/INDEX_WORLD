@@ -1,4 +1,5 @@
 import test from 'node:test';
+import { existsSync } from 'node:fs';
 import assert from 'node:assert/strict';
 import {
   articleJsonLd,
@@ -48,7 +49,7 @@ test('blog: Article and BreadcrumbList point at the canonical trailing-slash URL
     assert.equal(article['@type'], 'Article');
     assert.equal(article.inLanguage, 'ko-KR');
     assert.equal(article.mainEntityOfPage['@id'], `https://indexworld.app${postPath(post.slug)}`);
-    assert.match(String(article.datePublished), /^2026-12-05T09:00:00\+09:00$/);
+    assert.equal(article.datePublished, `${post.publishedAt}T09:00:00+09:00`);
     assert.equal(article.isAccessibleForFree, true);
     assert.ok(!('offers' in article));
     assert.ok(!('aggregateRating' in article));
@@ -84,4 +85,16 @@ test('blog: chrome links resolve to the existing site sections', () => {
   assert.equal(blogChrome.guidesHref, '/guides/');
   assert.equal(blogChrome.methodologyHref, '/methodology/');
   for (const item of blogChrome.nav) assert.ok(item.href.startsWith('/') && item.href.endsWith('/'), item.href);
+});
+
+test('blog: every guide ships a unique thumbnail and hashtag chips', () => {
+  for (const post of blogPosts) {
+    assert.match(post.image.src, /^\/blog\/[a-z0-9-]+\.svg$/, post.slug);
+    assert.ok(post.image.alt.length > 10, `${post.slug}: alt`);
+    assert.ok(existsSync(`public${post.image.src}`), `${post.slug}: thumbnail missing`);
+    assert.ok(post.hashtags.length >= 5 && post.hashtags.length <= 8, `${post.slug}: hashtags`);
+    assert.ok(post.hashtags.every((tag) => tag.startsWith('#')), `${post.slug}: hashtag prefix`);
+    const blocks = post.sections.flatMap((section) => section.blocks);
+    assert.ok(blocks.some((block) => block.type === 'table'), `${post.slug}: table`);
+  }
 });

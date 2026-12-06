@@ -1,3 +1,5 @@
+import { batch2Posts } from "./blog-batch2.ts";
+
 // Static editorial content for /blog.
 //
 // These are explanatory articles about how macro data is built and read. They are
@@ -16,7 +18,8 @@ export type BlogBlock =
   | { type: "list"; items: string[] }
   | { type: "steps"; items: string[] }
   | { type: "note"; title: string; text: string }
-  | { type: "table"; caption: string; head: string[]; rows: string[][] };
+  | { type: "table"; caption: string; head: string[]; rows: string[][] }
+  | { type: "checklist"; title: string; items: string[] };
 
 export type BlogSection = { id: string; heading: string; blocks: BlogBlock[] };
 export type BlogFaq = { q: string; a: string };
@@ -36,6 +39,10 @@ export type BlogPost = {
   faq: BlogFaq[];
   sources: BlogSource[];
   related: string[];
+  /** Static SVG illustration served from /public. */
+  image: { src: string; alt: string };
+  /** Light tag chips under the article. */
+  hashtags: string[];
 };
 
 export const blogDisclaimer =
@@ -53,6 +60,7 @@ export const blogChrome = {
   faqTitle: "자주 묻는 질문",
   sourcesTitle: "참고 자료",
   relatedTitle: "이어서 읽기",
+  hashtagsLabel: "태그",
   backToBlog: "← 블로그 전체 글",
   blogHref: "/blog/",
   guidesHref: "/guides/",
@@ -68,7 +76,7 @@ export const blogChrome = {
   ctaBody: "INDEX WORLD의 지표 페이지는 값과 함께 출처, 기준시점, 라이선스를 표시합니다. 정의를 확인한 뒤 실제 값을 비교해 보세요.",
 } as const;
 
-export const blogPosts: BlogPost[] = [
+const basePosts: BlogPost[] = [
   {
     slug: "stock-index-basics",
     title: "주가지수는 어떻게 만들어지고, 무엇을 말하나",
@@ -203,7 +211,9 @@ export const blogPosts: BlogPost[] = [
       { publisher: "금융투자협회", title: "지수 및 펀드 공시 안내", url: "https://www.kofia.or.kr" },
       { publisher: "MSCI", title: "Index methodology", url: "https://www.msci.com/indexes" }
     ],
-    related: ["exchange-rate-basics", "interest-rate-basics", "macro-indicators-together"]
+    related: ["exchange-rate-basics", "interest-rate-basics", "macro-indicators-together"],
+    image: { src: "/blog/stock-index-basics.svg", alt: "주가지수의 기준시점과 가중 방식으로 지수가 만들어지는 구조를 나타낸 그림" },
+    hashtags: ["#주가지수", "#지수산출", "#시가총액", "#동일가중", "#총수익지수", "#INDEXWORLD"]
   },
   {
     slug: "exchange-rate-basics",
@@ -340,7 +350,9 @@ export const blogPosts: BlogPost[] = [
       { publisher: "국제통화기금 (IMF)", title: "Exchange rate data and concepts", url: "https://www.imf.org" },
       { publisher: "국제결제은행 (BIS)", title: "Effective exchange rate statistics", url: "https://www.bis.org" }
     ],
-    related: ["interest-rate-basics", "macro-indicators-together", "stock-index-basics"]
+    related: ["interest-rate-basics", "macro-indicators-together", "stock-index-basics"],
+    image: { src: "/blog/exchange-rate-basics.svg", alt: "환율이 외환 수급과 금리 차이로 움직이는 구조를 나타낸 그림" },
+    hashtags: ["#환율", "#원달러", "#외환시장", "#금리차", "#환율변동", "#INDEXWORLD"]
   },
   {
     slug: "interest-rate-basics",
@@ -478,7 +490,9 @@ export const blogPosts: BlogPost[] = [
       { publisher: "한국은행", title: "경제통계시스템(ECOS) 금리 통계", url: "https://ecos.bok.or.kr" },
       { publisher: "국제결제은행 (BIS)", title: "Monetary policy and yield curve research", url: "https://www.bis.org" }
     ],
-    related: ["exchange-rate-basics", "macro-indicators-together", "stock-index-basics"]
+    related: ["exchange-rate-basics", "macro-indicators-together", "stock-index-basics"],
+    image: { src: "/blog/interest-rate-basics.svg", alt: "기준금리에서 시장금리와 대출금리로 이어지는 경로를 나타낸 그림" },
+    hashtags: ["#금리", "#기준금리", "#시장금리", "#통화정책", "#채권금리", "#INDEXWORLD"]
   },
   {
     slug: "macro-indicators-together",
@@ -629,9 +643,13 @@ export const blogPosts: BlogPost[] = [
       { publisher: "국제통화기금 (IMF)", title: "World Economic Outlook database", url: "https://www.imf.org" },
       { publisher: "세계은행", title: "World Development Indicators", url: "https://databank.worldbank.org" }
     ],
-    related: ["interest-rate-basics", "exchange-rate-basics", "stock-index-basics"]
+    related: ["interest-rate-basics", "exchange-rate-basics", "stock-index-basics"],
+    image: { src: "/blog/macro-indicators-together.svg", alt: "GDP·물가·고용 지표를 함께 읽는 구도를 나타낸 그림" },
+    hashtags: ["#거시경제", "#GDP", "#물가", "#고용", "#경기지표", "#INDEXWORLD"]
   }
 ];
+
+export const blogPosts: BlogPost[] = [...basePosts, ...batch2Posts];
 
 export function blogPost(slug: string): BlogPost | undefined {
   return blogPosts.find((post) => post.slug === slug);

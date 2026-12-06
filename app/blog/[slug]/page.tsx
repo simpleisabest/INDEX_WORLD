@@ -80,6 +80,19 @@ function Block({ block }: { block: BlogBlock }) {
           <p>{block.text}</p>
         </div>
       );
+    case "checklist":
+      return (
+        <div className="blog-checklist">
+          <strong>{block.title}</strong>
+          <ul>
+            {block.items.map((item) => (
+              <li key={item}>
+                <span aria-hidden="true">☑</span> {item}
+              </li>
+            ))}
+          </ul>
+        </div>
+      );
     case "table":
       return (
         <table>
@@ -130,6 +143,10 @@ export default async function BlogPostPage({ params }: PageProps) {
           </span>
           <span>{blogChrome.updatedLabel} {readableDate(post.revisedAt)}</span>
         </p>
+
+        <figure className="blog-hero-figure">
+          <img src={`${basePath}${post.image.src}`} alt={post.image.alt} width={1200} height={630} />
+        </figure>
 
         <section className="blog-summary-block" aria-labelledby="blog-summary-title">
           <h2 id="blog-summary-title">{blogChrome.summaryTitle}</h2>
@@ -184,6 +201,12 @@ export default async function BlogPostPage({ params }: PageProps) {
             ))}
           </ul>
         </section>
+
+        <ul className="blog-hashtags" aria-label={blogChrome.hashtagsLabel}>
+          {post.hashtags.map((tag) => (
+            <li key={tag}>{tag}</li>
+          ))}
+        </ul>
 
         <p className="blog-disclaimer">{blogDisclaimer}</p>
 
