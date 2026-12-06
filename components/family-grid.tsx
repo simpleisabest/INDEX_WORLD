@@ -1,10 +1,11 @@
 "use client";
 
 import { useLocale } from "./locale-provider";
+
+const iconBasePath = process.env.NEXT_PUBLIC_BASE_PATH ?? "";
 import {
   familyContact,
   familyDescriptionKeys,
-  familyIcons,
   familyNameKeys,
   familySites,
   familyTagKeys,
@@ -25,9 +26,7 @@ export function FamilyGrid({ current }: { current: string }) {
           {familySites.map((site, index) => (
             <article key={site.key} className={site.key === current ? "family-card family-card-current" : "family-card"} data-accent={index % 9}>
               <span className="family-badge" aria-hidden="true">
-                <svg className="family-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.6" strokeLinecap="round" strokeLinejoin="round">
-                  {familyIcons[site.icon].map((shape) => <path key={shape} d={shape} />)}
-                </svg>
+                <img className="family-icon" src={`${iconBasePath}/family-icons/${site.key}.png`} alt="" width={40} height={40} loading="lazy" decoding="async" />
               </span>
               <h3 className="family-name">{t(familyNameKeys[index])}</h3>
               <p className="family-tag">{t(familyTagKeys[index])}</p>

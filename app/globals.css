@@ -914,7 +914,7 @@ body { background:#f3f4f0; }
 .family-card-current { background:#eef7cc; }
 .family-card-current:hover { background:#e6f2bd; }
 .family-badge { width:34px; height:34px; display:grid; place-items:center; border:1px solid rgba(17,23,20,.45); color:var(--ink); background:rgba(255,255,255,.55); }
-.family-icon { width:18px; height:18px; }
+.family-icon { width:34px; height:34px; object-fit:contain; }
 .family-card[data-accent="1"] .family-badge { color:#0f6b57; }
 .family-card[data-accent="2"] .family-badge { color:var(--purple); }
 .family-card[data-accent="3"] .family-badge { color:var(--orange); }
