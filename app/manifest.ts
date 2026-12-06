@@ -17,13 +17,13 @@ export default function manifest(): MetadataRoute.Manifest {
     lang: "ko",
     icons: [
       {
-        src: `${basePath}/icons/icon-192.png?v=2`,
+        src: `${basePath}/icons/icon-192.png`,
         sizes: "192x192",
         type: "image/png",
         purpose: "any",
       },
       {
-        src: `${basePath}/icons/icon-512.png?v=2`,
+        src: `${basePath}/icons/icon-512.png`,
         sizes: "512x512",
         type: "image/png",
         purpose: "any",
