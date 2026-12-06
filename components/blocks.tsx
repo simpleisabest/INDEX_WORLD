@@ -4,6 +4,7 @@ import Image from "next/image";
 import { useLocale } from "@/components/locale-provider";
 import { FamilyGrid } from "@/components/family-grid";
 import { HeaderShareButton } from "@/components/header-share-button";
+import { shareTextFor } from "@/lib/share-copy";
 import { LanguagePicker } from "@/components/language-picker";
 import { DiscoveryBlock } from "@/components/discovery-block";
 import { latestPopulationObservation, populationObservations } from "@/lib/data/population";
@@ -26,7 +27,7 @@ function BrandLogo({ footer = false }: { footer?: boolean }) {
 }
 
 export function HeaderBlock() {
-  const { t } = useLocale();
+  const { t, locale } = useLocale();
   return (
     <header className="site-header shell">
       <a className="brand" href={`${iconBasePath}/`} aria-label="INDEX WORLD Home">
@@ -35,7 +36,7 @@ export function HeaderBlock() {
       <nav className="header-nav" aria-label="주요 메뉴">
         <span className="country-selector" aria-label="Country"><span>COUNTRY</span><strong>{t("nav.korea")}</strong></span>
         <LanguagePicker />
-        <HeaderShareButton label={t("share.action")} copied={t("share.copied")} failed={t("share.failed")} title="INDEX WORLD" />
+        <HeaderShareButton label={t("share.action")} copied={t("share.copied")} failed={t("share.failed")} title="INDEX WORLD" text={shareTextFor(locale)} />
       </nav>
     </header>
   );
