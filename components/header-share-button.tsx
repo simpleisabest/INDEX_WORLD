@@ -29,7 +29,7 @@ function legacyCopy(text: string): boolean {
 /**
  * Always-visible header share control: installed PWAs have no address bar, so
  * this is how the page reaches someone else. Native share sheet first, then a
- * plain URL copy with a short toast.
+ * plain URL copy with a short toast. Circular, icon only.
  */
 export function HeaderShareButton({ label, copied, failed, title }: HeaderShareProps) {
   const [toast, setToast] = useState("");

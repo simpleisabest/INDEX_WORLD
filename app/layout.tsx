@@ -2,7 +2,6 @@ import type { Metadata, Viewport } from "next";
 import "./globals.css";
 import { LocaleProvider } from "@/components/locale-provider";
 import { PixelTracker } from "@/components/pixel/pixel-tracker";
-import { DynamicFavicon } from "@/components/brand/dynamic-favicon";
 
 const basePath = process.env.NEXT_PUBLIC_BASE_PATH ?? "";
 const isPreview = basePath === "/preview";
@@ -17,11 +16,11 @@ export const metadata: Metadata = {
   icons: {
     icon: [
       { url: `${basePath}/favicon.ico`, sizes: "16x16 32x32 48x48" },
-      { url: `${basePath}/icons/favicon-16x16.png?v=2`, type: "image/png", sizes: "16x16" },
-      { url: `${basePath}/icons/favicon-32x32.png?v=2`, type: "image/png", sizes: "32x32" },
-      { url: `${basePath}/icons/favicon-48x48.png?v=2`, type: "image/png", sizes: "48x48" },
+      { url: `${basePath}/icons/favicon-16x16.png`, type: "image/png", sizes: "16x16" },
+      { url: `${basePath}/icons/favicon-32x32.png`, type: "image/png", sizes: "32x32" },
+      { url: `${basePath}/icons/favicon-48x48.png`, type: "image/png", sizes: "48x48" },
     ],
-    apple: [{ url: `${basePath}/icons/apple-touch-icon.png?v=2`, sizes: "180x180", type: "image/png" }],
+    apple: [{ url: `${basePath}/icons/apple-touch-icon.png`, sizes: "180x180", type: "image/png" }],
     shortcut: `${basePath}/favicon.ico`,
   },
   openGraph: {
@@ -48,7 +47,7 @@ export default function RootLayout({ children }: Readonly<{ children: React.Reac
   return (
     <html lang="ko">
       <head>{!isPreview && <script async src={`https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=${adsenseClient}`} crossOrigin="anonymous" />}</head>
-      <body><LocaleProvider>{children}</LocaleProvider><DynamicFavicon /><PixelTracker /></body>
+      <body><LocaleProvider>{children}</LocaleProvider><PixelTracker /></body>
     </html>
   );
 }
