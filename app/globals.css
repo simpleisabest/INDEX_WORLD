@@ -772,6 +772,12 @@ body { background:#f3f4f0; }
 .blog-list-meta { display:flex; gap:12px; margin-top:10px; color:var(--muted); font-size:11px; font-weight:700; }
 
 .blog-article { padding-top:52px; }
+.blog-hero-figure { margin:20px 0 24px; }
+.blog-hero-figure img { display:block; width:100%; height:auto; border-radius:14px; border:1px solid var(--line); background:#f6f7f3; }
+.blog-list-thumb { display:block; margin:0 0 8px; }
+.blog-list-thumb img { display:block; width:100%; height:auto; aspect-ratio:1200/630; object-fit:cover; border-radius:10px; border:1px solid var(--line); }
+.blog-hashtags { display:flex; flex-wrap:wrap; gap:8px; margin:24px 0 8px; padding:0; list-style:none; }
+.blog-hashtags li { padding:5px 11px; border-radius:999px; background:#f1f2ed; color:#6a716b; font-size:12px; font-weight:600; }
 .blog-article h1 { max-width:760px; font-size:clamp(30px,4.2vw,54px); line-height:1.08; }
 .blog-meta { display:flex; flex-wrap:wrap; gap:6px 14px; margin:14px 0 30px; color:var(--muted); font-size:12px; font-weight:700; }
 .blog-meta span + span::before { content:'·'; margin-right:14px; color:#c3c8c2; }
@@ -795,6 +801,11 @@ body { background:#f3f4f0; }
 .blog-body ul, .blog-body ol { margin:12px 0; padding-left:20px; display:grid; gap:6px; }
 .blog-body li { font-size:14px; line-height:1.85; }
 .blog-body table { margin:18px 0; }
+.blog-checklist { margin:18px 0; padding:16px 18px; border:1px solid #cfe3d6; border-radius:12px; background:#f3faf5; }
+.blog-checklist strong { display:block; margin-bottom:8px; color:#1f6b3d; font-size:12px; letter-spacing:.04em; }
+.blog-checklist ul { margin:0 !important; padding:0 !important; list-style:none; display:grid; gap:6px; }
+.blog-checklist li { color:#234c33; font-size:13.5px !important; line-height:1.75 !important; }
+.blog-checklist li span { color:#2f8a52; font-weight:800; }
 .blog-note { margin:16px 0; padding:14px 16px; border-radius:10px; background:#f6f7f3; border:1px solid var(--line); }
 .blog-note strong { display:block; margin-bottom:5px; color:var(--blue); font-size:12px; font-weight:800; }
 .blog-note p { margin:0; font-size:13px; line-height:1.8; color:#4e5651; }

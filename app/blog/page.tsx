@@ -30,6 +30,9 @@ export default function BlogIndexPage() {
           <ul className="blog-list">
             {posts.map((post) => (
               <li key={post.slug}>
+                <a className="blog-list-thumb" href={`${basePath}${postPath(post.slug)}`} tabIndex={-1} aria-hidden="true">
+                  <img src={`${basePath}${post.image.src}`} alt="" width={1200} height={630} loading="lazy" />
+                </a>
                 <a href={`${basePath}${postPath(post.slug)}`}>{post.title}</a>
                 <span className="blog-list-cat">{post.category}</span>
                 <p>{post.description}</p>
