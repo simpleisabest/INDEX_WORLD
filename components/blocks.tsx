@@ -4,6 +4,7 @@ import Image from "next/image";
 import { useLocale } from "@/components/locale-provider";
 import { FamilyGrid } from "@/components/family-grid";
 import { MascotMark } from "@/components/brand/mascot-mark";
+import { HeaderShareButton } from "@/components/header-share-button";
 import { localeNames, locales, type Locale } from "@/lib/i18n/config";
 import { DiscoveryBlock } from "@/components/discovery-block";
 import { latestPopulationObservation, populationObservations } from "@/lib/data/population";
@@ -42,6 +43,7 @@ export function HeaderBlock() {
             {locales.map((code) => <option key={code} value={code}>{localeNames[code]}</option>)}
           </select>
         </label>
+        <HeaderShareButton label={t("share.action")} copied={t("share.copied")} failed={t("share.failed")} title="INDEX WORLD" />
       </nav>
     </header>
   );
