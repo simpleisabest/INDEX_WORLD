@@ -134,7 +134,6 @@ const ko: Partial<Record<TranslationKey,string>> = {
   "family.name.5":"INDEX WORLD",
   "family.name.6":"NEOS TOOLS",
   "family.name.7":"WINNER TRADING X",
-  "family.name.8":"KKOTBARO",
   "family.tag.0":"스토어 · 매거진",
   "family.tag.1":"DB · 퍼널 자동화",
   "family.tag.2":"백링크 · 진단",
@@ -143,7 +142,6 @@ const ko: Partial<Record<TranslationKey,string>> = {
   "family.tag.5":"데이터 · 지표",
   "family.tag.6":"무료 도구",
   "family.tag.7":"트레이딩 · 모니터링",
-  "family.tag.8":"꽃 주문",
   "family.desc.0":"AI SaaS와 전자책을 모은 스토어이자 매거진 허브",
   "family.desc.1":"동의 기반 7대 업종 퍼널과 자동화 DB",
   "family.desc.2":"공개 채널 백링크 레이더와 링크 진단",
@@ -152,5 +150,4 @@ const ko: Partial<Record<TranslationKey,string>> = {
   "family.desc.5":"세계 경제·물가·통계 지표 레이더",
   "family.desc.6":"개인정보를 지키는 무료 웹 도구 모음",
   "family.desc.7":"트레이딩 API와 전략 모니터링",
-  "family.desc.8":"꽃집·화환 분양과 주문 플랫폼",
 }; export default ko;

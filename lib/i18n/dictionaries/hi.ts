@@ -64,7 +64,7 @@ const hi: Partial<Record<TranslationKey,string>> = {"hero.line1":"दुनि�
   "partners.eyebrow":"उसी टीम की सशुल्क सेवाएँ","partners.title":"जब मुफ़्त टूल काफ़ी न हो","partners.body":"तीनों सेवाएँ इस साइट के उसी संचालक द्वारा चलाई जाती हैं। साइन अप करने से पहले देखें कि हर सेवा में क्या मिलता है और उसका शुल्क क्या है।","partners.bizaitoTagline":"AI दुकान, ई-पुस्तकें और तुरंत काम आने वाला ऑटोमेशन","partners.bizaitoCta":"BIZAITO स्टोर खोलें","partners.dbtalkTagline":"सात उद्योगों के लिए नियम-संगत फ़नल और ग्राहक डेटा ऑटोमेशन","partners.dbtalkCta":"dbtalk देखें","partners.backlinkTagline":"वैश्विक SEO बैकलिंक और टिकाऊ सर्च दृश्यता","partners.backlinkCta":"BACKLINK-SIGNAL देखें",
   // family ecosystem
   "family.eyebrow":"BIZAITO FAMILY",
-  "family.title":"एक इकोसिस्टम, नौ सेवाएँ",
+  "family.title":"एक इकोसिस्टम, आठ सेवाएँ",
   "family.body":"यहाँ की हर सेवा BIZAITO द्वारा ही बनाई और संचालित की जाती है।",
   "family.current":"मौजूदा सेवा",
   "family.visit":"साइट खोलें",
@@ -78,7 +78,6 @@ const hi: Partial<Record<TranslationKey,string>> = {"hero.line1":"दुनि�
   "family.name.5":"INDEX WORLD",
   "family.name.6":"NEOS TOOLS",
   "family.name.7":"WINNER TRADING X",
-  "family.name.8":"KKOTBARO",
   "family.tag.0":"स्टोर · पत्रिका",
   "family.tag.1":"डेटाबेस · फ़नल",
   "family.tag.2":"बैकलिंक · जाँच",
@@ -87,7 +86,6 @@ const hi: Partial<Record<TranslationKey,string>> = {"hero.line1":"दुनि�
   "family.tag.5":"डेटा · संकेतक",
   "family.tag.6":"मुफ़्त टूल",
   "family.tag.7":"ट्रेडिंग · निगरानी",
-  "family.tag.8":"फूल · ऑर्डर",
   "family.desc.0":"AI SaaS और ई-पुस्तकों का स्टोर और पत्रिका केंद्र",
   "family.desc.1":"सात उद्योगों के लिए सहमति-आधारित लीड फ़नल और डेटाबेस",
   "family.desc.2":"सार्वजनिक चैनलों का बैकलिंक रडार और लिंक जाँच",
@@ -96,6 +94,5 @@ const hi: Partial<Record<TranslationKey,string>> = {"hero.line1":"दुनि�
   "family.desc.5":"वैश्विक अर्थव्यवस्था, कीमतों और आंकड़ों का रडार",
   "family.desc.6":"आपकी जानकारी सुरक्षित रखने वाले मुफ़्त वेब टूल",
   "family.desc.7":"ट्रेडिंग API और रणनीति की निगरानी",
-  "family.desc.8":"फूलों की दुकान और हार के ऑर्डर का प्लेटफ़ॉर्म",
   "reward.eyebrow":"पहले उपयोग का इनाम","reward.title":"पहला सशुल्क उपयोग 1+1 इनाम","reward.body":"आपके भुगतान का 100% मुफ़्त पॉइंट के रूप में जोड़ा जाता है। 1,00,000 वॉन (70 डॉलर या अधिक) देने पर 3,00,000 अतिरिक्त पॉइंट मिलते हैं।","reward.case1":"1,00,000 वॉन भुगतान → +4,00,000 पॉइंट · कुल 5,00,000 वॉन मूल्य","reward.case2":"10,00,000 वॉन भुगतान → +13,00,000 पॉइंट · कुल 23,00,000 वॉन मूल्य","reward.terms":"केवल मुफ़्त पॉइंट · नकद वापसी नहीं · केवल प्लेटफ़ॉर्म पर उपयोग · प्रति व्यवसाय एक बार · जारी होने से 90 दिन",
 }; export default hi;

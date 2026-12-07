@@ -64,7 +64,7 @@ const ja: Partial<Record<TranslationKey,string>> = {"hero.line1":"世界を","he
   "partners.eyebrow":"同じチームが運営する有料サービス","partners.title":"無料ツールだけでは足りないとき","partners.body":"3つとも、このサイトと同じ運営者が直接運営しています。登録前に各サイトで提供内容と料金をご確認ください。","partners.bizaitoTagline":"AIショップ・電子書籍・すぐ使える自動化","partners.bizaitoCta":"BIZAITOストアを見る","partners.dbtalkTagline":"7業種の適法なファネルと顧客データ自動化","partners.dbtalkCta":"dbtalkを見る","partners.backlinkTagline":"グローバルSEOの被リンクと持続的な検索露出","partners.backlinkCta":"BACKLINK-SIGNALを見る",
   // family ecosystem
   "family.eyebrow":"BIZAITO FAMILY",
-  "family.title":"ひとつのエコシステム、9つのサービス",
+  "family.title":"ひとつのエコシステム、8つのサービス",
   "family.body":"ここにあるサービスはすべて、BIZAITOが企画・開発・運営しています。",
   "family.current":"現在のサービス",
   "family.visit":"サイトを開く",
@@ -78,7 +78,6 @@ const ja: Partial<Record<TranslationKey,string>> = {"hero.line1":"世界を","he
   "family.name.5":"INDEX WORLD",
   "family.name.6":"NEOS TOOLS",
   "family.name.7":"WINNER TRADING X",
-  "family.name.8":"KKOTBARO",
   "family.tag.0":"ストア・マガジン",
   "family.tag.1":"データベース・導線",
   "family.tag.2":"被リンク・診断",
@@ -87,7 +86,6 @@ const ja: Partial<Record<TranslationKey,string>> = {"hero.line1":"世界を","he
   "family.tag.5":"データ・指標",
   "family.tag.6":"無料ツール",
   "family.tag.7":"取引・監視",
-  "family.tag.8":"花・注文",
   "family.desc.0":"AI SaaSと電子書籍をそろえたストア兼マガジン",
   "family.desc.1":"同意ベースの7業種リード導線と自動データベース",
   "family.desc.2":"公開チャネルの被リンクレーダーとリンク診断",
@@ -96,6 +94,5 @@ const ja: Partial<Record<TranslationKey,string>> = {"hero.line1":"世界を","he
   "family.desc.5":"世界の経済・物価・統計指標レーダー",
   "family.desc.6":"個人情報を守る無料のWebツール集",
   "family.desc.7":"取引APIと戦略モニタリング",
-  "family.desc.8":"花店・花輪の販売と注文プラットフォーム",
   "reward.eyebrow":"初回利用リワード","reward.title":"初回有料利用 1+1 リワード","reward.body":"お支払い金額の100%を無償ポイントで上乗せします。10万ウォン（$70以上）以上のお支払いで30万ポイントを追加付与します。","reward.case1":"10万ウォン決済 → 40万ポイント追加 · 計50万ウォン分利用可能","reward.case2":"100万ウォン決済 → 130万ポイント追加 · 計230万ウォン分利用可能","reward.terms":"無償ポイント · 現金返金不可 · 自社プラットフォーム専用 · 事業者ごとに1回 · 付与日から90日間",
 }; export default ja;

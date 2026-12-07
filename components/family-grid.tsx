@@ -24,7 +24,7 @@ export function FamilyGrid({ current }: { current: string }) {
         </div>
         <div className="family-grid">
           {familySites.map((site, index) => (
-            <article key={site.key} className={site.key === current ? "family-card family-card-current" : "family-card"} data-accent={index % 9}>
+            <article key={site.key} className={site.key === current ? "family-card family-card-current" : "family-card"} data-accent={index % 8}>
               <span className="family-badge" aria-hidden="true">
                 <img className="family-icon" src={`${iconBasePath}/family-icons/${site.key}.png`} alt="" width={40} height={40} loading="lazy" decoding="async" />
               </span>

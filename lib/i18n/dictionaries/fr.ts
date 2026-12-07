@@ -64,7 +64,7 @@ const fr: Partial<Record<TranslationKey,string>> = {"hero.line1":"Voir le monde"
   "partners.eyebrow":"SERVICES PAYANTS DE LA MÊME ÉQUIPE","partners.title":"Quand un outil gratuit ne suffit pas","partners.body":"Les trois services sont gérés par le même éditeur que ce site. Vérifiez ce que chacun comprend et son prix avant de vous inscrire.","partners.bizaitoTagline":"Boutique IA, e-books et automatisations prêtes à l'emploi","partners.bizaitoCta":"Ouvrir la boutique BIZAITO","partners.dbtalkTagline":"Tunnels de vente conformes et automatisation de la base clients pour sept secteurs","partners.dbtalkCta":"Découvrir dbtalk","partners.backlinkTagline":"Backlinks SEO internationaux et visibilité durable","partners.backlinkCta":"Découvrir BACKLINK-SIGNAL",
   // family ecosystem
   "family.eyebrow":"BIZAITO FAMILY",
-  "family.title":"Un écosystème, neuf services",
+  "family.title":"Un écosystème, huit services",
   "family.body":"Tout ce qui est ici est conçu, développé et exploité par BIZAITO.",
   "family.current":"Service actuel",
   "family.visit":"Ouvrir le site",
@@ -78,7 +78,6 @@ const fr: Partial<Record<TranslationKey,string>> = {"hero.line1":"Voir le monde"
   "family.name.5":"INDEX WORLD",
   "family.name.6":"NEOS TOOLS",
   "family.name.7":"WINNER TRADING X",
-  "family.name.8":"KKOTBARO",
   "family.tag.0":"Boutique · Magazine",
   "family.tag.1":"Base de données · Tunnel",
   "family.tag.2":"Liens · Audit",
@@ -87,7 +86,6 @@ const fr: Partial<Record<TranslationKey,string>> = {"hero.line1":"Voir le monde"
   "family.tag.5":"Données · Indicateurs",
   "family.tag.6":"Outils gratuits",
   "family.tag.7":"Trading · Suivi",
-  "family.tag.8":"Fleurs · Commandes",
   "family.desc.0":"Boutique de SaaS d’IA et de livres numériques avec magazine",
   "family.desc.1":"Tunnels de prospects avec consentement pour sept secteurs",
   "family.desc.2":"Radar de liens entrants sur canaux publics et audits de liens",
@@ -96,6 +94,5 @@ const fr: Partial<Record<TranslationKey,string>> = {"hero.line1":"Voir le monde"
   "family.desc.5":"Radar mondial de l’économie, des prix et des statistiques",
   "family.desc.6":"Outils web gratuits qui protègent vos données",
   "family.desc.7":"API de trading et suivi de stratégies",
-  "family.desc.8":"Plateforme de commande de fleuriste et de couronnes",
   "reward.eyebrow":"RÉCOMPENSE DE PREMIER USAGE","reward.title":"Premier usage payant : récompense 1+1","reward.body":"Nous ajoutons des points gratuits égaux à 100 % de votre paiement. À partir de 100 000 wons (70 $ ou plus), 300 000 points supplémentaires sont offerts.","reward.case1":"Paiement de 100 000 wons → +400 000 points · 500 000 wons de valeur totale","reward.case2":"Paiement de 1 000 000 wons → +1 300 000 points · 2 300 000 wons de valeur totale","reward.terms":"Points gratuits uniquement · Aucun remboursement en espèces · Usage sur la plateforme uniquement · Une fois par entreprise · 90 jours après émission",
 }; export default fr;

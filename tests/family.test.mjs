@@ -8,9 +8,9 @@ test('the BIZAITO family grid is translated in all 13 dictionaries', async () =>
   const keys = [
     'family.eyebrow', 'family.title', 'family.body', 'family.current', 'family.visit',
     'family.inquiry', 'family.kakao',
-    ...Array.from({ length: 9 }, (_, index) => `family.name.${index}`),
-    ...Array.from({ length: 9 }, (_, index) => `family.tag.${index}`),
-    ...Array.from({ length: 9 }, (_, index) => `family.desc.${index}`),
+    ...Array.from({ length: 8 }, (_, index) => `family.name.${index}`),
+    ...Array.from({ length: 8 }, (_, index) => `family.tag.${index}`),
+    ...Array.from({ length: 8 }, (_, index) => `family.desc.${index}`),
   ];
   for (const locale of locales) {
     const dictionary = await readFile(new URL(`../lib/i18n/dictionaries/${locale}.ts`, import.meta.url), 'utf8');
@@ -18,14 +18,14 @@ test('the BIZAITO family grid is translated in all 13 dictionaries', async () =>
   }
 });
 
-test('the family card grid sits directly above the home footer and links the nine live services', async () => {
+test('the family card grid sits directly above the home footer and links the eight live services', async () => {
   const blocks = await readFile(new URL('../components/blocks.tsx', import.meta.url), 'utf8');
   assert.ok(blocks.indexOf('<FamilyGrid current="index-world" />') > blocks.indexOf('share-section'));
   assert.ok(blocks.indexOf('<FamilyGrid current="index-world" />') < blocks.indexOf('<footer className="shell footer">'));
   const family = await readFile(new URL('../lib/family.ts', import.meta.url), 'utf8');
   for (const url of [
     'https://www.bizaito.com', 'https://www.dbtalk.biz', 'https://backlinksignal.com', 'https://primecodinglab.com',
-    'https://fixworld.app', 'https://indexworld.app', 'https://neostools.com', 'https://winnertradingx.com', 'https://kkotbaro.tiny-rice-0de9.workers.dev',
+    'https://fixworld.app', 'https://indexworld.app', 'https://neostools.com', 'https://winnertradingx.com',
   ]) assert.ok(family.includes(url), url);
 });
 

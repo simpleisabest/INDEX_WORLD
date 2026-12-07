@@ -64,7 +64,7 @@ const de: Partial<Record<TranslationKey,string>> = {"hero.line1":"Die Welt","her
   "partners.eyebrow":"KOSTENPFLICHTIGE DIENSTE AUS DEM GLEICHEN TEAM","partners.title":"Wenn ein kostenloses Werkzeug nicht reicht","partners.body":"Alle drei Dienste betreibt derselbe Anbieter wie diese Website. Prüfe vor der Anmeldung, was jeweils enthalten ist und was es kostet.","partners.bizaitoTagline":"KI-Laden, E-Books und sofort nutzbare Automatisierung","partners.bizaitoCta":"BIZAITO-Laden öffnen","partners.dbtalkTagline":"Rechtskonforme Funnels und Kunden-Datenbank-Automatisierung für sieben Branchen","partners.dbtalkCta":"dbtalk ansehen","partners.backlinkTagline":"Globale SEO-Backlinks und dauerhafte Sichtbarkeit","partners.backlinkCta":"BACKLINK-SIGNAL ansehen",
   // family ecosystem
   "family.eyebrow":"BIZAITO FAMILY",
-  "family.title":"Ein Ökosystem, neun Dienste",
+  "family.title":"Ein Ökosystem, acht Dienste",
   "family.body":"Alles hier wird von BIZAITO geplant, gebaut und betrieben.",
   "family.current":"Aktueller Dienst",
   "family.visit":"Website öffnen",
@@ -78,7 +78,6 @@ const de: Partial<Record<TranslationKey,string>> = {"hero.line1":"Die Welt","her
   "family.name.5":"INDEX WORLD",
   "family.name.6":"NEOS TOOLS",
   "family.name.7":"WINNER TRADING X",
-  "family.name.8":"KKOTBARO",
   "family.tag.0":"Shop · Magazin",
   "family.tag.1":"Datenbank · Funnel",
   "family.tag.2":"Backlinks · Prüfung",
@@ -87,7 +86,6 @@ const de: Partial<Record<TranslationKey,string>> = {"hero.line1":"Die Welt","her
   "family.tag.5":"Daten · Kennzahlen",
   "family.tag.6":"Kostenlose Tools",
   "family.tag.7":"Trading · Monitoring",
-  "family.tag.8":"Blumen · Bestellung",
   "family.desc.0":"Shop für KI-SaaS und E-Books mit eigenem Magazin",
   "family.desc.1":"Einwilligungsbasierte Interessenten-Funnel für sieben Branchen",
   "family.desc.2":"Backlink-Radar für öffentliche Kanäle und Link-Prüfungen",
@@ -96,6 +94,5 @@ const de: Partial<Record<TranslationKey,string>> = {"hero.line1":"Die Welt","her
   "family.desc.5":"Radar für Weltwirtschaft, Preise und Statistik",
   "family.desc.6":"Kostenlose Web-Werkzeuge, die Ihre Daten schützen",
   "family.desc.7":"Trading-APIs und Strategie-Monitoring",
-  "family.desc.8":"Bestellplattform für Blumenläden und Kränze",
   "reward.eyebrow":"ERSTE-NUTZUNG-PRÄMIE","reward.title":"Erste bezahlte Nutzung: 1+1-Prämie","reward.body":"Wir schreiben dir Gratis-Punkte in Höhe von 100 % deiner Zahlung gut. Ab 100.000 Won (70 $ oder mehr) kommen 300.000 Punkte extra dazu.","reward.case1":"Zahlung 100.000 Won → +400.000 Punkte · 500.000 Won Gesamtwert","reward.case2":"Zahlung 1.000.000 Won → +1.300.000 Punkte · 2.300.000 Won Gesamtwert","reward.terms":"Nur Gratis-Punkte · Keine Barauszahlung · Nur auf der Plattform nutzbar · Einmal je Unternehmen · 90 Tage ab Vergabe",
 }; export default de;
