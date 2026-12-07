@@ -95,4 +95,5 @@ const zhTW: Partial<Record<TranslationKey,string>> = {"hero.line1":"用數據","
   "family.desc.6":"守護個人資料的免費網頁工具",
   "family.desc.7":"交易 API 與策略監控",
   "reward.eyebrow":"首次使用回饋","reward.title":"首次付費使用 1+1 回饋","reward.body":"依付款金額的 100% 贈送免費點數。單筆支付滿 10 萬韓元（70 美元以上）另加贈 30 萬點數。","reward.case1":"支付 10 萬韓元 → 加贈 40 萬點數 · 共可使用 50 萬韓元","reward.case2":"支付 100 萬韓元 → 加贈 130 萬點數 · 共可使用 230 萬韓元","reward.terms":"僅限免費點數 · 不可兌換現金 · 僅限本平台使用 · 每個商家限一次 · 自發放日起 90 天",
+  "lang.search":"搜尋語言","lang.popular":"常用語言","lang.all":"全部語言","lang.empty":"找不到該語言。",
 }; export default zhTW;

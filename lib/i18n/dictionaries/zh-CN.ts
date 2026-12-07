@@ -95,4 +95,5 @@ const zhCN: Partial<Record<TranslationKey,string>> = {"hero.line1":"用数据","
   "family.desc.6":"保护个人信息的免费网页工具",
   "family.desc.7":"交易 API 与策略监控",
   "reward.eyebrow":"首次使用奖励","reward.title":"首次付费使用 1+1 奖励","reward.body":"按付款金额的 100% 赠送免费积分。单笔支付满 10 万韩元（70 美元以上）另加赠 30 万积分。","reward.case1":"支付 10 万韩元 → 加赠 40 万积分 · 共可使用 50 万韩元","reward.case2":"支付 100 万韩元 → 加赠 130 万积分 · 共可使用 230 万韩元","reward.terms":"仅限免费积分 · 不可兑换现金 · 仅限本平台使用 · 每个商户限一次 · 自发放日起 90 天",
+  "lang.search":"搜索语言","lang.popular":"常用语言","lang.all":"全部语言","lang.empty":"没有找到该语言。",
 }; export default zhCN;

@@ -150,4 +150,5 @@ const ko: Partial<Record<TranslationKey,string>> = {
   "family.desc.5":"세계 경제·물가·통계 지표 레이더",
   "family.desc.6":"개인정보를 지키는 무료 웹 도구 모음",
   "family.desc.7":"트레이딩 API와 전략 모니터링",
+  "lang.search":"언어 검색","lang.popular":"인기 언어","lang.all":"전체 언어","lang.empty":"해당 언어가 없습니다.",
 }; export default ko;

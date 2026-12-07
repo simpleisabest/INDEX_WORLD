@@ -2,6 +2,7 @@ import type { Metadata, Viewport } from "next";
 import "./globals.css";
 import { LocaleProvider } from "@/components/locale-provider";
 import { PixelTracker } from "@/components/pixel/pixel-tracker";
+import { ServiceWorkerRegistration } from "@/components/service-worker-registration";
 
 const basePath = process.env.NEXT_PUBLIC_BASE_PATH ?? "";
 const isPreview = basePath === "/preview";
@@ -14,11 +15,15 @@ export const metadata: Metadata = {
   alternates: { canonical: "/" },
   manifest: `${basePath}/manifest.webmanifest`,
   icons: {
+    // Circular official mark, transparent background: the tab and the Android
+    // install icon show the logo itself, never a black plate behind it.
     icon: [
       { url: `${basePath}/favicon.ico`, sizes: "16x16 32x32 48x48" },
       { url: `${basePath}/icons/favicon-16x16.png`, type: "image/png", sizes: "16x16" },
       { url: `${basePath}/icons/favicon-32x32.png`, type: "image/png", sizes: "32x32" },
       { url: `${basePath}/icons/favicon-48x48.png`, type: "image/png", sizes: "48x48" },
+      { url: `${basePath}/icons/app-icon-192.png`, type: "image/png", sizes: "192x192" },
+      { url: `${basePath}/icons/app-icon-512.png`, type: "image/png", sizes: "512x512" },
     ],
     apple: [{ url: `${basePath}/icons/apple-touch-icon.png`, sizes: "180x180", type: "image/png" }],
     shortcut: `${basePath}/favicon.ico`,
@@ -47,7 +52,11 @@ export default function RootLayout({ children }: Readonly<{ children: React.Reac
   return (
     <html lang="ko">
       <head>{!isPreview && <script async src={`https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=${adsenseClient}`} crossOrigin="anonymous" />}</head>
-      <body><LocaleProvider>{children}</LocaleProvider><PixelTracker /></body>
+      <body>
+        <LocaleProvider>{children}</LocaleProvider>
+        <PixelTracker />
+        <ServiceWorkerRegistration />
+      </body>
     </html>
   );
 }

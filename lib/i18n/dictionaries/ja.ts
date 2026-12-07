@@ -95,4 +95,5 @@ const ja: Partial<Record<TranslationKey,string>> = {"hero.line1":"世界を","he
   "family.desc.6":"個人情報を守る無料のWebツール集",
   "family.desc.7":"取引APIと戦略モニタリング",
   "reward.eyebrow":"初回利用リワード","reward.title":"初回有料利用 1+1 リワード","reward.body":"お支払い金額の100%を無償ポイントで上乗せします。10万ウォン（$70以上）以上のお支払いで30万ポイントを追加付与します。","reward.case1":"10万ウォン決済 → 40万ポイント追加 · 計50万ウォン分利用可能","reward.case2":"100万ウォン決済 → 130万ポイント追加 · 計230万ウォン分利用可能","reward.terms":"無償ポイント · 現金返金不可 · 自社プラットフォーム専用 · 事業者ごとに1回 · 付与日から90日間",
+  "lang.search":"言語を検索","lang.popular":"人気の言語","lang.all":"すべての言語","lang.empty":"該当する言語がありません。",
 }; export default ja;
