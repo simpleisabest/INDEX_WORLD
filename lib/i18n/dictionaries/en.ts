@@ -153,6 +153,7 @@ const en = {
   "family.desc.5":"Global economy, prices and statistics indicators",
   "family.desc.6":"Free web utilities that keep your data private",
   "family.desc.7":"Trading APIs and strategy monitoring",
+  "lang.search":"Search languages","lang.popular":"Popular","lang.all":"All languages","lang.empty":"No language found.",
 } as const;
 export default en;
 export type TranslationKey = keyof typeof en;

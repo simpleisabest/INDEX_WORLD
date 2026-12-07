@@ -95,4 +95,5 @@ const fr: Partial<Record<TranslationKey,string>> = {"hero.line1":"Voir le monde"
   "family.desc.6":"Outils web gratuits qui protègent vos données",
   "family.desc.7":"API de trading et suivi de stratégies",
   "reward.eyebrow":"RÉCOMPENSE DE PREMIER USAGE","reward.title":"Premier usage payant : récompense 1+1","reward.body":"Nous ajoutons des points gratuits égaux à 100 % de votre paiement. À partir de 100 000 wons (70 $ ou plus), 300 000 points supplémentaires sont offerts.","reward.case1":"Paiement de 100 000 wons → +400 000 points · 500 000 wons de valeur totale","reward.case2":"Paiement de 1 000 000 wons → +1 300 000 points · 2 300 000 wons de valeur totale","reward.terms":"Points gratuits uniquement · Aucun remboursement en espèces · Usage sur la plateforme uniquement · Une fois par entreprise · 90 jours après émission",
+  "lang.search":"Rechercher une langue","lang.popular":"Langues populaires","lang.all":"Toutes les langues","lang.empty":"Aucune langue trouvée.",
 }; export default fr;

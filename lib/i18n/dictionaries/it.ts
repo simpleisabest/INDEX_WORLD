@@ -95,4 +95,5 @@ const it: Partial<Record<TranslationKey,string>> = {"hero.line1":"Guarda il mond
   "family.desc.6":"Strumenti web gratuiti che tutelano i tuoi dati",
   "family.desc.7":"API di trading e monitoraggio delle strategie",
   "reward.eyebrow":"PREMIO PRIMO UTILIZZO","reward.title":"Primo uso a pagamento: premio 1+1","reward.body":"Aggiungiamo punti gratuiti pari al 100% del pagamento. Con 100.000 won (70 $ o più) aggiungiamo 300.000 punti extra.","reward.case1":"Pagamento di 100.000 won → +400.000 punti · 500.000 won di valore totale","reward.case2":"Pagamento di 1.000.000 won → +1.300.000 punti · 2.300.000 won di valore totale","reward.terms":"Solo punti gratuiti · Nessun rimborso in contanti · Solo sulla piattaforma · Una volta per azienda · 90 giorni dall'emissione",
+  "lang.search":"Cerca lingue","lang.popular":"Lingue popolari","lang.all":"Tutte le lingue","lang.empty":"Nessuna lingua trovata.",
 }; export default it;
