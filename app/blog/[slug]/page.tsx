@@ -208,6 +208,18 @@ export default async function BlogPostPage({ params }: PageProps) {
           ))}
         </ul>
 
+        {post.recommend ? (
+          <p className="blog-cta">
+            <strong>{post.recommend.heading}</strong>
+            {post.recommend.body}
+            <span>
+              <a href={post.recommend.href} target="_blank" rel="noopener noreferrer">
+                {post.recommend.name} — {post.recommend.tagline} {post.recommend.cta}
+              </a>
+            </span>
+          </p>
+        ) : null}
+
         <p className="blog-disclaimer">{blogDisclaimer}</p>
 
         <section className="blog-related" aria-labelledby="blog-related-title">

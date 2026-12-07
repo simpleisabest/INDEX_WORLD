@@ -43,6 +43,11 @@ export type BlogPost = {
   image: { src: string; alt: string };
   /** Light tag chips under the article. */
   hashtags: string[];
+  /**
+   * One optional recommendation card for a sister site run by the same operator.
+   * All visible words live in the post data so the layout stays free of copy.
+   */
+  recommend?: { heading: string; name: string; tagline: string; body: string; href: string; cta: string };
 };
 
 export const blogDisclaimer =
