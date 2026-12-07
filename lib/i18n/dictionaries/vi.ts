@@ -64,7 +64,7 @@ const vi: Partial<Record<TranslationKey,string>> = {"hero.line1":"Nhìn thế gi
   "partners.eyebrow":"DỊCH VỤ TRẢ PHÍ CỦA CÙNG ĐỘI NGŨ","partners.title":"Khi công cụ miễn phí chưa đủ","partners.body":"Cả ba dịch vụ đều do cùng đơn vị vận hành với trang này. Hãy xem mỗi dịch vụ gồm những gì và giá bao nhiêu trước khi đăng ký.","partners.bizaitoTagline":"Cửa hàng AI, sách điện tử và tự động hóa dùng ngay","partners.bizaitoCta":"Mở cửa hàng BIZAITO","partners.dbtalkTagline":"Phễu bán hàng hợp pháp và tự động hóa dữ liệu khách hàng cho bảy ngành","partners.dbtalkCta":"Xem dbtalk","partners.backlinkTagline":"Backlink SEO toàn cầu và hiển thị bền vững","partners.backlinkCta":"Xem BACKLINK-SIGNAL",
   // family ecosystem
   "family.eyebrow":"BIZAITO FAMILY",
-  "family.title":"Một hệ sinh thái, chín dịch vụ",
+  "family.title":"Một hệ sinh thái, tám dịch vụ",
   "family.body":"Mọi dịch vụ ở đây đều do BIZAITO tự thiết kế, xây dựng và vận hành.",
   "family.current":"Dịch vụ hiện tại",
   "family.visit":"Mở trang",
@@ -78,7 +78,6 @@ const vi: Partial<Record<TranslationKey,string>> = {"hero.line1":"Nhìn thế gi
   "family.name.5":"INDEX WORLD",
   "family.name.6":"NEOS TOOLS",
   "family.name.7":"WINNER TRADING X",
-  "family.name.8":"KKOTBARO",
   "family.tag.0":"Cửa hàng · Tạp chí",
   "family.tag.1":"Dữ liệu · Phễu",
   "family.tag.2":"Liên kết · Kiểm tra",
@@ -87,7 +86,6 @@ const vi: Partial<Record<TranslationKey,string>> = {"hero.line1":"Nhìn thế gi
   "family.tag.5":"Dữ liệu · Chỉ số",
   "family.tag.6":"Công cụ miễn phí",
   "family.tag.7":"Giao dịch · Giám sát",
-  "family.tag.8":"Hoa · Đặt hàng",
   "family.desc.0":"Cửa hàng SaaS AI và sách điện tử kèm tạp chí",
   "family.desc.1":"Phễu khách hàng dựa trên sự đồng ý cho bảy ngành",
   "family.desc.2":"Radar liên kết ngược trên kênh công khai và kiểm tra liên kết",
@@ -96,6 +94,5 @@ const vi: Partial<Record<TranslationKey,string>> = {"hero.line1":"Nhìn thế gi
   "family.desc.5":"Radar kinh tế, giá cả và thống kê toàn cầu",
   "family.desc.6":"Bộ công cụ web miễn phí bảo vệ dữ liệu của bạn",
   "family.desc.7":"API giao dịch và giám sát chiến lược",
-  "family.desc.8":"Nền tảng đặt hoa và vòng hoa cho cửa hàng hoa",
   "reward.eyebrow":"THƯỞNG LẦN DÙNG ĐẦU","reward.title":"Lần sử dụng trả phí đầu tiên: thưởng 1+1","reward.body":"Chúng tôi cộng điểm miễn phí bằng 100% số tiền bạn thanh toán. Thanh toán từ 100.000 won (70 USD trở lên) được cộng thêm 300.000 điểm.","reward.case1":"Thanh toán 100.000 won → +400.000 điểm · dùng được tổng 500.000 won","reward.case2":"Thanh toán 1.000.000 won → +1.300.000 điểm · dùng được tổng 2.300.000 won","reward.terms":"Chỉ là điểm miễn phí · Không hoàn tiền mặt · Chỉ dùng trên nền tảng · Mỗi doanh nghiệp một lần · 90 ngày kể từ ngày cấp",
 }; export default vi;

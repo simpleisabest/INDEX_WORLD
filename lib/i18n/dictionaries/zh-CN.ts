@@ -64,7 +64,7 @@ const zhCN: Partial<Record<TranslationKey,string>> = {"hero.line1":"用数据","
   "partners.eyebrow":"同一团队运营的付费服务","partners.title":"免费工具不够用时","partners.body":"三项服务都由本站的同一位运营者直接运营。注册前请先在各网站确认服务范围和价格。","partners.bizaitoTagline":"AI 商店、电子书与即用型自动化","partners.bizaitoCta":"打开 BIZAITO 商店","partners.dbtalkTagline":"七大行业合规漏斗与客户数据自动化","partners.dbtalkCta":"了解 dbtalk","partners.backlinkTagline":"全球 SEO 外链与持续曝光资产","partners.backlinkCta":"了解 BACKLINK-SIGNAL",
   // family ecosystem
   "family.eyebrow":"BIZAITO FAMILY",
-  "family.title":"一个生态，九项服务",
+  "family.title":"一个生态，八项服务",
   "family.body":"这里的每项服务都由 BIZAITO 亲自策划、开发和运营。",
   "family.current":"当前服务",
   "family.visit":"打开网站",
@@ -78,7 +78,6 @@ const zhCN: Partial<Record<TranslationKey,string>> = {"hero.line1":"用数据","
   "family.name.5":"INDEX WORLD",
   "family.name.6":"NEOS TOOLS",
   "family.name.7":"WINNER TRADING X",
-  "family.name.8":"KKOTBARO",
   "family.tag.0":"商店 · 杂志",
   "family.tag.1":"数据库 · 漏斗",
   "family.tag.2":"外链 · 诊断",
@@ -87,7 +86,6 @@ const zhCN: Partial<Record<TranslationKey,string>> = {"hero.line1":"用数据","
   "family.tag.5":"数据 · 指标",
   "family.tag.6":"免费工具",
   "family.tag.7":"交易 · 监控",
-  "family.tag.8":"鲜花 · 订购",
   "family.desc.0":"汇集 AI SaaS 与电子书的商店和杂志中心",
   "family.desc.1":"面向七大行业的合规线索漏斗与自动化数据库",
   "family.desc.2":"公开渠道外链雷达与链接诊断",
@@ -96,6 +94,5 @@ const zhCN: Partial<Record<TranslationKey,string>> = {"hero.line1":"用数据","
   "family.desc.5":"全球经济、物价与统计指标雷达",
   "family.desc.6":"保护个人信息的免费网页工具",
   "family.desc.7":"交易 API 与策略监控",
-  "family.desc.8":"花店与花圈的销售和订购平台",
   "reward.eyebrow":"首次使用奖励","reward.title":"首次付费使用 1+1 奖励","reward.body":"按付款金额的 100% 赠送免费积分。单笔支付满 10 万韩元（70 美元以上）另加赠 30 万积分。","reward.case1":"支付 10 万韩元 → 加赠 40 万积分 · 共可使用 50 万韩元","reward.case2":"支付 100 万韩元 → 加赠 130 万积分 · 共可使用 230 万韩元","reward.terms":"仅限免费积分 · 不可兑换现金 · 仅限本平台使用 · 每个商户限一次 · 自发放日起 90 天",
 }; export default zhCN;

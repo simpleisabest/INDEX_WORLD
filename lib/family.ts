@@ -14,7 +14,6 @@ export const familySites = [
   { key: "index-world", iconSrc: "/family-icons/index-world.png", url: "https://indexworld.app", icon: "chart" },
   { key: "neos-tools", iconSrc: "/family-icons/neos-tools.png", url: "https://neostools.com", icon: "grid" },
   { key: "winner-trading-x", iconSrc: "/family-icons/winner-trading-x.png", url: "https://winnertradingx.com", icon: "candles" },
-  { key: "kkotbaro", iconSrc: "/family-icons/kkotbaro.png", url: "https://kkotbaro.tiny-rice-0de9.workers.dev", icon: "flower" },
 ] as const satisfies readonly { key: string; iconSrc: string; url: string; icon: FamilyIcon }[];
 
 export const familyContact = {
@@ -36,15 +35,15 @@ export const familyIcons: Record<FamilyIcon, readonly string[]> = {
 
 export const familyTagKeys = [
   "family.tag.0", "family.tag.1", "family.tag.2", "family.tag.3", "family.tag.4",
-  "family.tag.5", "family.tag.6", "family.tag.7", "family.tag.8",
+  "family.tag.5", "family.tag.6", "family.tag.7",
 ] as const;
 
 export const familyDescriptionKeys = [
   "family.desc.0", "family.desc.1", "family.desc.2", "family.desc.3", "family.desc.4",
-  "family.desc.5", "family.desc.6", "family.desc.7", "family.desc.8",
+  "family.desc.5", "family.desc.6", "family.desc.7",
 ] as const;
 
 export const familyNameKeys = [
   "family.name.0", "family.name.1", "family.name.2", "family.name.3", "family.name.4",
-  "family.name.5", "family.name.6", "family.name.7", "family.name.8",
+  "family.name.5", "family.name.6", "family.name.7",
 ] as const;

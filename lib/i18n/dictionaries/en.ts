@@ -123,7 +123,7 @@ const en = {
   "reward.eyebrow":"FIRST-USE REWARD","reward.title":"First paid use — 1+1 reward","reward.body":"We add free points equal to 100% of your payment. Pay ₩100,000 ($70 or more) and get 300,000 extra points.","reward.case1":"₩100,000 payment → +400,000 points · ₩500,000 total value","reward.case2":"₩1,000,000 payment → +1,300,000 points · ₩2,300,000 total value","reward.terms":"Free points only · No cash refund · Platform use only · Once per business · 90 days from issue",
   // family ecosystem
   "family.eyebrow":"BIZAITO FAMILY",
-  "family.title":"One ecosystem, nine services",
+  "family.title":"One ecosystem, eight services",
   "family.body":"Everything here is designed, built and run by BIZAITO.",
   "family.current":"Current service",
   "family.visit":"Open site",
@@ -137,7 +137,6 @@ const en = {
   "family.name.5":"INDEX WORLD",
   "family.name.6":"NEOS TOOLS",
   "family.name.7":"WINNER TRADING X",
-  "family.name.8":"KKOTBARO",
   "family.tag.0":"Store · Magazine",
   "family.tag.1":"Database · Funnel",
   "family.tag.2":"Backlinks · Audit",
@@ -146,7 +145,6 @@ const en = {
   "family.tag.5":"Data · Indicators",
   "family.tag.6":"Free tools",
   "family.tag.7":"Trading · Monitor",
-  "family.tag.8":"Flowers · Orders",
   "family.desc.0":"AI SaaS and e-book store with a publishing hub",
   "family.desc.1":"Consent-based lead funnels for seven industries",
   "family.desc.2":"Public-channel backlink radar and link audits",
@@ -155,7 +153,6 @@ const en = {
   "family.desc.5":"Global economy, prices and statistics indicators",
   "family.desc.6":"Free web utilities that keep your data private",
   "family.desc.7":"Trading APIs and strategy monitoring",
-  "family.desc.8":"Florist and wreath ordering platform",
 } as const;
 export default en;
 export type TranslationKey = keyof typeof en;

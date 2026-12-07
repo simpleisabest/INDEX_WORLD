@@ -64,7 +64,7 @@ const id: Partial<Record<TranslationKey,string>> = {"hero.line1":"Lihat dunia","
   "partners.eyebrow":"LAYANAN BERBAYAR DARI TIM YANG SAMA","partners.title":"Saat alat gratis tidak cukup","partners.body":"Ketiga layanan dijalankan oleh operator yang sama dengan situs ini. Periksa isi dan harga masing-masing sebelum mendaftar.","partners.bizaitoTagline":"Toko AI, e-book, dan otomasi siap pakai","partners.bizaitoCta":"Buka toko BIZAITO","partners.dbtalkTagline":"Funnel yang patuh aturan dan otomasi basis data pelanggan untuk tujuh industri","partners.dbtalkCta":"Lihat dbtalk","partners.backlinkTagline":"Backlink SEO global dan visibilitas pencarian jangka panjang","partners.backlinkCta":"Lihat BACKLINK-SIGNAL",
   // family ecosystem
   "family.eyebrow":"BIZAITO FAMILY",
-  "family.title":"Satu ekosistem, sembilan layanan",
+  "family.title":"Satu ekosistem, delapan layanan",
   "family.body":"Semua layanan di sini dirancang, dibangun, dan dijalankan oleh BIZAITO.",
   "family.current":"Layanan saat ini",
   "family.visit":"Buka situs",
@@ -78,7 +78,6 @@ const id: Partial<Record<TranslationKey,string>> = {"hero.line1":"Lihat dunia","
   "family.name.5":"INDEX WORLD",
   "family.name.6":"NEOS TOOLS",
   "family.name.7":"WINNER TRADING X",
-  "family.name.8":"KKOTBARO",
   "family.tag.0":"Toko · Majalah",
   "family.tag.1":"Basis data · Corong",
   "family.tag.2":"Tautan balik · Audit",
@@ -87,7 +86,6 @@ const id: Partial<Record<TranslationKey,string>> = {"hero.line1":"Lihat dunia","
   "family.tag.5":"Data · Indikator",
   "family.tag.6":"Alat gratis",
   "family.tag.7":"Trading · Pemantauan",
-  "family.tag.8":"Bunga · Pesanan",
   "family.desc.0":"Toko SaaS AI dan buku digital dengan pusat majalah",
   "family.desc.1":"Corong prospek berbasis persetujuan untuk tujuh industri",
   "family.desc.2":"Radar backlink kanal publik dan audit tautan",
@@ -96,6 +94,5 @@ const id: Partial<Record<TranslationKey,string>> = {"hero.line1":"Lihat dunia","
   "family.desc.5":"Radar ekonomi, harga, dan statistik dunia",
   "family.desc.6":"Alat web gratis yang menjaga privasi data Anda",
   "family.desc.7":"API trading dan pemantauan strategi",
-  "family.desc.8":"Platform pesanan toko bunga dan karangan bunga",
   "reward.eyebrow":"REWARD PEMAKAIAN PERTAMA","reward.title":"Pemakaian berbayar pertama: reward 1+1","reward.body":"Kami menambahkan poin gratis sebesar 100% dari pembayaran Anda. Bayar 100.000 won (US$70 atau lebih) dan dapatkan tambahan 300.000 poin.","reward.case1":"Pembayaran 100.000 won → +400.000 poin · total nilai 500.000 won","reward.case2":"Pembayaran 1.000.000 won → +1.300.000 poin · total nilai 2.300.000 won","reward.terms":"Hanya poin gratis · Tidak dapat diuangkan · Hanya untuk platform ini · Sekali per usaha · 90 hari sejak diterbitkan",
 }; export default id;
