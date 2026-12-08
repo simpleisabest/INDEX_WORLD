@@ -1,20 +1,22 @@
 /**
  * The BIZAITO family card grid shown above the INDEX WORLD footer.
- * Brands, live URLs and icon geometry only; every label comes from the locale
- * dictionary so all 13 languages stay in one place.
+ * Brands, live URLs, logo icons and the live screen thumbnails only; every
+ * label comes from the locale dictionary so all 13 languages stay in one place.
+ * `shotSrc` files under /family-shots are 640x400 WebP captures of each site's
+ * own first screen (the operator's own pages, no third-party artwork).
  */
 export type FamilyIcon = "store" | "database" | "link" | "cap" | "wrench" | "chart" | "grid" | "candles" | "flower";
 
 export const familySites = [
-  { key: "bizaito", iconSrc: "/family-icons/bizaito.png", url: "https://www.bizaito.com", icon: "store" },
-  { key: "dbtalk", iconSrc: "/family-icons/dbtalk.png", url: "https://www.dbtalk.biz", icon: "database" },
-  { key: "backlink-signal", iconSrc: "/family-icons/backlink-signal.png", url: "https://backlinksignal.com", icon: "link" },
-  { key: "prime-coding-lab", iconSrc: "/family-icons/prime-coding-lab.png", url: "https://primecodinglab.com", icon: "cap" },
-  { key: "fix-world", iconSrc: "/family-icons/fix-world.png", url: "https://fixworld.app", icon: "wrench" },
-  { key: "index-world", iconSrc: "/family-icons/index-world.png", url: "https://indexworld.app", icon: "chart" },
-  { key: "neos-tools", iconSrc: "/family-icons/neos-tools.png", url: "https://neostools.com", icon: "grid" },
-  { key: "winner-trading-x", iconSrc: "/family-icons/winner-trading-x.png", url: "https://winnertradingx.com", icon: "candles" },
-] as const satisfies readonly { key: string; iconSrc: string; url: string; icon: FamilyIcon }[];
+  { key: "bizaito", iconSrc: "/family-icons/bizaito.png", shotSrc: "/family-shots/bizaito.webp", url: "https://www.bizaito.com", icon: "store" },
+  { key: "dbtalk", iconSrc: "/family-icons/dbtalk.png", shotSrc: "/family-shots/dbtalk.webp", url: "https://www.dbtalk.biz", icon: "database" },
+  { key: "backlink-signal", iconSrc: "/family-icons/backlink-signal.png", shotSrc: "/family-shots/backlink-signal.webp", url: "https://backlinksignal.com", icon: "link" },
+  { key: "prime-coding-lab", iconSrc: "/family-icons/prime-coding-lab.png", shotSrc: "/family-shots/prime-coding-lab.webp", url: "https://primecodinglab.com", icon: "cap" },
+  { key: "fix-world", iconSrc: "/family-icons/fix-world.png", shotSrc: "/family-shots/fix-world.webp", url: "https://fixworld.app", icon: "wrench" },
+  { key: "index-world", iconSrc: "/family-icons/index-world.png", shotSrc: "/family-shots/index-world.webp", url: "https://indexworld.app", icon: "chart" },
+  { key: "neos-tools", iconSrc: "/family-icons/neos-tools.png", shotSrc: "/family-shots/neos-tools.webp", url: "https://neostools.com", icon: "grid" },
+  { key: "winner-trading-x", iconSrc: "/family-icons/winner-trading-x.png", shotSrc: "/family-shots/winner-trading-x.webp", url: "https://winnertradingx.com", icon: "candles" },
+] as const satisfies readonly { key: string; iconSrc: string; shotSrc: string; url: string; icon: FamilyIcon }[];
 
 export const familyContact = {
   email: "simpleisabest@gmail.com",
