@@ -87,6 +87,36 @@ test('blog: chrome links resolve to the existing site sections', () => {
   for (const item of blogChrome.nav) assert.ok(item.href.startsWith('/') && item.href.endsWith('/'), item.href);
 });
 
+test('blog: in-body figures and recommendation cards point at real files', () => {
+  for (const post of blogPosts) {
+    const blocks = post.sections.flatMap((section) => section.blocks);
+    const figures = blocks.filter((block) => block.type === 'image');
+    assert.equal(new Set(figures.map((figure) => figure.src)).size, figures.length, `${post.slug}: duplicate figure`);
+    for (const figure of figures) {
+      assert.match(figure.src, /^\/blog\/[a-z0-9-]+\.(svg|webp|png|jpg)$/, figure.src);
+      assert.ok(existsSync(`public${figure.src}`), `${post.slug}: figure missing ${figure.src}`);
+      assert.ok(figure.alt.length > 10, `${post.slug}: figure alt`);
+      assert.ok(figure.caption.length > 10, `${post.slug}: figure caption`);
+    }
+    for (const card of post.recommends ?? []) {
+      assert.match(card.icon, /^\/family-icons\/[a-z0-9-]+\.png$/, `${post.slug}: ${card.icon}`);
+      assert.ok(existsSync(`public${card.icon}`), `${post.slug}: recommend logo missing`);
+      assert.ok(existsSync(`public${card.shot}`), `${post.slug}: recommend screen missing ${card.shot}`);
+      assert.ok(card.shotAlt.length > 10, `${post.slug}: recommend screen alt`);
+      assert.ok(card.points.length > 0, `${post.slug}: recommend points`);
+    }
+    for (const block of blocks.filter((item) => item.type === 'links')) {
+      for (const item of block.items) assert.match(item.href, /^\/(blog|korea|guides|methodology)\/[a-z0-9-]+\/$/, item.href);
+    }
+    assert.ok(!JSON.stringify(post).toLowerCase().includes('ohmyrental'), `${post.slug}: ohmyrental must not appear`);
+  }
+  const guide = blogPost('nominal-vs-ppp-gdp-guide');
+  assert.ok(guide, 'nominal-vs-ppp-gdp-guide');
+  const figures = guide.sections.flatMap((section) => section.blocks).filter((block) => block.type === 'image');
+  assert.ok(figures.length >= 3 && figures.length <= 5, `${figures.length} figures`);
+  assert.equal(guide.recommends.length, 2);
+});
+
 test('blog: every guide ships a unique thumbnail and hashtag chips', () => {
   for (const post of blogPosts) {
     assert.match(post.image.src, /^\/blog\/[a-z0-9-]+\.svg$/, post.slug);

@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 620" width="1200" height="620" role="img" aria-label="명목 소득을 읽을 때 생기는 환율 착시, 물가 착시, 집계 착시를 세 칸으로 정리한 도표">
+  <rect width="1200" height="620" fill="#ffffff"/>
+  <text x="60" y="62" font-family="'Noto Sans KR','Apple SD Gothic Neo','Malgun Gothic',sans-serif" font-size="32" font-weight="700" fill="#141d47">명목 소득을 읽을 때 생기는 세 가지 착시</text>
+
+  <g>
+    <rect x="60" y="100" width="352" height="440" rx="22" fill="#f6f7f3" stroke="#e3e6df" stroke-width="2"/>
+    <circle cx="100" cy="150" r="24" fill="#141d47"/>
+    <text x="100" y="158" text-anchor="middle" font-family="'Noto Sans KR','Apple SD Gothic Neo',sans-serif" font-size="22" font-weight="700" fill="#ffffff">1</text>
+    <text x="136" y="158" font-family="'Noto Sans KR','Apple SD Gothic Neo','Malgun Gothic',sans-serif" font-size="26" font-weight="700" fill="#141d47">환율 착시</text>
+    <text x="92" y="212" font-family="'Noto Sans KR','Apple SD Gothic Neo','Malgun Gothic',sans-serif" font-size="18" fill="#4b5563">원화로는 그대로인데</text>
+    <text x="92" y="240" font-family="'Noto Sans KR','Apple SD Gothic Neo','Malgun Gothic',sans-serif" font-size="18" fill="#4b5563">환율이 오르면 달러 값은 줄어듭니다.</text>
+    <g stroke="#3f5bd8" stroke-width="3" fill="none">
+      <path d="M96 330 h180" />
+      <path d="M96 330 l0 -26 l-10 10 M96 330 l0 -26 l10 10" stroke-width="0" />
+      <path d="M96 380 h140" />
+    </g>
+    <text x="96" y="316" font-family="'Noto Sans KR','Apple SD Gothic Neo',sans-serif" font-size="16" fill="#6b7280">원화 GDP</text>
+    <text x="96" y="406" font-family="'Noto Sans KR','Apple SD Gothic Neo',sans-serif" font-size="16" fill="#6b7280">달러 GDP</text>
+    <path d="M300 330 l30 0 l-12 -12 m12 12 l-12 12" stroke="#dc2626" stroke-width="3" fill="none"/>
+    <path d="M300 380 l0 0" stroke="none"/>
+    <text x="92" y="486" font-family="'Noto Sans KR','Apple SD Gothic Neo','Malgun Gothic',sans-serif" font-size="17" fill="#141d47" font-weight="700">→ 두 값을 나눠 봐야 실물이 보입니다</text>
+  </g>
+
+  <g>
+    <rect x="424" y="100" width="352" height="440" rx="22" fill="#f6f7f3" stroke="#e3e6df" stroke-width="2"/>
+    <circle cx="464" cy="150" r="24" fill="#3f5bd8"/>
+    <text x="464" y="158" text-anchor="middle" font-family="'Noto Sans KR','Apple SD Gothic Neo',sans-serif" font-size="22" font-weight="700" fill="#ffffff">2</text>
+    <text x="500" y="158" font-family="'Noto Sans KR','Apple SD Gothic Neo','Malgun Gothic',sans-serif" font-size="26" font-weight="700" fill="#141d47">물가 착시</text>
+    <text x="456" y="212" font-family="'Noto Sans KR','Apple SD Gothic Neo','Malgun Gothic',sans-serif" font-size="18" fill="#4b5563">물가가 낮은 나라는</text>
+    <text x="456" y="240" font-family="'Noto Sans KR','Apple SD Gothic Neo','Malgun Gothic',sans-serif" font-size="18" fill="#4b5563">같은 달러로 더 많이 삽니다.</text>
+    <path d="M470 300 h120 l-14 40 h-92 z" fill="#e6ebff" stroke="#3f5bd8" stroke-width="2"/>
+    <circle cx="492" cy="296" r="7" fill="none" stroke="#3f5bd8" stroke-width="2"/>
+    <text x="520" y="332" text-anchor="middle" font-family="'Noto Sans KR','Apple SD Gothic Neo',sans-serif" font-size="20" font-weight="700" fill="#3f5bd8">$1</text>
+    <path d="M636 300 h120 l-14 40 h-92 z" fill="#141d47" fill-opacity="0.08" stroke="#141d47" stroke-width="2"/>
+    <circle cx="658" cy="296" r="7" fill="none" stroke="#141d47" stroke-width="2"/>
+    <text x="686" y="332" text-anchor="middle" font-family="'Noto Sans KR','Apple SD Gothic Neo',sans-serif" font-size="20" font-weight="700" fill="#141d47">$2</text>
+    <text x="456" y="420" font-family="'Noto Sans KR','Apple SD Gothic Neo','Malgun Gothic',sans-serif" font-size="17" fill="#4b5563">명목 1만 달러가</text>
+    <text x="456" y="446" font-family="'Noto Sans KR','Apple SD Gothic Neo','Malgun Gothic',sans-serif" font-size="17" fill="#4b5563">생활 수준은 PPP 1.7만 달러일 수 있습니다.</text>
+    <text x="456" y="486" font-family="'Noto Sans KR','Apple SD Gothic Neo','Malgun Gothic',sans-serif" font-size="17" fill="#141d47" font-weight="700">→ 국제 비교엔 PPP가 맞습니다</text>
+  </g>
+
+  <g>
+    <rect x="788" y="100" width="352" height="440" rx="22" fill="#f6f7f3" stroke="#e3e6df" stroke-width="2"/>
+    <circle cx="828" cy="150" r="24" fill="#141d47"/>
+    <text x="828" y="158" text-anchor="middle" font-family="'Noto Sans KR','Apple SD Gothic Neo',sans-serif" font-size="22" font-weight="700" fill="#ffffff">3</text>
+    <text x="864" y="158" font-family="'Noto Sans KR','Apple SD Gothic Neo','Malgun Gothic',sans-serif" font-size="26" font-weight="700" fill="#141d47">집계 착시</text>
+    <text x="820" y="212" font-family="'Noto Sans KR','Apple SD Gothic Neo','Malgun Gothic',sans-serif" font-size="18" fill="#4b5563">총액 순위와 1인당 순위는</text>
+    <text x="820" y="240" font-family="'Noto Sans KR','Apple SD Gothic Neo','Malgun Gothic',sans-serif" font-size="18" fill="#4b5563">서로 다른 이야기를 합니다.</text>
+    <g font-family="'Noto Sans KR','Apple SD Gothic Neo',sans-serif" font-size="16" fill="#4b5563">
+      <rect x="820" y="286" width="230" height="26" rx="6" fill="#141d47" fill-opacity="0.75"/>
+      <text x="834" y="305" fill="#ffffff">총액 1위 · 인구 많음</text>
+      <rect x="820" y="326" width="120" height="26" rx="6" fill="#3f5bd8" fill-opacity="0.55"/>
+      <text x="834" y="345" fill="#141d47">1인당 중위권</text>
+      <rect x="820" y="366" width="180" height="26" rx="6" fill="#141d47" fill-opacity="0.45"/>
+      <text x="834" y="385" fill="#ffffff">총액 20위권</text>
+      <rect x="820" y="406" width="240" height="26" rx="6" fill="#3f5bd8"/>
+      <text x="834" y="425" fill="#ffffff">1인당 상위권 · 인구 적음</text>
+    </g>
+    <text x="820" y="486" font-family="'Noto Sans KR','Apple SD Gothic Neo','Malgun Gothic',sans-serif" font-size="17" fill="#141d47" font-weight="700">→ 비교 전에 무엇을 나눴는지 확인</text>
+  </g>
+
+  <text x="60" y="592" font-family="'Noto Sans KR','Apple SD Gothic Neo','Malgun Gothic',sans-serif" font-size="16" fill="#9ca3af">INDEX WORLD 블로그 · 개념 도해 (특정 국가의 수치가 아닌 읽는 방법을 정리한 그림)</text>
+</svg>
