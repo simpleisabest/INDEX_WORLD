@@ -825,7 +825,35 @@ body { background:#f3f4f0; }
 .blog-cta strong { display:block; margin-bottom:4px; color:var(--ink); font-size:14px; }
 .blog-cta span { display:flex; flex-wrap:wrap; gap:10px; margin-top:10px; }
 .blog-cta span a { font-weight:800; color:var(--blue); }
-@media(max-width:760px){ .blog-list > li { padding:16px 16px; } .blog-body { font-size:15px; } }
+/* In-body figures keep the article readable: one photo or chart per screenful. */.blog-figure { margin:26px 0 8px; }
+.blog-figure img { display:block; width:100%; height:auto; border-radius:14px; border:1px solid var(--line); background:#f6f7f3; }
+.blog-figure figcaption { display:flex; flex-wrap:wrap; gap:4px 10px; margin-top:9px; color:var(--muted); font-size:12px; line-height:1.65; }
+.blog-figure__credit { color:#98a09a; }
+.blog-links { margin:22px 0 6px; padding:16px 18px; border-radius:12px; border:1px solid var(--line); background:#f7f8f4; }
+.blog-links strong { display:block; margin-bottom:8px; color:var(--ink); font-size:13px; }
+.blog-links ul { margin:0; padding-left:18px; }
+.blog-links li { margin:3px 0; font-size:13px; line-height:1.7; }
+.blog-links a { color:var(--blue); font-weight:700; }
+
+/* Recommendation cards: the service's own logo and a live screen capture. */
+.blog-recommend { margin:34px 0 6px; }
+.blog-recommend h2 { margin:0 0 8px; font-size:clamp(20px,2.4vw,26px); }
+.blog-recommend__lead { max-width:64ch; margin:0 0 16px; color:var(--muted); font-size:13px; line-height:1.75; }
+.blog-recommend__list { display:grid; gap:14px; margin:0; padding:0; list-style:none; }
+.blog-recommend__card { display:flex; flex-direction:column; height:100%; overflow:hidden; border:1px solid var(--line); border-radius:14px; background:#fff; color:inherit; text-decoration:none; transition:box-shadow .18s ease, transform .18s ease; }
+.blog-recommend__card:hover, .blog-recommend__card:focus-visible { box-shadow:0 10px 26px rgba(20,29,71,.10); transform:translateY(-2px); }
+.blog-recommend__shot { display:flex; align-items:center; justify-content:center; height:200px; margin:0; overflow:hidden; background:#f1f3ef; border-bottom:1px solid var(--line); }
+.blog-recommend__shot img { display:block; width:100%; height:100%; }
+.blog-recommend__text { display:grid; gap:5px; padding:14px 16px 16px; }
+.blog-recommend__ident { display:flex; align-items:center; gap:9px; margin:0; }
+.blog-recommend__ident strong { font-size:14px; letter-spacing:.03em; }
+.blog-recommend__icon { width:26px; height:26px; flex:none; object-fit:contain; }
+.blog-recommend__tagline { margin:0; color:var(--muted); font-size:12px; font-weight:700; }
+.blog-recommend__body { margin:2px 0 0; color:#4e5651; font-size:12.8px; line-height:1.75; }
+.blog-recommend__points { margin:2px 0 6px; padding-left:16px; color:#5f6862; font-size:12px; line-height:1.7; }
+.blog-recommend__cta { justify-self:start; color:var(--blue); font-size:12.5px; font-weight:800; }
+@media (min-width:860px) { .blog-recommend__list { grid-template-columns:repeat(2,minmax(0,1fr)); } }
+@media(max-width:760px){ .blog-list > li { padding:16px 16px; } .blog-body { font-size:15px; } .blog-recommend__shot { height:170px; } }
 
 /* ---------- INDEX WORLD RADAR ---------- */
 .radar-section { padding:54px 0 58px; background:linear-gradient(180deg,#f4f3ee,#eef0e8); border-top:1px solid var(--line); border-bottom:1px solid var(--line); }

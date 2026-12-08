@@ -19,7 +19,11 @@ export type BlogBlock =
   | { type: "steps"; items: string[] }
   | { type: "note"; title: string; text: string }
   | { type: "table"; caption: string; head: string[]; rows: string[][] }
-  | { type: "checklist"; title: string; items: string[] };
+  | { type: "checklist"; title: string; items: string[] }
+  /** Internal links to this site's own indicator pages or related guides. */
+  | { type: "links"; title: string; items: { label: string; href: string }[] }
+  /** In-body figure. `src` is a file under /public (photo or a chart drawn for this site). */
+  | { type: "image"; src: string; alt: string; caption: string; credit?: string };
 
 export type BlogSection = { id: string; heading: string; blocks: BlogBlock[] };
 export type BlogFaq = { q: string; a: string };
@@ -48,6 +52,29 @@ export type BlogPost = {
    * All visible words live in the post data so the layout stays free of copy.
    */
   recommend?: { heading: string; name: string; tagline: string; body: string; href: string; cta: string };
+  /**
+   * Recommendation cards that show the service itself: the official transparent
+   * logo plus a real screen capture, so the card is not a plain text box.
+   */
+  recommends?: BlogRecommendCard[];
+  recommendHeading?: string;
+  recommendLead?: string;
+};
+
+export type BlogRecommendCard = {
+  name: string;
+  tagline: string;
+  body: string;
+  href: string;
+  cta: string;
+  /** Transparent PNG logo of the recommended service, under /public. */
+  icon: string;
+  /** Real screen capture of the recommended service, under /public. */
+  shot: string;
+  shotAlt: string;
+  /** Wide captures fill the frame; tall captures are letterboxed. */
+  shotFit?: "cover" | "contain";
+  points: string[];
 };
 
 export const blogDisclaimer =

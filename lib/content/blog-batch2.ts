@@ -13,6 +13,7 @@ import { purchasingPowerParity } from "./guides/purchasing-power-parity.ts";
 import { unemploymentThreeRates } from "./guides/unemployment-three-rates.ts";
 import { worldBankDataLatestYear } from "./guides/world-bank-data-latest-year.ts";
 import { dependencyRatioWorkingAge } from "./guides/dependency-ratio-working-age.ts";
+import { nominalVsPppGdpGuide } from "./guides/nominal-vs-ppp-gdp-guide.ts";
 
 export const batch2Posts: BlogPost[] = [
   gdpVsGni,
@@ -25,5 +26,6 @@ export const batch2Posts: BlogPost[] = [
   leadingCoincidentLagging,
   debtToGdpMeaning,
   worldBankDataLatestYear,
-  dependencyRatioWorkingAge
+  dependencyRatioWorkingAge,
+  nominalVsPppGdpGuide
 ];

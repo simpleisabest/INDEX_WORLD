@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" width="1200" height="630" role="img" aria-label="nominal-vs-ppp-gdp-guide thumbnail">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#141d47"/>
+      <stop offset="1" stop-color="#3f5bd8"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="0.8" cy="0.15" r="0.8">
+      <stop offset="0" stop-color="#b8c6ff" stop-opacity="0.28"/>
+      <stop offset="1" stop-color="#b8c6ff" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="1200" height="630" fill="url(#bg)"/>
+  <rect width="1200" height="630" fill="url(#glow)"/>
+  <rect x="64" y="64" width="1072" height="502" rx="36" fill="#ffffff" fill-opacity="0.05" stroke="#ffffff" stroke-opacity="0.16" stroke-width="2"/>
+  <text x="112" y="150" font-family="Inter, Helvetica, Arial, sans-serif" font-size="24" letter-spacing="7" fill="#b8c6ff">INDEX WORLD · BLOG</text>
+  <g fill="#b8c6ff" fill-opacity="0.22">
+    <rect x="700" y="330" width="86" height="170" rx="12"/>
+    <rect x="806" y="250" width="86" height="250" rx="12"/>
+    <rect x="912" y="190" width="86" height="310" rx="12" fill="#ffffff" fill-opacity="0.20"/>
+  </g>
+  <text x="108" y="360" font-size="150" dominant-baseline="middle">💱</text>
+  <text x="112" y="486" font-family="Inter, Helvetica, Arial, sans-serif" font-size="48" font-weight="700" letter-spacing="1" fill="#ffffff">NOMINAL vs PPP</text>
+  <text x="112" y="530" font-family="Inter, Helvetica, Arial, sans-serif" font-size="22" letter-spacing="4" fill="#b8c6ff">No.16</text>
+</svg>

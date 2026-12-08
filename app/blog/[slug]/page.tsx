@@ -15,6 +15,7 @@ import {
   type BlogBlock,
 } from "@/lib/content/blog";
 
+
 const basePath = process.env.NEXT_PUBLIC_BASE_PATH ?? "";
 
 type PageProps = { params: Promise<{ slug: string }> };
@@ -92,6 +93,30 @@ function Block({ block }: { block: BlogBlock }) {
             ))}
           </ul>
         </div>
+      );
+    case "links":
+      return (
+        <div className="blog-links">
+          <strong>{block.title}</strong>
+          <ul>
+            {block.items.map((item) => (
+              <li key={item.href}>
+                <a href={`${basePath}${item.href}`}>{item.label}</a>
+              </li>
+            ))}
+          </ul>
+        </div>
+      );
+    case "image":
+      return (
+        <figure className="blog-figure">
+          {/* eslint-disable-next-line @next/next/no-img-element */}
+          <img src={`${basePath}${block.src}`} alt={block.alt} width={1400} height={933} loading="lazy" decoding="async" />
+          <figcaption>
+            {block.caption}
+            {block.credit ? <span className="blog-figure__credit">{block.credit}</span> : null}
+          </figcaption>
+        </figure>
       );
     case "table":
       return (
@@ -172,8 +197,8 @@ export default async function BlogPostPage({ params }: PageProps) {
           {post.sections.map((section) => (
             <section key={section.id} id={section.id}>
               <h2>{section.heading}</h2>
-              {section.blocks.map((block) => (
-                <Block key={`${block.type}:${"text" in block ? block.text.slice(0, 24) : "items" in block ? block.items[0].slice(0, 24) : block.caption}`} block={block} />
+              {section.blocks.map((block, index) => (
+                <Block key={`${section.id}:${block.type}:${index}`} block={block} />
               ))}
             </section>
           ))}
@@ -208,7 +233,47 @@ export default async function BlogPostPage({ params }: PageProps) {
           ))}
         </ul>
 
-        {post.recommend ? (
+        {post.recommends?.length ? (
+          <section className="blog-recommend" aria-labelledby="blog-recommend-title">
+            <h2 id="blog-recommend-title">{post.recommendHeading}</h2>
+            {post.recommendLead ? <p className="blog-recommend__lead">{post.recommendLead}</p> : null}
+            <ul className="blog-recommend__list">
+              {post.recommends.map((card) => (
+                <li key={card.name}>
+                  <a className="blog-recommend__card" href={card.href} target="_blank" rel="noopener noreferrer">
+                    <figure className="blog-recommend__shot">
+                      {/* eslint-disable-next-line @next/next/no-img-element */}
+                      <img
+                        src={`${basePath}${card.shot}`}
+                        alt={card.shotAlt}
+                        width={1400}
+                        height={875}
+                        loading="lazy"
+                        decoding="async"
+                        style={{ objectFit: card.shotFit ?? "cover" }}
+                      />
+                    </figure>
+                    <div className="blog-recommend__text">
+                      <p className="blog-recommend__ident">
+                        {/* eslint-disable-next-line @next/next/no-img-element */}
+                        <img className="blog-recommend__icon" src={`${basePath}${card.icon}`} alt={`${card.name} 로고`} width={28} height={28} loading="lazy" decoding="async" />
+                        <strong>{card.name}</strong>
+                      </p>
+                      <p className="blog-recommend__tagline">{card.tagline}</p>
+                      <p className="blog-recommend__body">{card.body}</p>
+                      <ul className="blog-recommend__points">
+                        {card.points.map((point) => (
+                          <li key={point}>{point}</li>
+                        ))}
+                      </ul>
+                      <span className="blog-recommend__cta">{card.cta}</span>
+                    </div>
+                  </a>
+                </li>
+              ))}
+            </ul>
+          </section>
+        ) : post.recommend ? (
           <p className="blog-cta">
             <strong>{post.recommend.heading}</strong>
             {post.recommend.body}
