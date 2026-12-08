@@ -19,6 +19,8 @@ jobs:
     steps:
       - name: Checkout
         uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
       - name: Set up Node.js
         uses: actions/setup-node@v4
         with:
@@ -52,8 +54,16 @@ jobs:
           fi
           SUMMARY=$(node -e "const d=require('./data/radar/latest.json');console.log(d.status+', '+d.counts.live+' live / '+d.counts.stale+' stale, '+d.changes.length+' changes')")
           git commit -m "data(radar): daily World Bank snapshot — $SUMMARY"
-          git push
-          echo "changed=true" >> "$GITHUB_OUTPUT"
+          for attempt in 1 2 3; do
+            if git push; then
+              echo "changed=true" >> "$GITHUB_OUTPUT"
+              exit 0
+            fi
+            echo "push rejected (attempt $attempt); rebasing onto origin/main"
+            git pull --rebase --autostash origin main
+          done
+          echo "Radar push failed after 3 attempts." >&2
+          exit 1
       - name: Rebuild and deploy Pages
         if: steps.commit.outputs.changed == 'true'
         env:
