@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-06T02:02:31.275Z",
+  "generated_at": "2026-12-08T00:34:06.541Z",
   "source": {
     "id": "world_bank_wdi",
     "organization": "World Bank — World Development Indicators",
@@ -17,9 +17,9 @@
     }
   },
   "licence_check": {
-    "checked_at": "2026-12-06T02:02:31.275Z",
+    "checked_at": "2026-12-08T00:34:06.541Z",
     "url": "https://datacatalog.worldbank.org/search/dataset/0037712/world-development-indicators",
-    "evidence_sha256": "fce3b783a8e601864b68e954c6a4eee943b80bedd797cd0408e431f3757c2f4f"
+    "evidence_sha256": "e2a20704e3af70ca24e8dbfda1dc2c88c9d56eeac608644e66415a33006e5bc1"
   },
   "status": "live",
   "schedule": {
@@ -43,7 +43,7 @@
       },
       "status": "live",
       "source_last_updated": "2026-11-11",
-      "last_success_at": "2026-12-06T02:02:31.275Z",
+      "last_success_at": "2026-12-08T00:34:06.541Z",
       "latest": {
         "period": "2025",
         "value": 118350166039396
@@ -174,7 +174,7 @@
       },
       "status": "live",
       "source_last_updated": "2026-11-11",
-      "last_success_at": "2026-12-06T02:02:31.275Z",
+      "last_success_at": "2026-12-08T00:34:06.541Z",
       "latest": {
         "period": "2025",
         "value": 1872374961553.15
@@ -305,7 +305,7 @@
       },
       "status": "live",
       "source_last_updated": "2026-11-11",
-      "last_success_at": "2026-12-06T02:02:31.275Z",
+      "last_success_at": "2026-12-08T00:34:06.541Z",
       "latest": {
         "period": "2025",
         "value": 14405.8484595528
@@ -436,7 +436,7 @@
       },
       "status": "live",
       "source_last_updated": "2026-11-11",
-      "last_success_at": "2026-12-06T02:02:31.275Z",
+      "last_success_at": "2026-12-08T00:34:06.541Z",
       "latest": {
         "period": "2025",
         "value": 36226.9663637512
@@ -567,7 +567,7 @@
       },
       "status": "live",
       "source_last_updated": "2026-11-11",
-      "last_success_at": "2026-12-06T02:02:31.275Z",
+      "last_success_at": "2026-12-08T00:34:06.541Z",
       "latest": {
         "period": "2025",
         "value": 2.92127318539153
@@ -698,7 +698,7 @@
       },
       "status": "live",
       "source_last_updated": "2026-11-11",
-      "last_success_at": "2026-12-06T02:02:31.275Z",
+      "last_success_at": "2026-12-08T00:34:06.541Z",
       "latest": {
         "period": "2025",
         "value": 1.00701840291242
@@ -829,7 +829,7 @@
       },
       "status": "live",
       "source_last_updated": "2026-11-11",
-      "last_success_at": "2026-12-06T02:02:31.275Z",
+      "last_success_at": "2026-12-08T00:34:06.541Z",
       "latest": {
         "period": "2025",
         "value": 3.04141321556539
@@ -960,7 +960,7 @@
       },
       "status": "live",
       "source_last_updated": "2026-11-11",
-      "last_success_at": "2026-12-06T02:02:31.275Z",
+      "last_success_at": "2026-12-08T00:34:06.541Z",
       "latest": {
         "period": "2025",
         "value": 2.12309421458659
@@ -1091,7 +1091,7 @@
       },
       "status": "live",
       "source_last_updated": "2026-11-11",
-      "last_success_at": "2026-12-06T02:02:31.275Z",
+      "last_success_at": "2026-12-08T00:34:06.541Z",
       "latest": {
         "period": "2025",
         "value": 68.4920790757033
@@ -1222,7 +1222,7 @@
       },
       "status": "live",
       "source_last_updated": "2026-11-11",
-      "last_success_at": "2026-12-06T02:02:31.275Z",
+      "last_success_at": "2026-12-08T00:34:06.541Z",
       "latest": {
         "period": "2025",
         "value": 86.3616006442431
@@ -1353,7 +1353,7 @@
       },
       "status": "live",
       "source_last_updated": "2026-11-11",
-      "last_success_at": "2026-12-06T02:02:31.275Z",
+      "last_success_at": "2026-12-08T00:34:06.541Z",
       "latest": {
         "period": "2025",
         "value": 8215424893
@@ -1484,7 +1484,7 @@
       },
       "status": "live",
       "source_last_updated": "2026-11-11",
-      "last_success_at": "2026-12-06T02:02:31.275Z",
+      "last_success_at": "2026-12-08T00:34:06.541Z",
       "latest": {
         "period": "2025",
         "value": 51684564
@@ -1615,7 +1615,7 @@
       },
       "status": "live",
       "source_last_updated": "2026-11-11",
-      "last_success_at": "2026-12-06T02:02:31.275Z",
+      "last_success_at": "2026-12-08T00:34:06.541Z",
       "latest": {
         "period": "2025",
         "value": 57.8251158115221
@@ -1746,7 +1746,7 @@
       },
       "status": "live",
       "source_last_updated": "2026-11-11",
-      "last_success_at": "2026-12-06T02:02:31.275Z",
+      "last_success_at": "2026-12-08T00:34:06.541Z",
       "latest": {
         "period": "2025",
         "value": 81.1740263306674
@@ -1877,7 +1877,7 @@
       },
       "status": "live",
       "source_last_updated": "2026-11-11",
-      "last_success_at": "2026-12-06T02:02:31.275Z",
+      "last_success_at": "2026-12-08T00:34:06.541Z",
       "latest": {
         "period": "2024",
         "value": 73.4818184164654
@@ -2008,7 +2008,7 @@
       },
       "status": "live",
       "source_last_updated": "2026-11-11",
-      "last_success_at": "2026-12-06T02:02:31.275Z",
+      "last_success_at": "2026-12-08T00:34:06.541Z",
       "latest": {
         "period": "2024",
         "value": 83.6292682926829
@@ -2139,7 +2139,7 @@
       },
       "status": "live",
       "source_last_updated": "2026-11-11",
-      "last_success_at": "2026-12-06T02:02:31.275Z",
+      "last_success_at": "2026-12-08T00:34:06.541Z",
       "latest": {
         "period": "2025",
         "value": 73.6
@@ -2254,7 +2254,7 @@
       },
       "status": "live",
       "source_last_updated": "2026-11-11",
-      "last_success_at": "2026-12-06T02:02:31.275Z",
+      "last_success_at": "2026-12-08T00:34:06.541Z",
       "latest": {
         "period": "2024",
         "value": 97.89563777
@@ -2385,7 +2385,7 @@
       },
       "status": "live",
       "source_last_updated": "2026-11-11",
-      "last_success_at": "2026-12-06T02:02:31.275Z",
+      "last_success_at": "2026-12-08T00:34:06.541Z",
       "latest": {
         "period": "2025",
         "value": 111.5
@@ -2516,7 +2516,7 @@
       },
       "status": "live",
       "source_last_updated": "2026-11-11",
-      "last_success_at": "2026-12-06T02:02:31.275Z",
+      "last_success_at": "2026-12-08T00:34:06.541Z",
       "latest": {
         "period": "2024",
         "value": 172.520241179065
@@ -2647,7 +2647,7 @@
       },
       "status": "live",
       "source_last_updated": "2026-11-11",
-      "last_success_at": "2026-12-06T02:02:31.275Z",
+      "last_success_at": "2026-12-08T00:34:06.541Z",
       "latest": {
         "period": "2025",
         "value": 20.11
@@ -2762,7 +2762,7 @@
       },
       "status": "live",
       "source_last_updated": "2026-11-11",
-      "last_success_at": "2026-12-06T02:02:31.275Z",
+      "last_success_at": "2026-12-08T00:34:06.541Z",
       "latest": {
         "period": "2024",
         "value": 47.8014965507867
@@ -2893,7 +2893,7 @@
       },
       "status": "live",
       "source_last_updated": "2026-11-11",
-      "last_success_at": "2026-12-06T02:02:31.275Z",
+      "last_success_at": "2026-12-08T00:34:06.541Z",
       "latest": {
         "period": "2023",
         "value": 2.59737836465431
@@ -3024,7 +3024,7 @@
       },
       "status": "live",
       "source_last_updated": "2026-11-11",
-      "last_success_at": "2026-12-06T02:02:31.275Z",
+      "last_success_at": "2026-12-08T00:34:06.541Z",
       "latest": {
         "period": "2023",
         "value": 4.94352
@@ -3155,7 +3155,7 @@
       },
       "status": "live",
       "source_last_updated": "2026-11-11",
-      "last_success_at": "2026-12-06T02:02:31.275Z",
+      "last_success_at": "2026-12-08T00:34:06.541Z",
       "latest": {
         "period": "2024",
         "value": 2702600
@@ -3286,7 +3286,7 @@
       },
       "status": "live",
       "source_last_updated": "2026-11-11",
-      "last_success_at": "2026-12-06T02:02:31.275Z",
+      "last_success_at": "2026-12-08T00:34:06.541Z",
       "latest": {
         "period": "2024",
         "value": 195786
@@ -3417,7 +3417,7 @@
       },
       "status": "live",
       "source_last_updated": "2026-11-11",
-      "last_success_at": "2026-12-06T02:02:31.275Z",
+      "last_success_at": "2026-12-08T00:34:06.541Z",
       "latest": {
         "period": "2024",
         "value": 24.6923279470414
@@ -3520,7 +3520,7 @@
       },
       "status": "live",
       "source_last_updated": "2026-11-11",
-      "last_success_at": "2026-12-06T02:02:31.275Z",
+      "last_success_at": "2026-12-08T00:34:06.541Z",
       "latest": {
         "period": "2024",
         "value": 36.2582559366674
@@ -3623,7 +3623,7 @@
       },
       "status": "live",
       "source_last_updated": "2026-11-11",
-      "last_success_at": "2026-12-06T02:02:31.275Z",
+      "last_success_at": "2026-12-08T00:34:06.541Z",
       "latest": {
         "period": "2024",
         "value": 91.9264843853681
@@ -3754,7 +3754,7 @@
       },
       "status": "live",
       "source_last_updated": "2026-11-11",
-      "last_success_at": "2026-12-06T02:02:31.275Z",
+      "last_success_at": "2026-12-08T00:34:06.541Z",
       "latest": {
         "period": "2024",
         "value": 100
@@ -3885,7 +3885,7 @@
       },
       "status": "live",
       "source_last_updated": "2026-11-11",
-      "last_success_at": "2026-12-06T02:02:31.275Z",
+      "last_success_at": "2026-12-08T00:34:06.541Z",
       "latest": {
         "period": "2024",
         "value": 3708.45696996666
@@ -4016,7 +4016,7 @@
       },
       "status": "live",
       "source_last_updated": "2026-11-11",
-      "last_success_at": "2026-12-06T02:02:31.275Z",
+      "last_success_at": "2026-12-08T00:34:06.541Z",
       "latest": {
         "period": "2025",
         "value": 12071.3217199627
@@ -4147,7 +4147,7 @@
       },
       "status": "live",
       "source_last_updated": "2026-11-11",
-      "last_success_at": "2026-12-06T02:02:31.275Z",
+      "last_success_at": "2026-12-08T00:34:06.541Z",
       "latest": {
         "period": "2023",
         "value": 4268984474.03796
@@ -4278,7 +4278,7 @@
       },
       "status": "live",
       "source_last_updated": "2026-11-11",
-      "last_success_at": "2026-12-06T02:02:31.275Z",
+      "last_success_at": "2026-12-08T00:34:06.541Z",
       "latest": {
         "period": "2023",
         "value": 76272453.877
@@ -4409,7 +4409,7 @@
       },
       "status": "live",
       "source_last_updated": "2026-11-11",
-      "last_success_at": "2026-12-06T02:02:31.275Z",
+      "last_success_at": "2026-12-08T00:34:06.541Z",
       "latest": {
         "period": "2020",
         "value": 19.7355641050053
@@ -4540,7 +4540,7 @@
       },
       "status": "live",
       "source_last_updated": "2026-11-11",
-      "last_success_at": "2026-12-06T02:02:31.275Z",
+      "last_success_at": "2026-12-08T00:34:06.541Z",
       "latest": {
         "period": "2021",
         "value": 3.6
