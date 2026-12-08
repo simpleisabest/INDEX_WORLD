@@ -2,7 +2,7 @@ import type { BlogPost } from "../blog.ts";
 
 export const nominalVsPppGdpGuide: BlogPost = {
   slug: "nominal-vs-ppp-gdp-guide",
-  title: "명목 1인당 GDP와 PPP 1인당 GDP가 다른 이유: 환율·물가 착시",
+  title: "명목·PPP 1인당 GDP가 다른 이유: 환율·물가 착시",
   description:
     "같은 나라, 같은 해의 1인당 GDP가 달러로는 3만 6천, 구매력평가로는 6만 3천으로 나옵니다. 두 값이 갈라지는 계산 구조와 환율 착시·물가 착시·집계 착시를 구분해 읽는 방법, 인용할 때 무엇을 함께 적어야 하는지 정리했습니다.",
   category: "국민계정",
