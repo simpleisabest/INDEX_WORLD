@@ -17,7 +17,7 @@
 <rect x="355" y="200" width="225" height="210" rx="24" fill="#ffffff" fill-opacity="0.1" stroke="#67e8b0" stroke-opacity="0.55" stroke-width="2"/>
 <circle cx="468" cy="262" r="26" fill="url(#a)"/>
 <text x="468" y="272" text-anchor="middle" font-family="Inter, Helvetica, Arial, sans-serif" font-size="26" font-weight="700" fill="#0e1724">2</text>
-<text x="468" y="328" text-anchor="middle" font-family="Inter, Helvetica, Arial, sans-serif" font-size="30" font-weight="600" fill="#ffffff">FOOD &</text>
+<text x="468" y="328" text-anchor="middle" font-family="Inter, Helvetica, Arial, sans-serif" font-size="30" font-weight="600" fill="#ffffff">FOOD &amp;</text>
 <text x="468" y="368" text-anchor="middle" font-family="Inter, Helvetica, Arial, sans-serif" font-size="30" font-weight="600" fill="#ffffff">ENERGY</text>
 <path d="M588 305.0 L612 305.0" stroke="#f9d67a" stroke-width="6" stroke-linecap="round"/>
 <path d="M602 293.0 L614 305.0 L602 317.0" fill="none" stroke="#f9d67a" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
