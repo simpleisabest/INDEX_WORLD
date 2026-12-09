@@ -134,7 +134,18 @@ export const batch3Posts: BlogPost[] = [
               { label: "실업률이 세 가지로 나뉘는 이유", href: "/blog/unemployment-three-rates" },
               { label: "지표를 함께 볼 때 순서", href: "/blog/macro-indicators-together" }
             ]
-          }
+          },
+          {
+            type: "links",
+            title: "같은 운영자의 다른 서비스",
+            items: [
+              { label: "온라인 세일즈맨 365 — 프랜차이즈·청소·에어컨·전국 지점 전용몰 + 365일 자동 블로그", href: "https://www.bizaito.com" },
+              { label: "비자이토 스토어 — 실전 전자책·비즈니스 도구", href: "https://www.bizaito.com/store" },
+              { label: "지원금365 — 정부지원·공고", href: "https://fund.bizaito.com" },
+              { label: "챌린지아 — 가입 없이 하는 두뇌 게임", href: "https://play.bizaito.com" },
+              { label: "백링크시그널 — 검색·AI 인용 점검", href: "https://backlinksignal.com" }
+            ]
+          },
         ]
       }
     ],
@@ -181,7 +192,7 @@ export const batch3Posts: BlogPost[] = [
           "프랜차이즈·청소·에어컨·전국 지점·네트워크 사업자 전용몰 구축",
           "365일 자동 블로그·숏폼 영업 시스템",
           "문의·결제·고객 안내를 한 화면으로",
-          "문의: simpleisabest@gmail.com"
+          "문의: asizio@naver.com"
         ]
       },
       {
@@ -316,7 +327,18 @@ export const batch3Posts: BlogPost[] = [
               { label: "명목임금과 실질임금", href: "/blog/real-vs-nominal-wage" },
               { label: "금리와 물가의 관계를 볼 때", href: "/blog/interest-rate-basics" }
             ]
-          }
+          },
+          {
+            type: "links",
+            title: "같은 운영자의 다른 서비스",
+            items: [
+              { label: "온라인 세일즈맨 365 — 프랜차이즈·청소·에어컨·전국 지점 전용몰 + 365일 자동 블로그", href: "https://www.bizaito.com" },
+              { label: "비자이토 스토어 — 실전 전자책·비즈니스 도구", href: "https://www.bizaito.com/store" },
+              { label: "지원금365 — 정부지원·공고", href: "https://fund.bizaito.com" },
+              { label: "챌린지아 — 가입 없이 하는 두뇌 게임", href: "https://play.bizaito.com" },
+              { label: "백링크시그널 — 검색·AI 인용 점검", href: "https://backlinksignal.com" }
+            ]
+          },
         ]
       }
     ],
@@ -363,7 +385,7 @@ export const batch3Posts: BlogPost[] = [
           "프랜차이즈·청소·에어컨·전국 지점·네트워크 사업자 전용몰 구축",
           "365일 자동 블로그·숏폼 영업 시스템",
           "진단 퍼널·결제·안내를 한 화면으로",
-          "문의: simpleisabest@gmail.com"
+          "문의: asizio@naver.com"
         ]
       },
       {
@@ -511,7 +533,18 @@ export const batch3Posts: BlogPost[] = [
               { label: "기준금리와 시장금리의 차이", href: "/blog/base-vs-market-rate" },
               { label: "금리의 기초", href: "/blog/interest-rate-basics" }
             ]
-          }
+          },
+          {
+            type: "links",
+            title: "같은 운영자의 다른 서비스",
+            items: [
+              { label: "온라인 세일즈맨 365 — 프랜차이즈·청소·에어컨·전국 지점 전용몰 + 365일 자동 블로그", href: "https://www.bizaito.com" },
+              { label: "비자이토 스토어 — 실전 전자책·비즈니스 도구", href: "https://www.bizaito.com/store" },
+              { label: "지원금365 — 정부지원·공고", href: "https://fund.bizaito.com" },
+              { label: "챌린지아 — 가입 없이 하는 두뇌 게임", href: "https://play.bizaito.com" },
+              { label: "백링크시그널 — 검색·AI 인용 점검", href: "https://backlinksignal.com" }
+            ]
+          },
         ]
       }
     ],
@@ -558,7 +591,7 @@ export const batch3Posts: BlogPost[] = [
           "프랜차이즈·청소·에어컨·전국 지점·네트워크 사업자 전용몰 구축",
           "365일 자동 블로그·숏폼 영업 시스템",
           "진단 퍼널·결제·안내를 한 화면으로",
-          "문의: simpleisabest@gmail.com"
+          "문의: asizio@naver.com"
         ]
       },
       {
