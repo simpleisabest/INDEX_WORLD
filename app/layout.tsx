@@ -3,6 +3,7 @@ import "./globals.css";
 import { LocaleProvider } from "@/components/locale-provider";
 import { PixelTracker } from "@/components/pixel/pixel-tracker";
 import { ServiceWorkerRegistration } from "@/components/service-worker-registration";
+import { TopBanner } from "@/components/top-banner";
 
 const basePath = process.env.NEXT_PUBLIC_BASE_PATH ?? "";
 const isPreview = basePath === "/preview";
@@ -53,6 +54,7 @@ export default function RootLayout({ children }: Readonly<{ children: React.Reac
     <html lang="ko">
       <head>{!isPreview && <script async src={`https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=${adsenseClient}`} crossOrigin="anonymous" />}</head>
       <body>
+        <TopBanner />
         <LocaleProvider>{children}</LocaleProvider>
         <PixelTracker />
         <ServiceWorkerRegistration />
