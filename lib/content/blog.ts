@@ -1,4 +1,5 @@
 import { batch2Posts } from "./blog-batch2.ts";
+import { batch3Posts } from "./blog-batch3.ts";
 
 // Static editorial content for /blog.
 //
@@ -681,7 +682,7 @@ const basePosts: BlogPost[] = [
   }
 ];
 
-export const blogPosts: BlogPost[] = [...basePosts, ...batch2Posts];
+export const blogPosts: BlogPost[] = [...basePosts, ...batch2Posts, ...batch3Posts];
 
 export function blogPost(slug: string): BlogPost | undefined {
   return blogPosts.find((post) => post.slug === slug);
