@@ -21,6 +21,13 @@ export const unemploymentThreeRates: BlogPost = {
       id: "definitions",
       heading: "세 지표의 분모",
       blocks: [
+          {
+            type: "image",
+            src: "/blog/unemployment-three-rates-photo-1.webp",
+            alt: "실업률·고용률·경제활동참가율은 서로 다른 분모를 씁니다. 면접 장면처럼 구직 활동 여부가 기준이 됩니다.",
+            caption: "실업률·고용률·경제활동참가율은 서로 다른 분모를 씁니다. 면접 장면처럼 구직 활동 여부가 기준이 됩니다.",
+            credit: "사진: Shvetsa / Pexels"
+          },
         {
           type: "p",
           text: "고용 통계는 인구를 세 덩어리로 나눕니다. 취업자, 실업자, 비경제활동인구입니다. 취업자와 실업자를 합친 것이 경제활동인구이고, 여기에 비경제활동인구를 더하면 15세 이상 인구가 됩니다."
@@ -56,6 +63,13 @@ export const unemploymentThreeRates: BlogPost = {
       id: "discouraged",
       heading: "구직 단념자와 통계의 틈",
       blocks: [
+          {
+            type: "image",
+            src: "/blog/unemployment-three-rates-photo-2.webp",
+            alt: "실업률이 내려가도 고용률이 그대로면, 구직을 포기한 사람이 늘었을 수 있습니다.",
+            caption: "실업률이 내려가도 고용률이 그대로면, 구직을 포기한 사람이 늘었을 수 있습니다.",
+            credit: "사진: Tima Miroshnichenko / Pexels"
+          },
         {
           type: "p",
           text: "구직 단념자는 일할 의사는 있지만 ‘일자리가 없을 것 같아서’ 구직하지 않는 사람입니다. 공식 실업률에는 들어가지 않습니다. 경기가 나빠지면 구직을 포기하는 사람이 늘어 실업률이 오히려 낮아지는 현상이 생깁니다."
@@ -95,6 +109,13 @@ export const unemploymentThreeRates: BlogPost = {
       id: "wages",
       heading: "일자리의 질도 봐야 한다",
       blocks: [
+          {
+            type: "image",
+            src: "/blog/unemployment-three-rates-photo-3.webp",
+            alt: "세 숫자를 함께 보면 노동시장의 어느 부분이 움직였는지 보입니다.",
+            caption: "세 숫자를 함께 보면 노동시장의 어느 부분이 움직였는지 보입니다.",
+            credit: "사진: Edmond Dantes / Pexels"
+          },
         {
           type: "p",
           text: "취업자 수가 늘어도 임시·일용직이 늘었다면 소득과 안정성은 나아지지 않을 수 있습니다. 근로 시간, 임금, 상용직 비중을 함께 봐야 ‘좋은 고용’인지 판단할 수 있습니다."

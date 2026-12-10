@@ -21,6 +21,13 @@ export const leadingCoincidentLagging: BlogPost = {
       id: "why-lag",
       heading: "경기는 왜 늦게 확인되나",
       blocks: [
+          {
+            type: "image",
+            src: "/blog/leading-coincident-lagging-photo-1.webp",
+            alt: "선행지표는 경기보다 먼저, 동행지표는 함께, 후행지표는 늦게 움직입니다.",
+            caption: "선행지표는 경기보다 먼저, 동행지표는 함께, 후행지표는 늦게 움직입니다.",
+            credit: "사진: Goumbik / Pexels"
+          },
         {
           type: "p",
           text: "생산, 소비, 고용 통계는 조사와 집계에 시간이 걸립니다. 발표되는 값도 이후에 수정됩니다. 그래서 ‘지금 경기가 어떤지’는 몇 달 뒤에 더 정확해지는 경우가 많습니다."
@@ -56,6 +63,13 @@ export const leadingCoincidentLagging: BlogPost = {
       id: "reading",
       heading: "지수를 읽는 방법",
       blocks: [
+          {
+            type: "image",
+            src: "/blog/leading-coincident-lagging-photo-2.webp",
+            alt: "대시보드의 그래프는 대개 동행지표입니다. 지금 상태를 보여 주지만 미리 알려 주지는 않습니다.",
+            caption: "대시보드의 그래프는 대개 동행지표입니다. 지금 상태를 보여 주지만 미리 알려 주지는 않습니다.",
+            credit: "사진: Asphotography / Pexels"
+          },
         {
           type: "p",
           text: "지수 자체의 수준보다 방향과 전환점을 봅니다. 전월 대비 변화가 작은지, 전년 동월 대비로 추세가 이어지는지, 순환 변동치가 기준선을 넘는지를 함께 확인합니다."
@@ -95,6 +109,13 @@ export const leadingCoincidentLagging: BlogPost = {
       id: "caveat",
       heading: "지수의 한계",
       blocks: [
+          {
+            type: "image",
+            src: "/blog/leading-coincident-lagging-photo-3.webp",
+            alt: "선행지표의 신호는 몇 달 앞서 나오지만 방향이 자주 바뀝니다. 한 번의 반전으로 단정하지 않습니다.",
+            caption: "선행지표의 신호는 몇 달 앞서 나오지만 방향이 자주 바뀝니다. 한 번의 반전으로 단정하지 않습니다.",
+            credit: "사진: Tiger Lily / Pexels"
+          },
         {
           type: "p",
           text: "지수는 과거 관계를 바탕으로 만들어집니다. 구조가 바뀌면 관계도 달라집니다. 팬데믹처럼 공급과 수요가 동시에 흔들린 시기에는 과거의 선행성이 약해질 수 있습니다."

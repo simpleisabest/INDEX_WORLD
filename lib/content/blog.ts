@@ -132,6 +132,13 @@ const basePosts: BlogPost[] = [
         heading: "지수는 '요약'이지 '평균 가격'이 아닙니다",
         blocks: [
           {
+            type: "image",
+            src: "/blog/stock-index-basics-photo-1.webp",
+            alt: "지수는 개별 종목의 가격을 하나의 숫자로 묶은 결과입니다. 화면의 숫자보다 구성과 가중치를 먼저 봅니다.",
+            caption: "지수는 개별 종목의 가격을 하나의 숫자로 묶은 결과입니다. 화면의 숫자보다 구성과 가중치를 먼저 봅니다.",
+            credit: "사진: Alesiakozik / Pexels"
+          },
+          {
             type: "p",
             text: "주가지수는 여러 종목의 가격을 하나의 숫자로 요약한 값입니다. 기준이 되는 시점의 지수를 100으로 두고, 이후 종목 가격의 변화를 반영해 다시 계산합니다. 그래서 지수가 3,000이라는 숫자 자체에는 의미가 없고, 기준시점 대비 얼마나 변했는지가 의미를 가집니다."
           },
@@ -172,6 +179,13 @@ const basePosts: BlogPost[] = [
         heading: "가격지수와 총수익지수",
         blocks: [
           {
+            type: "image",
+            src: "/blog/stock-index-basics-photo-3.webp",
+            alt: "같은 날에도 지수마다 오르내림이 다릅니다. 어떤 종목을 얼마나 담았는지가 다르기 때문입니다.",
+            caption: "같은 날에도 지수마다 오르내림이 다릅니다. 어떤 종목을 얼마나 담았는지가 다르기 때문입니다.",
+            credit: "사진: Weekendplayer / Pexels"
+          },
+          {
             type: "p",
             text: "가격지수는 주가만 반영합니다. 배당으로 지급된 금액은 지수에서 빠집니다. 반면 총수익지수는 배당을 지수 구성 종목에 다시 투자했다고 가정해, 배당까지 포함한 성과를 보여 줍니다. 장기 수익률을 비교할 때 두 지수를 섞으면 배당만큼의 차이가 생깁니다."
           },
@@ -209,6 +223,13 @@ const basePosts: BlogPost[] = [
         id: "limits",
         heading: "지수가 보여 주지 않는 것",
         blocks: [
+          {
+            type: "image",
+            src: "/blog/stock-index-basics-photo-2.webp",
+            alt: "지수 발표치는 기준 시점과 산출 방식이 함께 공개됩니다. 숫자만 옮겨 적으면 비교가 어긋납니다.",
+            caption: "지수 발표치는 기준 시점과 산출 방식이 함께 공개됩니다. 숫자만 옮겨 적으면 비교가 어긋납니다.",
+            credit: "사진: Aedrian / Pexels"
+          },
           {
             type: "list",
             items: [
@@ -270,6 +291,13 @@ const basePosts: BlogPost[] = [
         heading: "먼저 방향을 정합니다",
         blocks: [
           {
+            type: "image",
+            src: "/blog/exchange-rate-basics-photo-1.webp",
+            alt: "환율은 두 통화의 교환 비율입니다. 같은 달러도 어느 시점에 바꾸느냐에 따라 원화 표시가 달라집니다.",
+            caption: "환율은 두 통화의 교환 비율입니다. 같은 달러도 어느 시점에 바꾸느냐에 따라 원화 표시가 달라집니다.",
+            credit: "사진: Pratikxox 1643052 / Pexels"
+          },
+          {
             type: "p",
             text: "원·달러 환율이 1,300원에서 1,350원으로 올랐다면, 1달러를 사는 데 더 많은 원화가 필요해졌다는 뜻입니다. 원화 가치는 달러 대비 낮아졌습니다. 뉴스에서 '환율 상승'과 '원화 약세'가 같은 사건을 가리키는 이유입니다."
           },
@@ -311,6 +339,13 @@ const basePosts: BlogPost[] = [
         heading: "금리와 물가가 환율에 닿는 경로",
         blocks: [
           {
+            type: "image",
+            src: "/blog/exchange-rate-basics-photo-2.webp",
+            alt: "환전소의 표시판에는 살 때와 팔 때 가격이 다르게 적힙니다. 기준 환율과 실제 체감 환율이 갈리는 지점입니다.",
+            caption: "환전소의 표시판에는 살 때와 팔 때 가격이 다르게 적힙니다. 기준 환율과 실제 체감 환율이 갈리는 지점입니다.",
+            credit: "사진: Matreding / Pexels"
+          },
+          {
             type: "p",
             text: "금리 차는 자본 이동의 방향을 바꿉니다. 두 나라의 금리 차가 벌어지면 상대적으로 높은 금리의 통화로 자금이 이동하려 하고, 이 과정에서 환율이 조정됩니다. 다만 금리 차이는 기대 인플레이션과 경기 전망을 함께 반영하므로, 금리만 보고 환율을 예상하면 빗나가기 쉽습니다."
           },
@@ -351,6 +386,13 @@ const basePosts: BlogPost[] = [
         id: "watch",
         heading: "환율을 볼 때 확인하는 지표",
         blocks: [
+          {
+            type: "image",
+            src: "/blog/exchange-rate-basics-photo-3.webp",
+            alt: "유로·달러 같은 주요 통화는 서로 영향을 주고받습니다. 한 쌍만 보면 놓치는 흐름이 생깁니다.",
+            caption: "유로·달러 같은 주요 통화는 서로 영향을 주고받습니다. 한 쌍만 보면 놓치는 흐름이 생깁니다.",
+            credit: "사진: Ibrahimboran / Pexels"
+          },
           {
             type: "steps",
             items: [
@@ -409,6 +451,13 @@ const basePosts: BlogPost[] = [
         heading: "두 개의 금리",
         blocks: [
           {
+            type: "image",
+            src: "/blog/interest-rate-basics-photo-1.webp",
+            alt: "금리는 자금을 빌리는 값입니다. 계산기와 동전이 놓인 책상처럼, 생활의 숫자로 바뀌어 나타납니다.",
+            caption: "금리는 자금을 빌리는 값입니다. 계산기와 동전이 놓인 책상처럼, 생활의 숫자로 바뀌어 나타납니다.",
+            credit: "사진: Tara Winstead / Pexels"
+          },
+          {
             type: "p",
             text: "기준금리는 중앙은행이 금융기관과 거래할 때 적용하는 정책금리입니다. 중앙은행이 물가와 경기를 보고 정합니다. 시장금리는 채권, 예금, 대출 시장에서 수요와 공급, 신용도, 만기에 따라 결정됩니다. 두 금리는 연결되어 있지만 같지 않습니다."
           },
@@ -447,6 +496,13 @@ const basePosts: BlogPost[] = [
         id: "curve",
         heading: "수익률곡선이 보여 주는 것",
         blocks: [
+          {
+            type: "image",
+            src: "/blog/interest-rate-basics-photo-2.webp",
+            alt: "같은 금리라도 만기와 상환 방식이 다르면 실제 부담은 달라집니다.",
+            caption: "같은 금리라도 만기와 상환 방식이 다르면 실제 부담은 달라집니다.",
+            credit: "사진: Olia Danilevich / Pexels"
+          },
           {
             type: "p",
             text: "수익률곡선은 만기가 다른 채권의 금리를 한 선으로 이은 것입니다. 보통 만기가 길수록 금리가 높지만, 반대로 뒤집히는 경우도 있습니다. 장단기 금리 역전은 시장이 미래의 성장 둔화나 금리 인하를 예상한다는 신호로 해석되기도 합니다."
@@ -491,6 +547,13 @@ const basePosts: BlogPost[] = [
         id: "watch",
         heading: "금리를 볼 때 확인하는 것",
         blocks: [
+          {
+            type: "image",
+            src: "/blog/interest-rate-basics-photo-3.webp",
+            alt: "예금 금리와 대출 금리는 같은 기준금리에서 출발하지만 붙는 값이 다릅니다.",
+            caption: "예금 금리와 대출 금리는 같은 기준금리에서 출발하지만 붙는 값이 다릅니다.",
+            credit: "사진: Olia Danilevich / Pexels"
+          },
           {
             type: "list",
             items: [
@@ -549,6 +612,13 @@ const basePosts: BlogPost[] = [
         heading: "세 지표는 서로 다른 것을 잽니다",
         blocks: [
           {
+            type: "image",
+            src: "/blog/macro-indicators-together-photo-1.webp",
+            alt: "성장·물가·고용은 따로 발표되지만 함께 읽어야 그림이 됩니다. 신문을 펼쳐 놓고 세 지표를 나란히 봅니다.",
+            caption: "성장·물가·고용은 따로 발표되지만 함께 읽어야 그림이 됩니다. 신문을 펼쳐 놓고 세 지표를 나란히 봅니다.",
+            credit: "사진: Karola G / Pexels"
+          },
+          {
             type: "table",
             caption: "세 지표의 기본 정의",
             head: ["지표", "무엇을 재는가", "대표 발표 기관"],
@@ -583,6 +653,13 @@ const basePosts: BlogPost[] = [
         id: "combinations",
         heading: "조합해서 읽기",
         blocks: [
+          {
+            type: "image",
+            src: "/blog/macro-indicators-together-photo-2.webp",
+            alt: "한 지표만으로 경기를 단정하면 반대 신호를 놓칩니다. 발표 시점의 차이도 함께 고려합니다.",
+            caption: "한 지표만으로 경기를 단정하면 반대 신호를 놓칩니다. 발표 시점의 차이도 함께 고려합니다.",
+            credit: "사진: Lara Jameson / Pexels"
+          },
           {
             type: "table",
             caption: "성장과 물가의 조합",
@@ -624,6 +701,13 @@ const basePosts: BlogPost[] = [
         id: "cross-check",
         heading: "다른 지표로 교차 확인",
         blocks: [
+          {
+            type: "image",
+            src: "/blog/macro-indicators-together-photo-3.webp",
+            alt: "기사에 인용된 숫자는 대개 잠정치입니다. 확정치와 다를 수 있다는 점을 기억해 둡니다.",
+            caption: "기사에 인용된 숫자는 대개 잠정치입니다. 확정치와 다를 수 있다는 점을 기억해 둡니다.",
+            credit: "사진: Pavel Danilyuk / Pexels"
+          },
           {
             type: "list",
             items: [

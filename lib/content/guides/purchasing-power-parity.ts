@@ -21,6 +21,13 @@ export const purchasingPowerParity: BlogPost = {
       id: "idea",
       heading: "하나의 가격 법칙이라는 생각",
       blocks: [
+          {
+            type: "image",
+            src: "/blog/purchasing-power-parity-photo-1.webp",
+            alt: "구매력평가는 같은 물건을 각 나라 돈으로 얼마에 살 수 있는지 비교합니다.",
+            caption: "구매력평가는 같은 물건을 각 나라 돈으로 얼마에 살 수 있는지 비교합니다.",
+            credit: "사진: Marina Zasorina / Pexels"
+          },
         {
           type: "p",
           text: "PPP의 출발점은 ‘같은 물건은 어디서나 같은 가격이어야 한다’는 생각입니다. 무역이 자유롭고 운송비가 없다면, 값이 싼 나라에서 사서 비싼 나라에 팔려는 움직임이 생기고 가격이 맞춰진다는 논리입니다."
@@ -56,6 +63,13 @@ export const purchasingPowerParity: BlogPost = {
       id: "bigmac",
       heading: "빅맥지수는 무엇을 보여 주나",
       blocks: [
+          {
+            type: "image",
+            src: "/blog/purchasing-power-parity-photo-2.webp",
+            alt: "지구본과 지도는 나라별 물가 수준을 비교하는 작업의 출발점입니다.",
+            caption: "지구본과 지도는 나라별 물가 수준을 비교하는 작업의 출발점입니다.",
+            credit: "사진: Suzyhazelwood / Pexels"
+          },
         {
           type: "p",
           text: "빅맥지수는 같은 버거의 가격을 여러 나라에서 비교해 PPP와 시장 환율의 차이를 보여 주는 대표적인 예입니다. 계산이 단순해 직관적이지만, 버거 가격에는 임대료, 인건비, 세금, 브랜드 전략이 섞여 있습니다. 하나의 상품으로 한 나라의 물가 전체를 대표할 수는 없습니다."
@@ -91,6 +105,13 @@ export const purchasingPowerParity: BlogPost = {
       id: "limits",
       heading: "PPP가 놓치는 것",
       blocks: [
+          {
+            type: "image",
+            src: "/blog/purchasing-power-parity-photo-3.webp",
+            alt: "환율만으로 소득을 비교하면 물가 차이를 놓칩니다. PPP는 그 차이를 반영합니다.",
+            caption: "환율만으로 소득을 비교하면 물가 차이를 놓칩니다. PPP는 그 차이를 반영합니다.",
+            credit: "사진: Marina Zasorina / Pexels"
+          },
         {
           type: "p",
           text: "공공 서비스의 질, 안전, 환경, 여가 시간은 가격에 잘 드러나지 않습니다. 의료비가 낮은 나라도 대기 시간이 길 수 있고, 집세가 낮은 도시도 교통비가 높을 수 있습니다. PPP는 ‘가격’을 비교하는 도구이지 ‘삶의 질’을 재는 도구가 아닙니다."

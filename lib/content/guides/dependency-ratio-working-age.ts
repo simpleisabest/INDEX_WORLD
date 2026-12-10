@@ -21,6 +21,13 @@ export const dependencyRatioWorkingAge: BlogPost = {
       id: "definition",
       heading: "생산가능인구는 하나의 숫자가 아니다",
       blocks: [
+          {
+            type: "image",
+            src: "/blog/dependency-ratio-working-age-photo-1.webp",
+            alt: "부양비는 생산가능인구가 아닌 사람의 비율을 잽니다. 세대가 함께 있는 가족 사진이 그 구조를 보여 줍니다.",
+            caption: "부양비는 생산가능인구가 아닌 사람의 비율을 잽니다. 세대가 함께 있는 가족 사진이 그 구조를 보여 줍니다.",
+            credit: "사진: Ron Lach / Pexels"
+          },
         {
           type: "p",
           text: "생산가능인구(working-age population)는 이름은 비슷하지만 기관마다 경계가 다릅니다. 세계은행의 세계개발지표는 15~64세를, 경제협력개발기구(OECD)는 상당수 지표에서 15~64세를 쓰지만 일부 노동 통계는 15~74세까지 봅니다. 우리나라 통계청의 장래인구추계도 15~64세를 기준으로 삼고, ‘고령인구’는 65세 이상으로 구분합니다.",
@@ -69,6 +76,13 @@ export const dependencyRatioWorkingAge: BlogPost = {
       id: "estimate",
       heading: "실측이 아니라 추계라는 점",
       blocks: [
+          {
+            type: "image",
+            src: "/blog/dependency-ratio-working-age-photo-2.webp",
+            alt: "노인부양비와 유소년부양비는 따로 계산합니다. 합친 비율만 보면 정책적 의미가 흐려집니다.",
+            caption: "노인부양비와 유소년부양비는 따로 계산합니다. 합친 비율만 보면 정책적 의미가 흐려집니다.",
+            credit: "사진: Gustavo Fring / Pexels"
+          },
         {
           type: "p",
           text: "인구는 매년 전수로 세는 것이 아닙니다. 등록 인구, 센서스, 출생·사망·이동 신고를 바탕으로 추계를 만듭니다. 그래서 같은 해 인구도 기준연도가 다른 추계에서는 조금씩 다르게 나옵니다. 최근 센서스 결과를 반영해 추계를 개편하면 과거 값도 함께 수정됩니다.",
@@ -128,6 +142,13 @@ export const dependencyRatioWorkingAge: BlogPost = {
       id: "data-practice",
       heading: "세계은행 데이터에서 실제로 확인하는 방법",
       blocks: [
+          {
+            type: "image",
+            src: "/blog/dependency-ratio-working-age-photo-3.webp",
+            alt: "인구 구조는 천천히 바뀝니다. 한 해의 변화보다 10년 흐름을 보는 편이 낫습니다.",
+            caption: "인구 구조는 천천히 바뀝니다. 한 해의 변화보다 10년 흐름을 보는 편이 낫습니다.",
+            credit: "사진: A Darmel / Pexels"
+          },
         {
           type: "p",
           text: "세계은행 데이터베이스에서 인구 지표를 내려받으면 지표 코드가 함께 붙습니다. 예를 들어 총부양비는 ‘Age dependency ratio (% of working-age population)’라는 이름으로 제공되고, 그 아래 유소년·노년 항목이 따로 있습니다. 코드를 확인하면 나이 범위와 분모를 문서에서 다시 찾을 수 있습니다.",
