@@ -43,7 +43,7 @@ export function BlogShell({ children }: { children: ReactNode }) {
         </div>
         <div className="policy-contact-links">
           <a href={`mailto:${operator.email}`}>{operator.email}</a>
-          <a className="policy-contact-phone" href={`tel:${operator.phone.replace(/[^0-9+]/g, "")}`}>{operator.phone}</a>
+          <span className="policy-contact-phone">{operator.phone}</span>
         </div>
       </footer>
     </main>

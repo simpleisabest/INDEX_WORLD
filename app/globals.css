@@ -957,8 +957,7 @@ body { background:#f3f4f0; }
 .family-inquiry { display:flex; flex-wrap:wrap; align-items:center; gap:8px 12px; margin:22px 0 0; padding-bottom:26px; color:var(--muted); font-size:11px; line-height:1.7; }
 .family-pill { min-height:30px; display:inline-flex; align-items:center; padding:0 12px; border:1px solid rgba(17,23,20,.4); color:var(--ink); font-size:10px; font-weight:600; letter-spacing:.06em; }
 .family-pill:hover,.family-pill:focus-visible { background:var(--ink); color:var(--paper); }
-.policy-contact-phone { color:var(--blue); display:inline-flex; align-items:center; gap:6px; padding:6px 12px; border:1px solid color-mix(in srgb, var(--blue) 35%, transparent); border-radius:999px; font-weight:700; font-size:12px; text-decoration:none; }
-.policy-contact-phone:hover,.policy-contact-phone:focus-visible { background:color-mix(in srgb, var(--blue) 10%, transparent); }
+.policy-contact-phone { color:inherit; }
 @media (min-width:600px) { .family-grid { grid-template-columns:repeat(2,minmax(0,1fr)); } }
 .family-grid-filler { display:none; background:var(--paper); }
 @media (min-width:960px) { .family-grid { grid-template-columns:repeat(3,minmax(0,1fr)); } .family-grid-filler { display:block; } }
