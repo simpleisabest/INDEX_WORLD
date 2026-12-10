@@ -21,6 +21,13 @@ export const gdpVsGni: BlogPost = {
       id: "definition",
       heading: "두 지표가 세는 대상",
       blocks: [
+          {
+            type: "image",
+            src: "/blog/gdp-vs-gni-photo-1.webp",
+            alt: "GDP는 국내에서 생산된 것을, GNI는 국민이 벌어들인 것을 잽니다. 공장과 생산 라인은 GDP 쪽에 가깝습니다.",
+            caption: "GDP는 국내에서 생산된 것을, GNI는 국민이 벌어들인 것을 잽니다. 공장과 생산 라인은 GDP 쪽에 가깝습니다.",
+            credit: "사진: Cottonbro / Pexels"
+          },
         {
           type: "p",
           text: "GDP(국내총생산)는 한 나라의 영토 안에서 일정 기간 동안 생산된 최종 재화와 서비스의 시장 가치를 합한 값입니다. 누가 생산했는지는 묻지 않고, 어디서 생산했는지를 기준으로 삼습니다. 외국 기업이 국내 공장에서 만든 자동차도 GDP에 들어갑니다."
@@ -57,6 +64,13 @@ export const gdpVsGni: BlogPost = {
       id: "read",
       heading: "숫자를 읽을 때의 주의",
       blocks: [
+          {
+            type: "image",
+            src: "/blog/gdp-vs-gni-photo-2.webp",
+            alt: "생산이 늘어도 그 이익이 국외로 나가면 GNI는 덜 늘어납니다.",
+            caption: "생산이 늘어도 그 이익이 국외로 나가면 GNI는 덜 늘어납니다.",
+            credit: "사진: Rajeshverma / Pexels"
+          },
         {
           type: "p",
           text: "두 지표 모두 명목값과 실질값이 있습니다. 명목값은 그해 가격으로 계산하고, 실질값은 기준 연도의 가격으로 계산합니다. 물가가 크게 오른 해에는 명목 GDP가 커 보여도 실질 생산이 늘지 않았을 수 있습니다."
@@ -85,6 +99,13 @@ export const gdpVsGni: BlogPost = {
       id: "related-terms",
       heading: "함께 보는 지표",
       blocks: [
+          {
+            type: "image",
+            src: "/blog/gdp-vs-gni-photo-3.webp",
+            alt: "수출 비중이 큰 나라는 두 지표의 차이가 커질 수 있습니다.",
+            caption: "수출 비중이 큰 나라는 두 지표의 차이가 커질 수 있습니다.",
+            credit: "사진: Bilal Ahmed 297238753 / Pexels"
+          },
         {
           type: "list",
           items: [

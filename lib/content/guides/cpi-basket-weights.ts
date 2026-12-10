@@ -21,6 +21,13 @@ export const cpiBasketWeights: BlogPost = {
       id: "basket",
       heading: "바스켓은 어떻게 만들어지나",
       blocks: [
+          {
+            type: "image",
+            src: "/blog/cpi-basket-weights-photo-1.webp",
+            alt: "물가지수는 장바구니에 담긴 품목과 가중치로 만들어집니다. 진열대의 가격표가 그 재료입니다.",
+            caption: "물가지수는 장바구니에 담긴 품목과 가중치로 만들어집니다. 진열대의 가격표가 그 재료입니다.",
+            credit: "사진: 1579440499 / Pexels"
+          },
         {
           type: "p",
           text: "통계기관은 가계 소비 지출을 조사해 품목 목록을 만듭니다. 쌀, 달걀, 월세, 버스 요금, 통신비처럼 실제로 돈이 나가는 항목을 골라 ‘대표 품목’으로 정합니다. 이 묶음을 바스켓이라고 부릅니다."
@@ -56,6 +63,13 @@ export const cpiBasketWeights: BlogPost = {
       id: "my-basket",
       heading: "내 체감과 다른 이유",
       blocks: [
+          {
+            type: "image",
+            src: "/blog/cpi-basket-weights-photo-2.webp",
+            alt: "품목 구성은 매년 조금씩 바뀝니다. 지금의 물가와 몇 년 전의 물가를 그대로 비교하기 어려운 이유입니다.",
+            caption: "품목 구성은 매년 조금씩 바뀝니다. 지금의 물가와 몇 년 전의 물가를 그대로 비교하기 어려운 이유입니다.",
+            credit: "사진: Roy Broo 1304613 / Pexels"
+          },
         {
           type: "p",
           text: "한 가계의 소비 구성은 평균과 다릅니다. 자녀가 있으면 교육비 비중이 높고, 차를 쓰지 않으면 교통비 비중이 낮습니다. 월세에 사는 가구는 주거비 상승을 크게 느끼지만, 자가 거주 가구는 그렇지 않습니다."
@@ -91,6 +105,13 @@ export const cpiBasketWeights: BlogPost = {
       id: "household",
       heading: "생활 물가와의 차이",
       blocks: [
+          {
+            type: "image",
+            src: "/blog/cpi-basket-weights-photo-3.webp",
+            alt: "할인 표시가 붙은 가격도 조사 대상입니다. 표시가와 실제 결제가가 다르면 지수에도 반영됩니다.",
+            caption: "할인 표시가 붙은 가격도 조사 대상입니다. 표시가와 실제 결제가가 다르면 지수에도 반영됩니다.",
+            credit: "사진: Pixabay / Pexels"
+          },
         {
           type: "p",
           text: "생활물가지수는 구입 빈도가 높은 품목의 비중을 높여 만든 보조 지표입니다. CPI보다 체감에 가깝지만, 여전히 평균적인 소비를 기준으로 합니다. 어떤 지수가 ‘진짜 물가’인지는 없고, 질문에 따라 고르는 것입니다."

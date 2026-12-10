@@ -21,6 +21,13 @@ export const bondPriceYieldInverse: BlogPost = {
       id: "fixed-coupon",
       heading: "고정된 것은 이자율이지 가격이 아니다",
       blocks: [
+          {
+            type: "image",
+            src: "/blog/bond-price-yield-inverse-photo-1.webp",
+            alt: "채권은 이자가 고정되어 있고 가격이 움직입니다. 계산기와 서류가 놓인 책상이 그 구조를 보여 줍니다.",
+            caption: "채권은 이자가 고정되어 있고 가격이 움직입니다. 계산기와 서류가 놓인 책상이 그 구조를 보여 줍니다.",
+            credit: "사진: Anna Nekrashevich / Pexels"
+          },
         {
           type: "p",
           text: "채권은 발행자가 정해진 이자를 지급하고 만기에 원금을 돌려주는 계약입니다. 발행 시점에 정한 표면금리는 만기까지 바뀌지 않습니다. 하지만 채권을 사고파는 시장에서는 매일 새로운 가격이 정해집니다."
@@ -56,6 +63,13 @@ export const bondPriceYieldInverse: BlogPost = {
       id: "duration",
       heading: "만기와 듀레이션",
       blocks: [
+          {
+            type: "image",
+            src: "/blog/bond-price-yield-inverse-photo-2.webp",
+            alt: "금리가 오르면 이미 발행된 낮은 이자의 채권 가격은 내려갑니다.",
+            caption: "금리가 오르면 이미 발행된 낮은 이자의 채권 가격은 내려갑니다.",
+            credit: "사진: Mikhail Nilov / Pexels"
+          },
         {
           type: "p",
           text: "만기가 길수록 금리 변화가 가격에 미치는 영향이 큽니다. 1년 뒤 돌려받을 돈보다 10년 뒤 돌려받을 돈이 금리 변화에 더 민감하기 때문입니다. 이 민감도를 나타내는 지표가 듀레이션입니다."
@@ -91,6 +105,13 @@ export const bondPriceYieldInverse: BlogPost = {
       id: "why-matters",
       heading: "금리가 퍼지는 경로",
       blocks: [
+          {
+            type: "image",
+            src: "/blog/bond-price-yield-inverse-photo-3.webp",
+            alt: "만기가 길수록 가격 변동이 커집니다. 같은 금리 변화에도 손익이 달라집니다.",
+            caption: "만기가 길수록 가격 변동이 커집니다. 같은 금리 변화에도 손익이 달라집니다.",
+            credit: "사진: Karola G / Pexels"
+          },
         {
           type: "p",
           text: "시장금리는 정책금리, 국채 금리, 회사채 금리, 대출 금리로 이어집니다. 정책금리가 바뀌면 단기 금리가 먼저 반응하고, 장기 금리는 경기와 물가 전망을 반영해 따로 움직입니다. 그래서 ‘기준금리를 올렸는데 장기 금리는 내렸다’ 같은 일이 생깁니다."

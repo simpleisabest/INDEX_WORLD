@@ -21,6 +21,13 @@ export const worldBankDataLatestYear: BlogPost = {
       id: "vintage",
       heading: "같은 ‘2023년’도 같은 시점의 값이 아니다",
       blocks: [
+          {
+            type: "image",
+            src: "/blog/world-bank-data-latest-year-photo-2.webp",
+            alt: "세계은행 데이터는 나라마다 최신 연도가 다릅니다. 발표 시차와 결측을 함께 봐야 합니다.",
+            caption: "세계은행 데이터는 나라마다 최신 연도가 다릅니다. 발표 시차와 결측을 함께 봐야 합니다.",
+            credit: "사진: Rdne / Pexels"
+          },
         {
           type: "p",
           text: "국제기구 데이터베이스는 한 번에 완성된 표가 아니라, 지표별로 갱신 주기가 다른 표의 묶음입니다. 인구는 매년 추계가 갱신되고, 국민계정은 기준연도 개편이 몇 년에 한 번 있으며, 교육·보건 지표는 각국 통계청의 발표 일정을 따라갑니다. 그래서 같은 화면에서도 어떤 지표는 작년 값이 있고 어떤 지표는 몇 년 전에서 멈춰 있습니다."
@@ -66,6 +73,13 @@ export const worldBankDataLatestYear: BlogPost = {
       id: "aggregates",
       heading: "집계 행과 분류를 국가처럼 쓰지 않기",
       blocks: [
+          {
+            type: "image",
+            src: "/blog/world-bank-data-latest-year-photo-3.webp",
+            alt: "지표마다 집계 국가 수가 다릅니다. 전체 평균을 계산할 때 이 차이가 영향을 줍니다.",
+            caption: "지표마다 집계 국가 수가 다릅니다. 전체 평균을 계산할 때 이 차이가 영향을 줍니다.",
+            credit: "사진: N Voitkevich / Pexels"
+          },
         {
           type: "p",
           text: "같은 목록에는 개별 국가와 함께 지역·소득수준별 집계가 들어 있습니다. ‘World’는 전 세계, ‘OECD members’는 회원국 합계, ‘High income’은 소득 분류별 합계입니다. 이 행들은 개별 국가 값의 합이나 가중 평균이므로, 국가와 함께 정렬하면 이미 포함된 값이 한 번 더 나타납니다."
@@ -116,6 +130,13 @@ export const worldBankDataLatestYear: BlogPost = {
       id: "base-year",
       heading: "명목·실질·기준연도·구매력평가",
       blocks: [
+          {
+            type: "image",
+            src: "/blog/world-bank-data-latest-year-photo-1.webp",
+            alt: "숫자 옆의 기준 연도를 확인하지 않으면 서로 다른 시점을 비교하게 됩니다.",
+            caption: "숫자 옆의 기준 연도를 확인하지 않으면 서로 다른 시점을 비교하게 됩니다.",
+            credit: "사진: Goumbik / Pexels"
+          },
         {
           type: "p",
           text: "성장을 비교할 때는 실질 값을 씁니다. 실질 값은 특정 기준연도의 가격으로 평가하므로, 기준연도가 개편되면 성장률과 과거 값이 함께 달라집니다. 서로 다른 판(예: 2015년 기준, 2021년 기준)의 값을 이어 붙이면 성장률이 끊기는 지점이 생깁니다."

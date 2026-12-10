@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="1920" viewBox="0 0 1080 1920" role="img" aria-label="성장률 비교 방식 포스터">
+<defs>
+<linearGradient id="bg" x1="0" y1="0" x2="0.6" y2="1">
+ <stop offset="0" stop-color="#0d1524"/><stop offset="0.55" stop-color="#274158"/><stop offset="1" stop-color="#0d1524"/>
+</linearGradient>
+<radialGradient id="glow" cx="0.5" cy="0.4" r="0.55">
+ <stop offset="0" stop-color="#f6c46a" stop-opacity="0.5"/><stop offset="1" stop-color="#f6c46a" stop-opacity="0"/>
+</radialGradient>
+</defs>
+<rect width="1080" height="1920" fill="url(#bg)"/>
+<rect width="1080" height="1920" fill="url(#glow)"/>
+<text x="90" y="170" font-family="Inter, Helvetica, Arial, sans-serif" font-size="38" letter-spacing="10" fill="#f6c46a">INDEX WORLD · GUIDE</text>
+<text x="90" y="300" font-family="Pretendard, Inter, sans-serif" font-size="90" font-weight="700" fill="#ffffff">성장률</text>
+<text x="90" y="410" font-family="Pretendard, Inter, sans-serif" font-size="90" font-weight="700" fill="#ffffff">읽는 법</text>
+<text x="90" y="500" font-family="Pretendard, Inter, sans-serif" font-size="42" fill="#c8d7e6">전기비 · 전년동기비 · 연율</text>
+<g fill="#f6c46a">
+ <rect x="90" y="620" width="900" height="4" opacity="0.7"/>
+</g>
+<text x="90" y="760" font-family="Pretendard, Inter, sans-serif" font-size="46" fill="#ffffff">같은 분기, 세 가지 숫자</text>
+<g font-family="Inter, Helvetica, Arial, sans-serif" font-size="34" fill="#dbe7f2">
+ <text x="90" y="900">전기비 0.8%</text>
+ <text x="90" y="990">전년동기비 3.1%</text>
+ <text x="90" y="1080">연율 환산 3.2%</text>
+</g>
+<g stroke="#f6c46a" stroke-opacity="0.45" stroke-width="3" fill="none">
+ <rect x="90" y="830" width="900" height="330" rx="28"/>
+</g>
+<text x="90" y="1700" font-family="Pretendard, Inter, sans-serif" font-size="36" fill="#9fb3c8">INDEX WORLD · 성장 지표 해설</text>
+</svg>

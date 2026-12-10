@@ -21,6 +21,13 @@ export const baseVsMarketRate: BlogPost = {
       id: "who-sets",
       heading: "누가 정하고 누가 만드나",
       blocks: [
+          {
+            type: "image",
+            src: "/blog/base-vs-market-rate-photo-1.webp",
+            alt: "기준금리는 정책이 정하고, 시장금리는 거래에서 정해집니다. 대출 서류의 금리는 시장금리에 붙는 값입니다.",
+            caption: "기준금리는 정책이 정하고, 시장금리는 거래에서 정해집니다. 대출 서류의 금리는 시장금리에 붙는 값입니다.",
+            credit: "사진: Rdne / Pexels"
+          },
         {
           type: "p",
           text: "기준금리는 중앙은행의 정책위원회가 회의를 거쳐 정합니다. 시중은행은 이 기준금리를 참고해 자체 금리를 정하지만, 시장에서 실제로 거래되는 금리는 수요와 공급, 기대에 따라 매일 달라집니다."
@@ -56,6 +63,13 @@ export const baseVsMarketRate: BlogPost = {
       id: "spread",
       heading: "가산금리와 리스크",
       blocks: [
+          {
+            type: "image",
+            src: "/blog/base-vs-market-rate-photo-2.webp",
+            alt: "정책금리가 내려도 대출 금리가 바로 내려가지 않는 이유는 만기와 신용 위험 때문입니다.",
+            caption: "정책금리가 내려도 대출 금리가 바로 내려가지 않는 이유는 만기와 신용 위험 때문입니다.",
+            credit: "사진: Towfiqu Barbhuiya 3440682 / Pexels"
+          },
         {
           type: "p",
           text: "대출금리는 기준이 되는 금리에 가산금리를 더해 정합니다. 가산금리에는 신용 위험, 담보, 만기, 은행의 운영 비용이 반영됩니다. 같은 기준금리라도 차주의 신용도와 상품에 따라 실제 금리는 크게 달라집니다."
@@ -84,6 +98,13 @@ export const baseVsMarketRate: BlogPost = {
       id: "practical",
       heading: "생활에서 확인할 것",
       blocks: [
+          {
+            type: "image",
+            src: "/blog/base-vs-market-rate-photo-3.webp",
+            alt: "금리와 시간은 함께 움직입니다. 만기가 길수록 기다림의 값이 붙습니다.",
+            caption: "금리와 시간은 함께 움직입니다. 만기가 길수록 기다림의 값이 붙습니다.",
+            credit: "사진: Ravi Roshan 2875998 / Pexels"
+          },
         {
           type: "checklist",
           title: "금리 뉴스 읽기 점검표",

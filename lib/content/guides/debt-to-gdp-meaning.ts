@@ -21,6 +21,13 @@ export const debtToGdpMeaning: BlogPost = {
       id: "what",
       heading: "무엇을 부채로 세는가",
       blocks: [
+          {
+            type: "image",
+            src: "/blog/debt-to-gdp-meaning-photo-1.webp",
+            alt: "국가부채비율은 부채를 GDP로 나눈 값입니다. 서류를 정리하듯 항목을 나눠 봐야 의미가 생깁니다.",
+            caption: "국가부채비율은 부채를 GDP로 나눈 값입니다. 서류를 정리하듯 항목을 나눠 봐야 의미가 생깁니다.",
+            credit: "사진: N Voitkevich / Pexels"
+          },
         {
           type: "p",
           text: "국가부채비율은 정부가 갚아야 할 부채를 그해 GDP로 나눈 값입니다. 문제는 ‘정부 부채’의 범위가 나라마다 다르다는 점입니다. 중앙정부만 세는지, 지방정부와 공공기관을 포함하는지에 따라 숫자가 크게 달라집니다."
@@ -57,6 +64,13 @@ export const debtToGdpMeaning: BlogPost = {
       id: "sustainability",
       heading: "지속 가능성을 보는 눈",
       blocks: [
+          {
+            type: "image",
+            src: "/blog/debt-to-gdp-meaning-photo-2.webp",
+            alt: "분모인 GDP가 커지면 비율은 낮아집니다. 비율만 보고 부채가 줄었다고 읽으면 안 됩니다.",
+            caption: "분모인 GDP가 커지면 비율은 낮아집니다. 비율만 보고 부채가 줄었다고 읽으면 안 됩니다.",
+            credit: "사진: N Voitkevich / Pexels"
+          },
         {
           type: "p",
           text: "핵심은 금리와 성장률의 관계입니다. 이자율이 성장률보다 낮으면 기존 부채를 굴려도 비율이 안정될 수 있습니다. 반대로 금리가 성장률을 웃돌면 흑자를 내지 않는 한 부채비율은 계속 올라갑니다."
@@ -96,6 +110,13 @@ export const debtToGdpMeaning: BlogPost = {
       id: "news",
       heading: "뉴스에서 확인할 것",
       blocks: [
+          {
+            type: "image",
+            src: "/blog/debt-to-gdp-meaning-photo-3.webp",
+            alt: "누가 진 부채인지(정부·기업·가계)를 나눠 보면 구조가 드러납니다.",
+            caption: "누가 진 부채인지(정부·기업·가계)를 나눠 보면 구조가 드러납니다.",
+            credit: "사진: N Voitkevich / Pexels"
+          },
         {
           type: "list",
           items: [

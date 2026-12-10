@@ -1,4 +1,5 @@
 import type { BlogPost } from "./blog.ts";
+import { growthRateReading } from "./guides/growth-rate-reading.ts";
 
 // Third editorial batch (2026-12-10): 임금·물가·금리.
 // 정의와 읽는 순서만 다루고, 전망·목표치·투자 권유는 넣지 않는다.
@@ -609,4 +610,6 @@ export const batch3Posts: BlogPost[] = [
       }
     ]
   }
+,
+  growthRateReading
 ];

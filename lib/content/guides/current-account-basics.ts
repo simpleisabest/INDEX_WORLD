@@ -21,6 +21,13 @@ export const currentAccountBasics: BlogPost = {
       id: "components",
       heading: "경상수지를 이루는 네 부분",
       blocks: [
+          {
+            type: "image",
+            src: "/blog/current-account-basics-photo-1.webp",
+            alt: "경상수지는 상품·서비스·소득·이전거래를 모두 담습니다. 항구의 컨테이너선은 그중 상품 부분입니다.",
+            caption: "경상수지는 상품·서비스·소득·이전거래를 모두 담습니다. 항구의 컨테이너선은 그중 상품 부분입니다.",
+            credit: "사진: Pixabay / Pexels"
+          },
         {
           type: "p",
           text: "경상수지는 한 나라가 외국과 주고받은 거래 중 상품, 서비스, 소득, 이전을 묶은 것입니다. 상품수지는 물건의 수출입, 서비스수지는 운송·여행·금융 같은 서비스의 수출입입니다."
@@ -56,6 +63,13 @@ export const currentAccountBasics: BlogPost = {
       id: "interpret",
       heading: "흑자와 적자를 읽는 법",
       blocks: [
+          {
+            type: "image",
+            src: "/blog/current-account-basics-photo-2.webp",
+            alt: "흑자가 항상 좋은 것은 아닙니다. 어떤 항목에서 흑자가 났는지가 더 중요합니다.",
+            caption: "흑자가 항상 좋은 것은 아닙니다. 어떤 항목에서 흑자가 났는지가 더 중요합니다.",
+            credit: "사진: Sven Wittrock 232227901 / Pexels"
+          },
         {
           type: "p",
           text: "경상수지 흑자는 그 나라가 외국보다 많이 벌어 외화를 쌓는다는 뜻입니다. 하지만 흑자의 원인이 무엇인지 봐야 합니다. 수출 경쟁력인지, 수입이 줄어든 것인지, 해외 투자에서 받은 배당인지에 따라 의미가 달라집니다."
@@ -95,6 +109,13 @@ export const currentAccountBasics: BlogPost = {
       id: "watch",
       heading: "뉴스에서 함께 볼 숫자",
       blocks: [
+          {
+            type: "image",
+            src: "/blog/current-account-basics-photo-3.webp",
+            alt: "무역수지와 경상수지는 범위가 다릅니다. 두 숫자가 다르게 보도되는 이유입니다.",
+            caption: "무역수지와 경상수지는 범위가 다릅니다. 두 숫자가 다르게 보도되는 이유입니다.",
+            credit: "사진: Khunkorn Laowisit 497497 / Pexels"
+          },
         {
           type: "list",
           items: [
