@@ -106,7 +106,11 @@ test('blog: in-body figures and recommendation cards point at real files', () =>
       assert.ok(card.points.length > 0, `${post.slug}: recommend points`);
     }
     for (const block of blocks.filter((item) => item.type === 'links')) {
-      for (const item of block.items) assert.match(item.href, /^\/(blog|korea|guides|methodology)\/[a-z0-9-]+\/$/, item.href);
+      for (const item of block.items) {
+        // 다른 운영자 서비스 안내는 외부 절대 주소를 쓴다(2026-12-10 패밀리 교차 안내).
+        if (/^https:\/\/[a-z0-9.-]+(\/|$)/i.test(item.href)) continue;
+        assert.match(item.href, /^\/(blog|korea|guides|methodology)\/[a-z0-9-]+\/$/, item.href);
+      }
     }
     assert.ok(!JSON.stringify(post).toLowerCase().includes('ohmyrental'), `${post.slug}: ohmyrental must not appear`);
   }

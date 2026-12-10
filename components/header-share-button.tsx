@@ -46,7 +46,8 @@ export function HeaderShareButton({ label, copied, failed, title, text }: Header
   };
 
   const share = async () => {
-    const url = window.location.href;
+    // 하위 페이지가 아니라 사이트 메인 주소로 공유한다(2026-12-10 대표님 지시).
+    const url = `${window.location.origin}${process.env.NEXT_PUBLIC_BASE_PATH ?? ""}/`;
     const body = text ? `${text}\n${url}` : url;
     if (typeof navigator.share === "function") {
       try {

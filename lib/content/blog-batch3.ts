@@ -130,9 +130,9 @@ export const batch3Posts: BlogPost[] = [
             type: "links",
             title: "이어서 보면 좋은 글",
             items: [
-              { label: "소비자물가지수의 바구니는 어떻게 정해지나", href: "/blog/cpi-basket-weights" },
-              { label: "실업률이 세 가지로 나뉘는 이유", href: "/blog/unemployment-three-rates" },
-              { label: "지표를 함께 볼 때 순서", href: "/blog/macro-indicators-together" }
+              { label: "소비자물가지수의 바구니는 어떻게 정해지나", href: "/blog/cpi-basket-weights/" },
+              { label: "실업률이 세 가지로 나뉘는 이유", href: "/blog/unemployment-three-rates/" },
+              { label: "지표를 함께 볼 때 순서", href: "/blog/macro-indicators-together/" }
             ]
           },
           {
@@ -323,9 +323,9 @@ export const batch3Posts: BlogPost[] = [
             type: "links",
             title: "이어서 보면 좋은 글",
             items: [
-              { label: "소비자물가지수 바구니와 가중치", href: "/blog/cpi-basket-weights" },
-              { label: "명목임금과 실질임금", href: "/blog/real-vs-nominal-wage" },
-              { label: "금리와 물가의 관계를 볼 때", href: "/blog/interest-rate-basics" }
+              { label: "소비자물가지수 바구니와 가중치", href: "/blog/cpi-basket-weights/" },
+              { label: "명목임금과 실질임금", href: "/blog/real-vs-nominal-wage/" },
+              { label: "금리와 물가의 관계를 볼 때", href: "/blog/interest-rate-basics/" }
             ]
           },
           {
@@ -529,9 +529,9 @@ export const batch3Posts: BlogPost[] = [
             type: "links",
             title: "이어서 보면 좋은 글",
             items: [
-              { label: "채권 가격과 금리는 왜 반대로 움직이나", href: "/blog/bond-price-yield-inverse" },
-              { label: "기준금리와 시장금리의 차이", href: "/blog/base-vs-market-rate" },
-              { label: "금리의 기초", href: "/blog/interest-rate-basics" }
+              { label: "채권 가격과 금리는 왜 반대로 움직이나", href: "/blog/bond-price-yield-inverse/" },
+              { label: "기준금리와 시장금리의 차이", href: "/blog/base-vs-market-rate/" },
+              { label: "금리의 기초", href: "/blog/interest-rate-basics/" }
             ]
           },
           {
