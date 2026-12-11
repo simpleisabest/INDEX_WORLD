@@ -57,8 +57,8 @@ export const batch4Posts: BlogPost[] = [
             "세계 경제가 함께 둔화되면 한 나라의 곡선만으로 설명하기 어려워요.",
           ] },
           { type: "links", title: "함께 보면 좋은 지표", items: [
-            { label: "기준금리와 시장금리의 관계", href: "/blog/base-vs-market-rate" },
-            { label: "선행·동행·후행 지표", href: "/blog/leading-coincident-lagging" },
+            { label: "기준금리와 시장금리의 관계", href: "/blog/base-vs-market-rate/" },
+            { label: "선행·동행·후행 지표", href: "/blog/leading-coincident-lagging/" },
           ] },
         ],
       },
@@ -74,6 +74,14 @@ export const batch4Posts: BlogPost[] = [
             "역전이 곧 침체라는 단정은 피하고, 시나리오로 정리해요.",
           ] },
           { type: "note", title: "이 글의 범위", text: "여기서는 지표의 구조만 설명해요. 특정 시점의 금리 수준이나 투자 판단은 다루지 않아요." },
+        ],
+      },
+      {
+        id: "faq-wrap",
+        heading: "자주 묻는 질문을 읽는 순서",
+        blocks: [
+          { type: "p", text: "곡선을 처음 보는 사람이 가장 많이 하는 질문은 '역전이면 지금 팔아야 하나'입니다. 이 글은 그 질문에 답하지 않아요. 대신 어떤 숫자를 확인해야 하는지만 정리했어요." },
+          { type: "checklist", title: "곡선을 볼 때 확인", items: ["같은 발표처의 같은 만기", "금리차의 부호와 크기", "며칠짜리 변동인지", "고용·소비 지표와 함께 보기"] },
         ],
       },
     ],
@@ -157,9 +165,17 @@ export const batch4Posts: BlogPost[] = [
             "발표처와 기준연도가 같은지",
           ] },
           { type: "links", title: "이어서 읽기", items: [
-            { label: "소비자물가지수의 바스켓과 가중치", href: "/blog/cpi-basket-weights" },
-            { label: "실질임금과 명목임금", href: "/blog/real-wage-basics" },
+            { label: "소비자물가지수의 바스켓과 가중치", href: "/blog/cpi-basket-weights/" },
+            { label: "실질임금과 명목임금", href: "/blog/real-wage-basics/" },
           ] },
+        ],
+      },
+      {
+        id: "faq-wrap",
+        heading: "발표문을 읽는 마지막 순서",
+        blocks: [
+          { type: "p", text: "발표문에는 헤드라인과 근원이 함께 나오고, 품목별 기여도 표가 붙습니다. 표를 보면 왜 두 숫자가 갈라졌는지가 한눈에 보여요." },
+          { type: "checklist", title: "표에서 찾을 것", items: ["가장 크게 오른 품목", "가장 크게 내린 품목", "서비스 물가 방향", "전월 대비와 전년 대비 차이"] },
         ],
       },
     ],
@@ -244,9 +260,17 @@ export const batch4Posts: BlogPost[] = [
           { type: "p", text: "임금이 오르면 기업은 가격을 올릴 수 있어요. 물가가 오르면 임금 인상을 요구하게 되고, 이 되먹임이 길어지면 물가가 잘 안 내려가요." },
           { type: "p", text: "다만 임금과 물가의 연결은 나라와 시기에 따라 달라요. 둘의 관계를 단순한 공식으로 보면 오해가 생겨요." },
           { type: "links", title: "이어서 읽기", items: [
-            { label: "근원물가와 헤드라인 물가", href: "/blog/core-inflation-basics" },
-            { label: "실업률·고용률·경제활동참가율", href: "/blog/unemployment-three-rates" },
+            { label: "근원물가와 헤드라인 물가", href: "/blog/core-inflation-basics/" },
+            { label: "실업률·고용률·경제활동참가율", href: "/blog/unemployment-three-rates/" },
           ] },
+        ],
+      },
+      {
+        id: "faq-wrap",
+        heading: "숫자보다 내 통장을 보는 이유",
+        blocks: [
+          { type: "p", text: "평균 실질임금은 전국 평균입니다. 내 업종, 내 고용형태, 내 주거비는 다를 수 있어요. 그래서 평균은 기준으로만 쓰고, 결정은 본인 숫자로 해야 합니다." },
+          { type: "checklist", title: "본인 계산에 넣을 것", items: ["세전·세후 월급", "주거비 변화", "고정 지출", "자주 사는 품목 가격"] },
         ],
       },
     ],
