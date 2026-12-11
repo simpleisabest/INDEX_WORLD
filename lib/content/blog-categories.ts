@@ -131,7 +131,7 @@ export const INDEX_CATEGORIES: IndexCategory[] = [
       "바스켓과 가중치를 다뤄요.",
     ],
     keywords: ["소비자물가", "CPI", "물가 바스켓", "체감물가"],
-    posts: ["cpi-basket-weights"],
+    posts: ["cpi-basket-weights", "variance-across-categories"],
   },
   {
     slug: "core-inflation",
@@ -235,7 +235,7 @@ export const INDEX_CATEGORIES: IndexCategory[] = [
       "지표의 시차를 다뤄요.",
     ],
     keywords: ["선행지표", "동행지표", "후행지표", "경기순환"],
-    posts: ["leading-coincident-lagging"],
+    posts: ["leading-coincident-lagging", "why-markets-move-before-rates"],
   },
   {
     slug: "data-reading",
@@ -261,7 +261,7 @@ export const INDEX_CATEGORIES: IndexCategory[] = [
       "세 숫자의 관계를 다뤄요.",
     ],
     keywords: ["실업률", "고용률", "경제활동참가율", "고용 지표"],
-    posts: ["unemployment-three-rates"],
+    posts: ["unemployment-three-rates", "participation-rate-with-unemployment"],
   },
   {
     slug: "real-wages",
