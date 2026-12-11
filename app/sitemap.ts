@@ -2,7 +2,7 @@ import type { MetadataRoute } from "next";
 import { verifiedDataRecords } from "@/lib/data/verified-records";
 import { populationObservations } from "@/lib/data/population";
 import { explainers } from "@/lib/content/explainers";
-import { blogPosts, postPath } from "@/lib/content/blog";
+import { blogPosts, INDEX_CATEGORIES, indexCategoryPath, postPath } from "@/lib/content/blog";
 
 export const dynamic = "force-static";
 
@@ -29,6 +29,12 @@ export default function sitemap(): MetadataRoute.Sitemap {
     { url: `${origin}/`, lastModified: latestData, changeFrequency: "weekly", priority: 1 },
     { url: `${origin}/guides/`, lastModified: editorialRevision, changeFrequency: "monthly", priority: 0.8 },
     { url: `${origin}/blog/`, lastModified: editorialRevision, changeFrequency: "monthly", priority: 0.8 },
+    ...INDEX_CATEGORIES.map(category => ({
+      url: `${origin}${indexCategoryPath(category.slug)}`,
+      lastModified: editorialRevision,
+      changeFrequency: "weekly" as const,
+      priority: 0.5,
+    })),
     ...blogPosts.map(post => ({
       url: `${origin}${postPath(post.slug)}`,
       lastModified: new Date(`${post.revisedAt}T09:00:00+09:00`),
