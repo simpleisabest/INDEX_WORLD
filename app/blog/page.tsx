@@ -1,7 +1,8 @@
 import type { Metadata } from "next";
 import { BlogShell } from "@/components/blog-shell";
-import { blogChrome, blogDisclaimer, blogIndexJsonLd, postPath, sortedPosts } from "@/lib/content/blog";
+import { blogChrome, blogDisclaimer, blogIndexJsonLd, INDEX_CATEGORIES, indexCategoryOfPost, indexCategoryPath, postPath, postsInCategory, sortedPosts } from "@/lib/content/blog";
 import { PartnerCtaKo } from "@/components/partner-cta-ko";
+import "@/app/blog-categories.css";
 
 const basePath = process.env.NEXT_PUBLIC_BASE_PATH ?? "";
 
@@ -26,6 +27,18 @@ export default function BlogIndexPage() {
         <p className="policy-summary">{blogChrome.lead}</p>
 
         <section>
+          <h2>주제별로 찾기</h2>
+          <nav className="blog-cat-strip" aria-label="블로그 주제">
+            {INDEX_CATEGORIES.map((category) => (
+              <a key={category.slug} className="blog-cat-chip" href={`${basePath}${indexCategoryPath(category.slug)}`}>
+                {category.name}
+                <span>{postsInCategory(category.slug).length}</span>
+              </a>
+            ))}
+          </nav>
+        </section>
+
+        <section>
           <h2>전체 글</h2>
           <ul className="blog-list">
             {posts.map((post) => (
@@ -34,7 +47,7 @@ export default function BlogIndexPage() {
                   <img src={`${basePath}${post.image.src}`} alt="" width={1200} height={630} loading="lazy" />
                 </a>
                 <a href={`${basePath}${postPath(post.slug)}`}>{post.title}</a>
-                <span className="blog-list-cat">{post.category}</span>
+                <span className="blog-list-cat">{indexCategoryOfPost(post.slug)?.name ?? post.category}</span>
                 <p>{post.description}</p>
                 <div className="blog-list-meta">
                   <time dateTime={post.publishedAt}>{readableDate(post.publishedAt)}</time>
