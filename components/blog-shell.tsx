@@ -1,10 +1,8 @@
 import { FamilyGrid } from "@/components/family-grid";
-import Image from "next/image";
 import type { ReactNode } from "react";
 import { operator, operatorSummary } from "@/lib/site";
 import { blogChrome } from "@/lib/content/blog";
-import { HeaderShareButton } from "@/components/header-share-button";
-import { shareTextFor } from "@/lib/share-copy";
+import { SubHeader } from "@/components/sub-header";
 
 const basePath = process.env.NEXT_PUBLIC_BASE_PATH ?? "";
 
@@ -13,27 +11,10 @@ const basePath = process.env.NEXT_PUBLIC_BASE_PATH ?? "";
 export function BlogShell({ children }: { children: ReactNode }) {
   return (
     <main className="policy-page blog-page">
-      <header className="policy-header shell">
-        <a href={`${basePath}/`} aria-label="INDEX WORLD Home">
-          <Image src={`${basePath}/brand/index-world-logo.webp`} alt="INDEX WORLD" width={2172} height={724} priority />
-        </a>
-        <div className="blog-header-actions">
-          <nav aria-label="Blog navigation">
-            {blogChrome.nav.map((item) => (
-              <a key={item.href} href={`${basePath}${item.href}`}>
-                {item.label}
-              </a>
-            ))}
-          </nav>
-          <HeaderShareButton
-            label="공유"
-            copied="링크를 복사했습니다"
-            failed="복사하지 못했습니다"
-            title="INDEX WORLD"
-            text={shareTextFor("ko")}
-          />
-        </div>
-      </header>
+      <SubHeader
+        links={blogChrome.nav.map((item) => ({ href: item.href, label: item.label }))}
+        navLabel="Blog navigation"
+      />
       {children}
       <FamilyGrid current="index-world" />
       <footer className="policy-footer shell">
