@@ -7,7 +7,6 @@ on:
 
 permissions:
   contents: write
-  actions: write
 
 concurrency:
   group: index-world-radar
@@ -64,8 +63,3 @@ jobs:
           done
           echo "Radar push failed after 3 attempts." >&2
           exit 1
-      - name: Rebuild and deploy Pages
-        if: steps.commit.outputs.changed == 'true'
-        env:
-          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
-        run: gh workflow run "Deploy INDEX WORLD Pages" --ref main
