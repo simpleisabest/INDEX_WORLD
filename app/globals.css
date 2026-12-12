@@ -1045,7 +1045,7 @@ body { background:#f3f4f0; }
 .ixh-tick em { font-style:normal; font-size:11px; font-weight:700; font-variant-numeric:tabular-nums; color:#6b7280; }
 .ixh-tick em.is-up { color:#0f7a3d; }
 .ixh-tick em.is-down { color:#c02626; }
-.ixh-tick sup { font-size:9px; color:#9aa1ad; align-self:flex-start; margin-top:1px; }
+.ixh-tick sup { font-size:9px; color:#6b7280; align-self:flex-start; margin-top:1px; }
 
 .ixb { background:#fff; padding:30px 0 44px; border-bottom:1px solid #e5e7eb; }
 #board, #countries, #korea-housing { scroll-margin-top:110px; }
@@ -1066,11 +1066,11 @@ body { background:#f3f4f0; }
 .ixb-tile:last-child { border-right:0; }
 .ixb-tile-label { display:flex; justify-content:space-between; gap:8px; margin:0; font-size:11px; font-weight:600; color:#6b7280; }
 .ixb-tile-label span { overflow:hidden; text-overflow:ellipsis; white-space:nowrap; }
-.ixb-tile-label sup { color:#9aa1ad; font-size:9px; }
+.ixb-tile-label sup { color:#6b7280; font-size:9px; }
 .ixb-tile-value { font-size:clamp(23px,2.5vw,31px); line-height:1.1; letter-spacing:-.035em; font-weight:700; color:#0b1220; font-variant-numeric:tabular-nums; }
 .ixb-tile-foot { display:flex; align-items:flex-end; justify-content:space-between; gap:8px; margin-top:2px; }
 .ixb-tile-foot .ix-spark { flex:0 1 auto; min-width:0; }
-.ixb-tile-rank { margin:0; font-size:10px; color:#9aa1ad; letter-spacing:.02em; }
+.ixb-tile-rank { margin:0; font-size:10px; color:#6b7280; letter-spacing:.02em; }
 .ixb-delta { flex:none; font-size:12px; font-weight:800; font-variant-numeric:tabular-nums; white-space:nowrap; }
 .ixb .is-up { color:#0f7a3d; }
 .ixb .is-down { color:#c02626; }
@@ -1105,21 +1105,21 @@ body { background:#f3f4f0; }
 .ixb-th-country span { display:inline-block; margin-left:6px; padding:1px 6px; border-radius:999px; background:#e8ebf0; color:#374151; font-size:10px; letter-spacing:0; }
 .ixb-th-btn { display:inline-flex; align-items:baseline; justify-content:flex-end; gap:4px; width:100%; padding:0; border:0; background:transparent; color:#374151; font-size:11px; font-weight:700; text-align:right; cursor:pointer; }
 .ixb-th-btn span { white-space:nowrap; }
-.ixb-th-btn sup { color:#9aa1ad; font-size:9px; font-weight:600; }
-.ixb-th-btn i { font-style:normal; color:#9aa1ad; font-size:10px; }
+.ixb-th-btn sup { color:#6b7280; font-size:9px; font-weight:600; }
+.ixb-th-btn i { font-style:normal; color:#6b7280; font-size:10px; }
 .ixb-th-btn i.is-desc, .ixb-th-btn i.is-asc { color:#1759d5; }
 .ixb-th-btn:hover i { color:#0b1220; }
 .ixb-country { display:flex; align-items:center; gap:9px; white-space:nowrap; }
 .ixb-iso { display:inline-grid; place-items:center; min-width:38px; padding:3px 5px; border:1px solid #d7dbe2; border-radius:4px; font-size:10px; font-weight:800; letter-spacing:.06em; color:#4b5563; }
 .ixb-name { font-weight:700; color:#0b1220; }
-.ixb-rank { color:#9aa1ad; font-size:10px; font-weight:600; }
+.ixb-rank { color:#6b7280; font-size:10px; font-weight:600; }
 .ixb-table tbody tr:hover { background:#fbfcfe; }
 .ixb-table tr.is-korea { background:#f3f7ff; }
 .ixb-table tr.is-korea:hover { background:#edf3ff; }
 .ixb-table tr.is-korea .ixb-iso { background:#1759d5; border-color:#1759d5; color:#fff; }
 .ixb-table tr.is-korea .ixb-rank { color:#1759d5; }
 .ixb-value { display:inline-block; font-weight:600; color:#111827; }
-.ixb-value sup { margin-left:2px; color:#9aa1ad; font-size:9px; font-weight:600; }
+.ixb-value sup { margin-left:2px; color:#6b7280; font-size:9px; font-weight:600; }
 .ixb-bar { display:block; height:3px; margin-top:5px; border-radius:2px; background:#eef0f4; overflow:hidden; }
 .ixb-bar i { display:block; height:100%; border-radius:2px; background:#93b2e8; }
 .ixb-table td.is-sorted .ixb-bar i { background:#1759d5; }
@@ -1157,7 +1157,7 @@ body { background:#f3f4f0; }
 .ixb-cross-brand { display:inline-block; padding:2px 7px; border-radius:4px; background:#0b1220; color:#fff; font-size:10px; font-weight:800; letter-spacing:.08em; }
 .ixb-cross-card strong { display:block; margin:9px 0 5px; font-size:16px; letter-spacing:-.02em; color:#0b1220; }
 .ixb-cross-card p { margin:0; font-size:12px; line-height:1.6; color:#6b7280; }
-.ixb-cross-card i { position:absolute; top:16px; right:18px; font-style:normal; font-size:15px; color:#9aa1ad; }
+.ixb-cross-card i { position:absolute; top:16px; right:18px; font-style:normal; font-size:15px; color:#6b7280; }
 
 @media (min-width:900px) {
   .ixh { position:sticky; top:0; }
