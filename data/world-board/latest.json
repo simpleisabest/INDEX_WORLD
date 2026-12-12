@@ -1,0 +1,7004 @@
+{
+  "schema_version": 1,
+  "generated_at": "2026-12-12T23:04:42.942Z",
+  "source": {
+    "id": "world_bank_wdi",
+    "organization": "World Bank — World Development Indicators",
+    "apiBase": "https://api.worldbank.org/v2",
+    "datasetUrl": "https://datacatalog.worldbank.org/search/dataset/0037712/world-development-indicators",
+    "documentationUrl": "https://datahelpdesk.worldbank.org/knowledgebase/topics/125589",
+    "licence": "CC BY 4.0",
+    "licenceName": "Creative Commons Attribution 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "attribution": "World Bank, World Development Indicators (CC BY 4.0)"
+  },
+  "licence_check": {
+    "checked_at": "2026-12-12T23:04:42.942Z",
+    "url": "https://datacatalog.worldbank.org/search/dataset/0037712/world-development-indicators",
+    "evidence_sha256": "2383c04739a1b9e49c11bf005490335b3beb83561df08c04631b0e4a52224d07"
+  },
+  "source_last_updated": "2026-11-11",
+  "countries": [
+    {
+      "id": "korea",
+      "iso2": "KR",
+      "iso3": "KOR",
+      "label": {
+        "ko": "대한민국",
+        "en": "Korea, Rep."
+      },
+      "region": "asia"
+    },
+    {
+      "id": "japan",
+      "iso2": "JP",
+      "iso3": "JPN",
+      "label": {
+        "ko": "일본",
+        "en": "Japan"
+      },
+      "region": "asia"
+    },
+    {
+      "id": "china",
+      "iso2": "CN",
+      "iso3": "CHN",
+      "label": {
+        "ko": "중국",
+        "en": "China"
+      },
+      "region": "asia"
+    },
+    {
+      "id": "india",
+      "iso2": "IN",
+      "iso3": "IND",
+      "label": {
+        "ko": "인도",
+        "en": "India"
+      },
+      "region": "asia"
+    },
+    {
+      "id": "singapore",
+      "iso2": "SG",
+      "iso3": "SGP",
+      "label": {
+        "ko": "싱가포르",
+        "en": "Singapore"
+      },
+      "region": "asia"
+    },
+    {
+      "id": "united-states",
+      "iso2": "US",
+      "iso3": "USA",
+      "label": {
+        "ko": "미국",
+        "en": "United States"
+      },
+      "region": "north-america"
+    },
+    {
+      "id": "canada",
+      "iso2": "CA",
+      "iso3": "CAN",
+      "label": {
+        "ko": "캐나다",
+        "en": "Canada"
+      },
+      "region": "north-america"
+    },
+    {
+      "id": "germany",
+      "iso2": "DE",
+      "iso3": "DEU",
+      "label": {
+        "ko": "독일",
+        "en": "Germany"
+      },
+      "region": "europe"
+    },
+    {
+      "id": "united-kingdom",
+      "iso2": "GB",
+      "iso3": "GBR",
+      "label": {
+        "ko": "영국",
+        "en": "United Kingdom"
+      },
+      "region": "europe"
+    },
+    {
+      "id": "france",
+      "iso2": "FR",
+      "iso3": "FRA",
+      "label": {
+        "ko": "프랑스",
+        "en": "France"
+      },
+      "region": "europe"
+    },
+    {
+      "id": "australia",
+      "iso2": "AU",
+      "iso3": "AUS",
+      "label": {
+        "ko": "호주",
+        "en": "Australia"
+      },
+      "region": "oceania"
+    }
+  ],
+  "indicators": [
+    {
+      "id": "gdp_per_capita_ppp",
+      "code": "NY.GDP.PCAP.PP.CD",
+      "unit": "intl_dollar",
+      "decimals": 0,
+      "direction": "desc",
+      "label": {
+        "ko": "1인당 GDP (구매력 기준)",
+        "en": "GDP per capita (PPP)"
+      },
+      "short": {
+        "ko": "소득(PPP)",
+        "en": "Income (PPP)"
+      },
+      "definition": {
+        "ko": "구매력평가 환율로 환산한 1인당 국내총생산. 나라마다 다른 물가를 걷어내고 소득 수준을 비교합니다.",
+        "en": "GDP per capita converted at purchasing power parity, so price differences between countries drop out."
+      }
+    },
+    {
+      "id": "gdp_per_capita_usd",
+      "code": "NY.GDP.PCAP.CD",
+      "unit": "usd",
+      "decimals": 0,
+      "direction": "desc",
+      "label": {
+        "ko": "1인당 GDP (명목·달러)",
+        "en": "GDP per capita (current US$)"
+      },
+      "short": {
+        "ko": "소득(달러)",
+        "en": "Income (US$)"
+      },
+      "definition": {
+        "ko": "그 해 시장환율로 환산한 1인당 국내총생산. 환율이 바뀌면 실제 생활이 그대로여도 값이 달라집니다.",
+        "en": "GDP per capita at the market exchange rate of the year; a currency move changes the number even when daily life does not."
+      }
+    },
+    {
+      "id": "household_spending_pc",
+      "code": "NE.CON.PRVT.PC.KD",
+      "unit": "usd_const_2015",
+      "decimals": 0,
+      "direction": "desc",
+      "label": {
+        "ko": "1인당 가계소비 (실질)",
+        "en": "Household spending per person (real)"
+      },
+      "short": {
+        "ko": "가계소비",
+        "en": "Spending"
+      },
+      "definition": {
+        "ko": "가계가 실제로 쓴 돈을 2015년 달러 가치로 환산해 1인당으로 나눈 값. 소득이 아니라 소비의 크기를 비교합니다.",
+        "en": "What households actually spent, in constant 2015 dollars per person — a measure of consumption, not income."
+      }
+    },
+    {
+      "id": "inflation",
+      "code": "FP.CPI.TOTL.ZG",
+      "unit": "percent",
+      "decimals": 1,
+      "direction": "asc",
+      "label": {
+        "ko": "소비자물가 상승률",
+        "en": "Consumer price inflation"
+      },
+      "short": {
+        "ko": "물가",
+        "en": "Inflation"
+      },
+      "definition": {
+        "ko": "소비자물가지수의 한 해 변화율. 물가 수준 자체가 아니라 오르고 내린 속도입니다.",
+        "en": "Annual change in the consumer price index — the speed of price change, not the price level."
+      }
+    },
+    {
+      "id": "unemployment",
+      "code": "SL.UEM.TOTL.ZS",
+      "unit": "percent",
+      "decimals": 1,
+      "direction": "asc",
+      "label": {
+        "ko": "실업률 (ILO 모형)",
+        "en": "Unemployment rate (ILO modelled)"
+      },
+      "short": {
+        "ko": "실업률",
+        "en": "Unemployment"
+      },
+      "definition": {
+        "ko": "노동력 가운데 일자리가 없고 구직 중인 사람의 비율. 국제 비교를 위해 ILO가 추정한 값입니다.",
+        "en": "Share of the labour force without work and looking for it, modelled by the ILO for cross-country comparison."
+      }
+    },
+    {
+      "id": "life_expectancy",
+      "code": "SP.DYN.LE00.IN",
+      "unit": "year",
+      "decimals": 1,
+      "direction": "desc",
+      "label": {
+        "ko": "출생시 기대수명",
+        "en": "Life expectancy at birth"
+      },
+      "short": {
+        "ko": "기대수명",
+        "en": "Life expectancy"
+      },
+      "definition": {
+        "ko": "지금의 연령별 사망률이 유지된다고 가정할 때 태어난 아이가 살 것으로 기대되는 평균 연수.",
+        "en": "Average years a newborn would live if today's age-specific death rates held."
+      }
+    },
+    {
+      "id": "population",
+      "code": "SP.POP.TOTL",
+      "unit": "person",
+      "decimals": 0,
+      "direction": "desc",
+      "label": {
+        "ko": "총인구",
+        "en": "Population"
+      },
+      "short": {
+        "ko": "인구",
+        "en": "Population"
+      },
+      "definition": {
+        "ko": "연중 기준 총인구. 주민등록인구가 아니라 국제 비교용 추계입니다.",
+        "en": "Mid-year total population; an international estimate, not a resident register."
+      }
+    },
+    {
+      "id": "urban_share",
+      "code": "SP.URB.TOTL.IN.ZS",
+      "unit": "percent",
+      "decimals": 1,
+      "direction": "desc",
+      "label": {
+        "ko": "도시인구 비중",
+        "en": "Urban population share"
+      },
+      "short": {
+        "ko": "도시화",
+        "en": "Urban"
+      },
+      "definition": {
+        "ko": "전체 인구 가운데 도시 지역에 사는 사람의 비율. 나라마다 '도시'의 정의가 달라 근사치로 읽어야 합니다.",
+        "en": "Share of people living in urban areas; each country defines 'urban' differently, so read it as an approximation."
+      }
+    }
+  ],
+  "readings": {
+    "KOR": {
+      "gdp_per_capita_ppp": {
+        "latest": {
+          "period": "2025",
+          "value": 63124.915
+        },
+        "previous": {
+          "period": "2024",
+          "value": 61051.349
+        },
+        "observations": [
+          {
+            "period": "2010",
+            "value": 33120.352
+          },
+          {
+            "period": "2011",
+            "value": 33944.251
+          },
+          {
+            "period": "2012",
+            "value": 35061.553
+          },
+          {
+            "period": "2013",
+            "value": 35844.225
+          },
+          {
+            "period": "2014",
+            "value": 37032.172
+          },
+          {
+            "period": "2015",
+            "value": 39794.196
+          },
+          {
+            "period": "2016",
+            "value": 41672.628
+          },
+          {
+            "period": "2017",
+            "value": 43155.91
+          },
+          {
+            "period": "2018",
+            "value": 45511.08
+          },
+          {
+            "period": "2019",
+            "value": 46511.22
+          },
+          {
+            "period": "2020",
+            "value": 47881.492
+          },
+          {
+            "period": "2021",
+            "value": 51718.252
+          },
+          {
+            "period": "2022",
+            "value": 55509.337
+          },
+          {
+            "period": "2023",
+            "value": 57429.803
+          },
+          {
+            "period": "2024",
+            "value": 61051.349
+          },
+          {
+            "period": "2025",
+            "value": 63124.915
+          }
+        ]
+      },
+      "gdp_per_capita_usd": {
+        "latest": {
+          "period": "2025",
+          "value": 36226.966
+        },
+        "previous": {
+          "period": "2024",
+          "value": 36238.64
+        },
+        "observations": [
+          {
+            "period": "2010",
+            "value": 24071.262
+          },
+          {
+            "period": "2011",
+            "value": 26175.24
+          },
+          {
+            "period": "2012",
+            "value": 26600.548
+          },
+          {
+            "period": "2013",
+            "value": 28449.359
+          },
+          {
+            "period": "2014",
+            "value": 30667.091
+          },
+          {
+            "period": "2015",
+            "value": 30171.791
+          },
+          {
+            "period": "2016",
+            "value": 30832.063
+          },
+          {
+            "period": "2017",
+            "value": 33296.985
+          },
+          {
+            "period": "2018",
+            "value": 35363.951
+          },
+          {
+            "period": "2019",
+            "value": 33826.944
+          },
+          {
+            "period": "2020",
+            "value": 33645.772
+          },
+          {
+            "period": "2021",
+            "value": 37518.464
+          },
+          {
+            "period": "2022",
+            "value": 34822.405
+          },
+          {
+            "period": "2023",
+            "value": 35674.096
+          },
+          {
+            "period": "2024",
+            "value": 36238.64
+          },
+          {
+            "period": "2025",
+            "value": 36226.966
+          }
+        ]
+      },
+      "household_spending_pc": {
+        "latest": {
+          "period": "2025",
+          "value": 17853.406
+        },
+        "previous": {
+          "period": "2024",
+          "value": 17598.723
+        },
+        "observations": [
+          {
+            "period": "2010",
+            "value": 13825.494
+          },
+          {
+            "period": "2011",
+            "value": 14147.15
+          },
+          {
+            "period": "2012",
+            "value": 14317.002
+          },
+          {
+            "period": "2013",
+            "value": 14512.641
+          },
+          {
+            "period": "2014",
+            "value": 14723.223
+          },
+          {
+            "period": "2015",
+            "value": 15023.513
+          },
+          {
+            "period": "2016",
+            "value": 15380.668
+          },
+          {
+            "period": "2017",
+            "value": 15776.645
+          },
+          {
+            "period": "2018",
+            "value": 16223.58
+          },
+          {
+            "period": "2019",
+            "value": 16550.787
+          },
+          {
+            "period": "2020",
+            "value": 15760.864
+          },
+          {
+            "period": "2021",
+            "value": 16371.154
+          },
+          {
+            "period": "2022",
+            "value": 17093.538
+          },
+          {
+            "period": "2023",
+            "value": 17425.43
+          },
+          {
+            "period": "2024",
+            "value": 17598.723
+          },
+          {
+            "period": "2025",
+            "value": 17853.406
+          }
+        ]
+      },
+      "inflation": {
+        "latest": {
+          "period": "2025",
+          "value": 2.123
+        },
+        "previous": {
+          "period": "2024",
+          "value": 2.322
+        },
+        "observations": [
+          {
+            "period": "2010",
+            "value": 2.939
+          },
+          {
+            "period": "2011",
+            "value": 4.026
+          },
+          {
+            "period": "2012",
+            "value": 2.187
+          },
+          {
+            "period": "2013",
+            "value": 1.301
+          },
+          {
+            "period": "2014",
+            "value": 1.275
+          },
+          {
+            "period": "2015",
+            "value": 0.706
+          },
+          {
+            "period": "2016",
+            "value": 0.972
+          },
+          {
+            "period": "2017",
+            "value": 1.944
+          },
+          {
+            "period": "2018",
+            "value": 1.476
+          },
+          {
+            "period": "2019",
+            "value": 0.383
+          },
+          {
+            "period": "2020",
+            "value": 0.537
+          },
+          {
+            "period": "2021",
+            "value": 2.498
+          },
+          {
+            "period": "2022",
+            "value": 5.09
+          },
+          {
+            "period": "2023",
+            "value": 3.597
+          },
+          {
+            "period": "2024",
+            "value": 2.322
+          },
+          {
+            "period": "2025",
+            "value": 2.123
+          }
+        ]
+      },
+      "unemployment": {
+        "latest": {
+          "period": "2025",
+          "value": 2.683
+        },
+        "previous": {
+          "period": "2024",
+          "value": 2.784
+        },
+        "observations": [
+          {
+            "period": "2010",
+            "value": 3.324
+          },
+          {
+            "period": "2011",
+            "value": 2.992
+          },
+          {
+            "period": "2012",
+            "value": 2.812
+          },
+          {
+            "period": "2013",
+            "value": 3.067
+          },
+          {
+            "period": "2014",
+            "value": 3.082
+          },
+          {
+            "period": "2015",
+            "value": 3.546
+          },
+          {
+            "period": "2016",
+            "value": 3.65
+          },
+          {
+            "period": "2017",
+            "value": 3.653
+          },
+          {
+            "period": "2018",
+            "value": 3.824
+          },
+          {
+            "period": "2019",
+            "value": 3.746
+          },
+          {
+            "period": "2020",
+            "value": 3.931
+          },
+          {
+            "period": "2021",
+            "value": 3.639
+          },
+          {
+            "period": "2022",
+            "value": 2.857
+          },
+          {
+            "period": "2023",
+            "value": 2.675
+          },
+          {
+            "period": "2024",
+            "value": 2.784
+          },
+          {
+            "period": "2025",
+            "value": 2.683
+          }
+        ]
+      },
+      "life_expectancy": {
+        "latest": {
+          "period": "2024",
+          "value": 83.629
+        },
+        "previous": {
+          "period": "2023",
+          "value": 83.429
+        },
+        "observations": [
+          {
+            "period": "2009",
+            "value": 79.968
+          },
+          {
+            "period": "2010",
+            "value": 80.117
+          },
+          {
+            "period": "2011",
+            "value": 80.568
+          },
+          {
+            "period": "2012",
+            "value": 80.82
+          },
+          {
+            "period": "2013",
+            "value": 81.271
+          },
+          {
+            "period": "2014",
+            "value": 81.722
+          },
+          {
+            "period": "2015",
+            "value": 82.024
+          },
+          {
+            "period": "2016",
+            "value": 82.276
+          },
+          {
+            "period": "2017",
+            "value": 82.627
+          },
+          {
+            "period": "2018",
+            "value": 82.627
+          },
+          {
+            "period": "2019",
+            "value": 83.227
+          },
+          {
+            "period": "2020",
+            "value": 83.427
+          },
+          {
+            "period": "2021",
+            "value": 83.527
+          },
+          {
+            "period": "2022",
+            "value": 82.68
+          },
+          {
+            "period": "2023",
+            "value": 83.429
+          },
+          {
+            "period": "2024",
+            "value": 83.629
+          }
+        ]
+      },
+      "population": {
+        "latest": {
+          "period": "2025",
+          "value": 51684564
+        },
+        "previous": {
+          "period": "2024",
+          "value": 51751065
+        },
+        "observations": [
+          {
+            "period": "2010",
+            "value": 49554112
+          },
+          {
+            "period": "2011",
+            "value": 49936638
+          },
+          {
+            "period": "2012",
+            "value": 50199853
+          },
+          {
+            "period": "2013",
+            "value": 50428893
+          },
+          {
+            "period": "2014",
+            "value": 50746659
+          },
+          {
+            "period": "2015",
+            "value": 51014947
+          },
+          {
+            "period": "2016",
+            "value": 51217803
+          },
+          {
+            "period": "2017",
+            "value": 51361911
+          },
+          {
+            "period": "2018",
+            "value": 51585058
+          },
+          {
+            "period": "2019",
+            "value": 51764822
+          },
+          {
+            "period": "2020",
+            "value": 51836239
+          },
+          {
+            "period": "2021",
+            "value": 51769539
+          },
+          {
+            "period": "2022",
+            "value": 51672569
+          },
+          {
+            "period": "2023",
+            "value": 51712619
+          },
+          {
+            "period": "2024",
+            "value": 51751065
+          },
+          {
+            "period": "2025",
+            "value": 51684564
+          }
+        ]
+      },
+      "urban_share": {
+        "latest": {
+          "period": "2025",
+          "value": 81.174
+        },
+        "previous": {
+          "period": "2024",
+          "value": 81.168
+        },
+        "observations": [
+          {
+            "period": "2010",
+            "value": 81.969
+          },
+          {
+            "period": "2011",
+            "value": 81.962
+          },
+          {
+            "period": "2012",
+            "value": 81.909
+          },
+          {
+            "period": "2013",
+            "value": 81.827
+          },
+          {
+            "period": "2014",
+            "value": 81.732
+          },
+          {
+            "period": "2015",
+            "value": 81.639
+          },
+          {
+            "period": "2016",
+            "value": 81.556
+          },
+          {
+            "period": "2017",
+            "value": 81.471
+          },
+          {
+            "period": "2018",
+            "value": 81.382
+          },
+          {
+            "period": "2019",
+            "value": 81.29
+          },
+          {
+            "period": "2020",
+            "value": 81.176
+          },
+          {
+            "period": "2021",
+            "value": 81.162
+          },
+          {
+            "period": "2022",
+            "value": 81.162
+          },
+          {
+            "period": "2023",
+            "value": 81.165
+          },
+          {
+            "period": "2024",
+            "value": 81.168
+          },
+          {
+            "period": "2025",
+            "value": 81.174
+          }
+        ]
+      }
+    },
+    "JPN": {
+      "gdp_per_capita_ppp": {
+        "latest": {
+          "period": "2025",
+          "value": 55421.88
+        },
+        "previous": {
+          "period": "2024",
+          "value": 54156.269
+        },
+        "observations": [
+          {
+            "period": "2010",
+            "value": 35658.172
+          },
+          {
+            "period": "2011",
+            "value": 36483.299
+          },
+          {
+            "period": "2012",
+            "value": 37974.344
+          },
+          {
+            "period": "2013",
+            "value": 39855.353
+          },
+          {
+            "period": "2014",
+            "value": 40272.442
+          },
+          {
+            "period": "2015",
+            "value": 41722.39
+          },
+          {
+            "period": "2016",
+            "value": 41462.507
+          },
+          {
+            "period": "2017",
+            "value": 42346.876
+          },
+          {
+            "period": "2018",
+            "value": 43090.07
+          },
+          {
+            "period": "2019",
+            "value": 43743.531
+          },
+          {
+            "period": "2020",
+            "value": 43560.021
+          },
+          {
+            "period": "2021",
+            "value": 45999.462
+          },
+          {
+            "period": "2022",
+            "value": 49245.964
+          },
+          {
+            "period": "2023",
+            "value": 52726.239
+          },
+          {
+            "period": "2024",
+            "value": 54156.269
+          },
+          {
+            "period": "2025",
+            "value": 55421.88
+          }
+        ]
+      },
+      "gdp_per_capita_usd": {
+        "latest": {
+          "period": "2025",
+          "value": 35951.045
+        },
+        "previous": {
+          "period": "2024",
+          "value": 33797.101
+        },
+        "observations": [
+          {
+            "period": "2010",
+            "value": 45378.138
+          },
+          {
+            "period": "2011",
+            "value": 49122.078
+          },
+          {
+            "period": "2012",
+            "value": 49626.683
+          },
+          {
+            "period": "2013",
+            "value": 41369.195
+          },
+          {
+            "period": "2014",
+            "value": 39172.847
+          },
+          {
+            "period": "2015",
+            "value": 35664.645
+          },
+          {
+            "period": "2016",
+            "value": 40214.969
+          },
+          {
+            "period": "2017",
+            "value": 39679.864
+          },
+          {
+            "period": "2018",
+            "value": 40645.478
+          },
+          {
+            "period": "2019",
+            "value": 41424.866
+          },
+          {
+            "period": "2020",
+            "value": 41098.974
+          },
+          {
+            "period": "2021",
+            "value": 41580.739
+          },
+          {
+            "period": "2022",
+            "value": 35548.265
+          },
+          {
+            "period": "2023",
+            "value": 35215.004
+          },
+          {
+            "period": "2024",
+            "value": 33797.101
+          },
+          {
+            "period": "2025",
+            "value": 35951.045
+          }
+        ]
+      },
+      "household_spending_pc": {
+        "latest": {
+          "period": "2024",
+          "value": 19750.845
+        },
+        "previous": {
+          "period": "2023",
+          "value": 19783.442
+        },
+        "observations": [
+          {
+            "period": "2009",
+            "value": 18278.183
+          },
+          {
+            "period": "2010",
+            "value": 18718.062
+          },
+          {
+            "period": "2011",
+            "value": 18638.214
+          },
+          {
+            "period": "2012",
+            "value": 19072.237
+          },
+          {
+            "period": "2013",
+            "value": 19639.018
+          },
+          {
+            "period": "2014",
+            "value": 19530.411
+          },
+          {
+            "period": "2015",
+            "value": 19555.119
+          },
+          {
+            "period": "2016",
+            "value": 19495.048
+          },
+          {
+            "period": "2017",
+            "value": 19691.484
+          },
+          {
+            "period": "2018",
+            "value": 19752.966
+          },
+          {
+            "period": "2019",
+            "value": 19619.651
+          },
+          {
+            "period": "2020",
+            "value": 18700.246
+          },
+          {
+            "period": "2021",
+            "value": 19151.08
+          },
+          {
+            "period": "2022",
+            "value": 19670.749
+          },
+          {
+            "period": "2023",
+            "value": 19783.442
+          },
+          {
+            "period": "2024",
+            "value": 19750.845
+          }
+        ]
+      },
+      "inflation": {
+        "latest": {
+          "period": "2025",
+          "value": 3.173
+        },
+        "previous": {
+          "period": "2024",
+          "value": 2.739
+        },
+        "observations": [
+          {
+            "period": "2010",
+            "value": -0.728
+          },
+          {
+            "period": "2011",
+            "value": -0.272
+          },
+          {
+            "period": "2012",
+            "value": -0.044
+          },
+          {
+            "period": "2013",
+            "value": 0.335
+          },
+          {
+            "period": "2014",
+            "value": 2.759
+          },
+          {
+            "period": "2015",
+            "value": 0.795
+          },
+          {
+            "period": "2016",
+            "value": -0.127
+          },
+          {
+            "period": "2017",
+            "value": 0.484
+          },
+          {
+            "period": "2018",
+            "value": 0.989
+          },
+          {
+            "period": "2019",
+            "value": 0.469
+          },
+          {
+            "period": "2020",
+            "value": -0.025
+          },
+          {
+            "period": "2021",
+            "value": -0.233
+          },
+          {
+            "period": "2022",
+            "value": 2.498
+          },
+          {
+            "period": "2023",
+            "value": 3.268
+          },
+          {
+            "period": "2024",
+            "value": 2.739
+          },
+          {
+            "period": "2025",
+            "value": 3.173
+          }
+        ]
+      },
+      "unemployment": {
+        "latest": {
+          "period": "2025",
+          "value": 2.451
+        },
+        "previous": {
+          "period": "2024",
+          "value": 2.5
+        },
+        "observations": [
+          {
+            "period": "2010",
+            "value": 5.102
+          },
+          {
+            "period": "2011",
+            "value": 4.55
+          },
+          {
+            "period": "2012",
+            "value": 4.358
+          },
+          {
+            "period": "2013",
+            "value": 4.038
+          },
+          {
+            "period": "2014",
+            "value": 3.589
+          },
+          {
+            "period": "2015",
+            "value": 3.385
+          },
+          {
+            "period": "2016",
+            "value": 3.132
+          },
+          {
+            "period": "2017",
+            "value": 2.822
+          },
+          {
+            "period": "2018",
+            "value": 2.467
+          },
+          {
+            "period": "2019",
+            "value": 2.351
+          },
+          {
+            "period": "2020",
+            "value": 2.809
+          },
+          {
+            "period": "2021",
+            "value": 2.808
+          },
+          {
+            "period": "2022",
+            "value": 2.614
+          },
+          {
+            "period": "2023",
+            "value": 2.6
+          },
+          {
+            "period": "2024",
+            "value": 2.5
+          },
+          {
+            "period": "2025",
+            "value": 2.451
+          }
+        ]
+      },
+      "life_expectancy": {
+        "latest": {
+          "period": "2024",
+          "value": 84.036
+        },
+        "previous": {
+          "period": "2023",
+          "value": 84.041
+        },
+        "observations": [
+          {
+            "period": "2009",
+            "value": 82.931
+          },
+          {
+            "period": "2010",
+            "value": 82.843
+          },
+          {
+            "period": "2011",
+            "value": 82.591
+          },
+          {
+            "period": "2012",
+            "value": 83.096
+          },
+          {
+            "period": "2013",
+            "value": 83.332
+          },
+          {
+            "period": "2014",
+            "value": 83.588
+          },
+          {
+            "period": "2015",
+            "value": 83.794
+          },
+          {
+            "period": "2016",
+            "value": 83.985
+          },
+          {
+            "period": "2017",
+            "value": 84.1
+          },
+          {
+            "period": "2018",
+            "value": 84.211
+          },
+          {
+            "period": "2019",
+            "value": 84.356
+          },
+          {
+            "period": "2020",
+            "value": 84.56
+          },
+          {
+            "period": "2021",
+            "value": 84.446
+          },
+          {
+            "period": "2022",
+            "value": 83.996
+          },
+          {
+            "period": "2023",
+            "value": 84.041
+          },
+          {
+            "period": "2024",
+            "value": 84.036
+          }
+        ]
+      },
+      "population": {
+        "latest": {
+          "period": "2025",
+          "value": 123366734
+        },
+        "previous": {
+          "period": "2024",
+          "value": 123975371
+        },
+        "observations": [
+          {
+            "period": "2010",
+            "value": 128070000
+          },
+          {
+            "period": "2011",
+            "value": 127833000
+          },
+          {
+            "period": "2012",
+            "value": 127629000
+          },
+          {
+            "period": "2013",
+            "value": 127445000
+          },
+          {
+            "period": "2014",
+            "value": 127276000
+          },
+          {
+            "period": "2015",
+            "value": 127141000
+          },
+          {
+            "period": "2016",
+            "value": 127076000
+          },
+          {
+            "period": "2017",
+            "value": 126972000
+          },
+          {
+            "period": "2018",
+            "value": 126811000
+          },
+          {
+            "period": "2019",
+            "value": 126633000
+          },
+          {
+            "period": "2020",
+            "value": 126261000
+          },
+          {
+            "period": "2021",
+            "value": 125681593
+          },
+          {
+            "period": "2022",
+            "value": 125124989
+          },
+          {
+            "period": "2023",
+            "value": 124516650
+          },
+          {
+            "period": "2024",
+            "value": 123975371
+          },
+          {
+            "period": "2025",
+            "value": 123366734
+          }
+        ]
+      },
+      "urban_share": {
+        "latest": {
+          "period": "2025",
+          "value": 92.3
+        },
+        "previous": {
+          "period": "2024",
+          "value": 92.19
+        },
+        "observations": [
+          {
+            "period": "2010",
+            "value": 90.623
+          },
+          {
+            "period": "2011",
+            "value": 90.863
+          },
+          {
+            "period": "2012",
+            "value": 91.027
+          },
+          {
+            "period": "2013",
+            "value": 91.152
+          },
+          {
+            "period": "2014",
+            "value": 91.255
+          },
+          {
+            "period": "2015",
+            "value": 91.353
+          },
+          {
+            "period": "2016",
+            "value": 91.454
+          },
+          {
+            "period": "2017",
+            "value": 91.55
+          },
+          {
+            "period": "2018",
+            "value": 91.638
+          },
+          {
+            "period": "2019",
+            "value": 91.716
+          },
+          {
+            "period": "2020",
+            "value": 91.781
+          },
+          {
+            "period": "2021",
+            "value": 91.874
+          },
+          {
+            "period": "2022",
+            "value": 91.978
+          },
+          {
+            "period": "2023",
+            "value": 92.083
+          },
+          {
+            "period": "2024",
+            "value": 92.19
+          },
+          {
+            "period": "2025",
+            "value": 92.3
+          }
+        ]
+      }
+    },
+    "CHN": {
+      "gdp_per_capita_ppp": {
+        "latest": {
+          "period": "2025",
+          "value": 29333.331
+        },
+        "previous": {
+          "period": "2024",
+          "value": 27139.518
+        },
+        "observations": [
+          {
+            "period": "2010",
+            "value": 9411.077
+          },
+          {
+            "period": "2011",
+            "value": 10456.792
+          },
+          {
+            "period": "2012",
+            "value": 11420.253
+          },
+          {
+            "period": "2013",
+            "value": 12228.374
+          },
+          {
+            "period": "2014",
+            "value": 12941.596
+          },
+          {
+            "period": "2015",
+            "value": 13463.333
+          },
+          {
+            "period": "2016",
+            "value": 14157.251
+          },
+          {
+            "period": "2017",
+            "value": 15022.437
+          },
+          {
+            "period": "2018",
+            "value": 16298.205
+          },
+          {
+            "period": "2019",
+            "value": 17600.891
+          },
+          {
+            "period": "2020",
+            "value": 18267.478
+          },
+          {
+            "period": "2021",
+            "value": 20843.298
+          },
+          {
+            "period": "2022",
+            "value": 23028.452
+          },
+          {
+            "period": "2023",
+            "value": 25200.068
+          },
+          {
+            "period": "2024",
+            "value": 27139.518
+          },
+          {
+            "period": "2025",
+            "value": 29333.331
+          }
+        ]
+      },
+      "gdp_per_capita_usd": {
+        "latest": {
+          "period": "2025",
+          "value": 13861.97
+        },
+        "previous": {
+          "period": "2024",
+          "value": 13293.116
+        },
+        "observations": [
+          {
+            "period": "2010",
+            "value": 4629.246
+          },
+          {
+            "period": "2011",
+            "value": 5703.76
+          },
+          {
+            "period": "2012",
+            "value": 6405.057
+          },
+          {
+            "period": "2013",
+            "value": 7147.035
+          },
+          {
+            "period": "2014",
+            "value": 7781.066
+          },
+          {
+            "period": "2015",
+            "value": 8175.333
+          },
+          {
+            "period": "2016",
+            "value": 8254.869
+          },
+          {
+            "period": "2017",
+            "value": 8979.677
+          },
+          {
+            "period": "2018",
+            "value": 10085.664
+          },
+          {
+            "period": "2019",
+            "value": 10342.901
+          },
+          {
+            "period": "2020",
+            "value": 10627.464
+          },
+          {
+            "period": "2021",
+            "value": 12887.436
+          },
+          {
+            "period": "2022",
+            "value": 12970.606
+          },
+          {
+            "period": "2023",
+            "value": 12951.178
+          },
+          {
+            "period": "2024",
+            "value": 13293.116
+          },
+          {
+            "period": "2025",
+            "value": 13861.97
+          }
+        ]
+      },
+      "household_spending_pc": {
+        "latest": {
+          "period": "2024",
+          "value": 5364.457
+        },
+        "previous": {
+          "period": "2023",
+          "value": 5101.99
+        },
+        "observations": [
+          {
+            "period": "2009",
+            "value": 1774.618
+          },
+          {
+            "period": "2010",
+            "value": 1972.97
+          },
+          {
+            "period": "2011",
+            "value": 2257.429
+          },
+          {
+            "period": "2012",
+            "value": 2449.548
+          },
+          {
+            "period": "2013",
+            "value": 2650.401
+          },
+          {
+            "period": "2014",
+            "value": 2876.676
+          },
+          {
+            "period": "2015",
+            "value": 3111.577
+          },
+          {
+            "period": "2016",
+            "value": 3387.303
+          },
+          {
+            "period": "2017",
+            "value": 3675.78
+          },
+          {
+            "period": "2018",
+            "value": 3963.116
+          },
+          {
+            "period": "2019",
+            "value": 4173.66
+          },
+          {
+            "period": "2020",
+            "value": 4050.834
+          },
+          {
+            "period": "2021",
+            "value": 4578.943
+          },
+          {
+            "period": "2022",
+            "value": 4647.963
+          },
+          {
+            "period": "2023",
+            "value": 5101.99
+          },
+          {
+            "period": "2024",
+            "value": 5364.457
+          }
+        ]
+      },
+      "inflation": {
+        "latest": {
+          "period": "2025",
+          "value": 0.06
+        },
+        "previous": {
+          "period": "2024",
+          "value": 0.218
+        },
+        "observations": [
+          {
+            "period": "2010",
+            "value": 3.175
+          },
+          {
+            "period": "2011",
+            "value": 5.554
+          },
+          {
+            "period": "2012",
+            "value": 2.62
+          },
+          {
+            "period": "2013",
+            "value": 2.621
+          },
+          {
+            "period": "2014",
+            "value": 1.922
+          },
+          {
+            "period": "2015",
+            "value": 1.437
+          },
+          {
+            "period": "2016",
+            "value": 2
+          },
+          {
+            "period": "2017",
+            "value": 1.593
+          },
+          {
+            "period": "2018",
+            "value": 2.075
+          },
+          {
+            "period": "2019",
+            "value": 2.899
+          },
+          {
+            "period": "2020",
+            "value": 2.419
+          },
+          {
+            "period": "2021",
+            "value": 0.981
+          },
+          {
+            "period": "2022",
+            "value": 1.974
+          },
+          {
+            "period": "2023",
+            "value": 0.235
+          },
+          {
+            "period": "2024",
+            "value": 0.218
+          },
+          {
+            "period": "2025",
+            "value": 0.06
+          }
+        ]
+      },
+      "unemployment": {
+        "latest": {
+          "period": "2025",
+          "value": 4.615
+        },
+        "previous": {
+          "period": "2024",
+          "value": 4.59
+        },
+        "observations": [
+          {
+            "period": "2010",
+            "value": 4.53
+          },
+          {
+            "period": "2011",
+            "value": 4.55
+          },
+          {
+            "period": "2012",
+            "value": 4.58
+          },
+          {
+            "period": "2013",
+            "value": 4.6
+          },
+          {
+            "period": "2014",
+            "value": 4.63
+          },
+          {
+            "period": "2015",
+            "value": 4.65
+          },
+          {
+            "period": "2016",
+            "value": 4.56
+          },
+          {
+            "period": "2017",
+            "value": 4.47
+          },
+          {
+            "period": "2018",
+            "value": 4.31
+          },
+          {
+            "period": "2019",
+            "value": 4.56
+          },
+          {
+            "period": "2020",
+            "value": 5
+          },
+          {
+            "period": "2021",
+            "value": 4.55
+          },
+          {
+            "period": "2022",
+            "value": 4.98
+          },
+          {
+            "period": "2023",
+            "value": 4.67
+          },
+          {
+            "period": "2024",
+            "value": 4.59
+          },
+          {
+            "period": "2025",
+            "value": 4.615
+          }
+        ]
+      },
+      "life_expectancy": {
+        "latest": {
+          "period": "2024",
+          "value": 78.017
+        },
+        "previous": {
+          "period": "2023",
+          "value": 77.953
+        },
+        "observations": [
+          {
+            "period": "2009",
+            "value": 75.317
+          },
+          {
+            "period": "2010",
+            "value": 75.668
+          },
+          {
+            "period": "2011",
+            "value": 75.889
+          },
+          {
+            "period": "2012",
+            "value": 76.2
+          },
+          {
+            "period": "2013",
+            "value": 76.452
+          },
+          {
+            "period": "2014",
+            "value": 76.714
+          },
+          {
+            "period": "2015",
+            "value": 76.975
+          },
+          {
+            "period": "2016",
+            "value": 77.214
+          },
+          {
+            "period": "2017",
+            "value": 77.235
+          },
+          {
+            "period": "2018",
+            "value": 77.709
+          },
+          {
+            "period": "2019",
+            "value": 77.94
+          },
+          {
+            "period": "2020",
+            "value": 78.019
+          },
+          {
+            "period": "2021",
+            "value": 78.117
+          },
+          {
+            "period": "2022",
+            "value": 78.202
+          },
+          {
+            "period": "2023",
+            "value": 77.953
+          },
+          {
+            "period": "2024",
+            "value": 78.017
+          }
+        ]
+      },
+      "population": {
+        "latest": {
+          "period": "2025",
+          "value": 1406585000
+        },
+        "previous": {
+          "period": "2024",
+          "value": 1408975000
+        },
+        "observations": [
+          {
+            "period": "2010",
+            "value": 1337705000
+          },
+          {
+            "period": "2011",
+            "value": 1345035000
+          },
+          {
+            "period": "2012",
+            "value": 1354190000
+          },
+          {
+            "period": "2013",
+            "value": 1363240000
+          },
+          {
+            "period": "2014",
+            "value": 1371860000
+          },
+          {
+            "period": "2015",
+            "value": 1379860000
+          },
+          {
+            "period": "2016",
+            "value": 1387790000
+          },
+          {
+            "period": "2017",
+            "value": 1396215000
+          },
+          {
+            "period": "2018",
+            "value": 1402760000
+          },
+          {
+            "period": "2019",
+            "value": 1407745000
+          },
+          {
+            "period": "2020",
+            "value": 1411100000
+          },
+          {
+            "period": "2021",
+            "value": 1412360000
+          },
+          {
+            "period": "2022",
+            "value": 1412175000
+          },
+          {
+            "period": "2023",
+            "value": 1410710000
+          },
+          {
+            "period": "2024",
+            "value": 1408975000
+          },
+          {
+            "period": "2025",
+            "value": 1406585000
+          }
+        ]
+      },
+      "urban_share": {
+        "latest": {
+          "period": "2025",
+          "value": 66.343
+        },
+        "previous": {
+          "period": "2024",
+          "value": 65.895
+        },
+        "observations": [
+          {
+            "period": "2010",
+            "value": 49.234
+          },
+          {
+            "period": "2011",
+            "value": 51.83
+          },
+          {
+            "period": "2012",
+            "value": 53.1
+          },
+          {
+            "period": "2013",
+            "value": 54.49
+          },
+          {
+            "period": "2014",
+            "value": 55.75
+          },
+          {
+            "period": "2015",
+            "value": 57.33
+          },
+          {
+            "period": "2016",
+            "value": 58.84
+          },
+          {
+            "period": "2017",
+            "value": 60.24
+          },
+          {
+            "period": "2018",
+            "value": 61.5
+          },
+          {
+            "period": "2019",
+            "value": 62.71
+          },
+          {
+            "period": "2020",
+            "value": 63.523
+          },
+          {
+            "period": "2021",
+            "value": 64.721
+          },
+          {
+            "period": "2022",
+            "value": 65.218
+          },
+          {
+            "period": "2023",
+            "value": 65.53
+          },
+          {
+            "period": "2024",
+            "value": 65.895
+          },
+          {
+            "period": "2025",
+            "value": 66.343
+          }
+        ]
+      }
+    },
+    "IND": {
+      "gdp_per_capita_ppp": {
+        "latest": {
+          "period": "2025",
+          "value": 11747.916
+        },
+        "previous": {
+          "period": "2024",
+          "value": 10718.593
+        },
+        "observations": [
+          {
+            "period": "2010",
+            "value": 4085.564
+          },
+          {
+            "period": "2011",
+            "value": 4326.671
+          },
+          {
+            "period": "2012",
+            "value": 4681.124
+          },
+          {
+            "period": "2013",
+            "value": 4870.236
+          },
+          {
+            "period": "2014",
+            "value": 5042.383
+          },
+          {
+            "period": "2015",
+            "value": 5269.118
+          },
+          {
+            "period": "2016",
+            "value": 5633.773
+          },
+          {
+            "period": "2017",
+            "value": 5968.115
+          },
+          {
+            "period": "2018",
+            "value": 6521.975
+          },
+          {
+            "period": "2019",
+            "value": 6945.403
+          },
+          {
+            "period": "2020",
+            "value": 6766.061
+          },
+          {
+            "period": "2021",
+            "value": 7818.657
+          },
+          {
+            "period": "2022",
+            "value": 8941.093
+          },
+          {
+            "period": "2023",
+            "value": 9853.043
+          },
+          {
+            "period": "2024",
+            "value": 10718.593
+          },
+          {
+            "period": "2025",
+            "value": 11747.916
+          }
+        ]
+      },
+      "gdp_per_capita_usd": {
+        "latest": {
+          "period": "2025",
+          "value": 2702.48
+        },
+        "previous": {
+          "period": "2024",
+          "value": 2591.992
+        },
+        "observations": [
+          {
+            "period": "2010",
+            "value": 1347.519
+          },
+          {
+            "period": "2011",
+            "value": 1445.461
+          },
+          {
+            "period": "2012",
+            "value": 1429.322
+          },
+          {
+            "period": "2013",
+            "value": 1432.844
+          },
+          {
+            "period": "2014",
+            "value": 1553.884
+          },
+          {
+            "period": "2015",
+            "value": 1583.998
+          },
+          {
+            "period": "2016",
+            "value": 1707.509
+          },
+          {
+            "period": "2017",
+            "value": 1950.105
+          },
+          {
+            "period": "2018",
+            "value": 1966.255
+          },
+          {
+            "period": "2019",
+            "value": 2041.429
+          },
+          {
+            "period": "2020",
+            "value": 1907.043
+          },
+          {
+            "period": "2021",
+            "value": 2239.614
+          },
+          {
+            "period": "2022",
+            "value": 2279.981
+          },
+          {
+            "period": "2023",
+            "value": 2434.448
+          },
+          {
+            "period": "2024",
+            "value": 2591.992
+          },
+          {
+            "period": "2025",
+            "value": 2702.48
+          }
+        ]
+      },
+      "household_spending_pc": {
+        "latest": {
+          "period": "2025",
+          "value": 1502.64
+        },
+        "previous": {
+          "period": "2024",
+          "value": 1407.972
+        },
+        "observations": [
+          {
+            "period": "2010",
+            "value": 715.052
+          },
+          {
+            "period": "2011",
+            "value": 757.317
+          },
+          {
+            "period": "2012",
+            "value": 787.848
+          },
+          {
+            "period": "2013",
+            "value": 834.195
+          },
+          {
+            "period": "2014",
+            "value": 876.408
+          },
+          {
+            "period": "2015",
+            "value": 934.674
+          },
+          {
+            "period": "2016",
+            "value": 998.693
+          },
+          {
+            "period": "2017",
+            "value": 1048.737
+          },
+          {
+            "period": "2018",
+            "value": 1110.832
+          },
+          {
+            "period": "2019",
+            "value": 1156.162
+          },
+          {
+            "period": "2020",
+            "value": 1084.399
+          },
+          {
+            "period": "2021",
+            "value": 1201.1
+          },
+          {
+            "period": "2022",
+            "value": 1280.669
+          },
+          {
+            "period": "2023",
+            "value": 1342.769
+          },
+          {
+            "period": "2024",
+            "value": 1407.972
+          },
+          {
+            "period": "2025",
+            "value": 1502.64
+          }
+        ]
+      },
+      "inflation": {
+        "latest": {
+          "period": "2025",
+          "value": 2.399
+        },
+        "previous": {
+          "period": "2024",
+          "value": 4.953
+        },
+        "observations": [
+          {
+            "period": "2010",
+            "value": 11.989
+          },
+          {
+            "period": "2011",
+            "value": 8.912
+          },
+          {
+            "period": "2012",
+            "value": 9.479
+          },
+          {
+            "period": "2013",
+            "value": 10.018
+          },
+          {
+            "period": "2014",
+            "value": 6.666
+          },
+          {
+            "period": "2015",
+            "value": 4.907
+          },
+          {
+            "period": "2016",
+            "value": 4.948
+          },
+          {
+            "period": "2017",
+            "value": 3.328
+          },
+          {
+            "period": "2018",
+            "value": 3.939
+          },
+          {
+            "period": "2019",
+            "value": 3.73
+          },
+          {
+            "period": "2020",
+            "value": 6.623
+          },
+          {
+            "period": "2021",
+            "value": 5.131
+          },
+          {
+            "period": "2022",
+            "value": 6.699
+          },
+          {
+            "period": "2023",
+            "value": 5.649
+          },
+          {
+            "period": "2024",
+            "value": 4.953
+          },
+          {
+            "period": "2025",
+            "value": 2.399
+          }
+        ]
+      },
+      "unemployment": {
+        "latest": {
+          "period": "2025",
+          "value": 4.219
+        },
+        "previous": {
+          "period": "2024",
+          "value": 4.173
+        },
+        "observations": [
+          {
+            "period": "2010",
+            "value": 7.631
+          },
+          {
+            "period": "2011",
+            "value": 7.609
+          },
+          {
+            "period": "2012",
+            "value": 7.645
+          },
+          {
+            "period": "2013",
+            "value": 7.678
+          },
+          {
+            "period": "2014",
+            "value": 7.656
+          },
+          {
+            "period": "2015",
+            "value": 7.629
+          },
+          {
+            "period": "2016",
+            "value": 7.611
+          },
+          {
+            "period": "2017",
+            "value": 7.626
+          },
+          {
+            "period": "2018",
+            "value": 7.652
+          },
+          {
+            "period": "2019",
+            "value": 6.51
+          },
+          {
+            "period": "2020",
+            "value": 7.859
+          },
+          {
+            "period": "2021",
+            "value": 6.38
+          },
+          {
+            "period": "2022",
+            "value": 4.822
+          },
+          {
+            "period": "2023",
+            "value": 4.172
+          },
+          {
+            "period": "2024",
+            "value": 4.173
+          },
+          {
+            "period": "2025",
+            "value": 4.219
+          }
+        ]
+      },
+      "life_expectancy": {
+        "latest": {
+          "period": "2024",
+          "value": 72.235
+        },
+        "previous": {
+          "period": "2023",
+          "value": 72.003
+        },
+        "observations": [
+          {
+            "period": "2009",
+            "value": 66.7
+          },
+          {
+            "period": "2010",
+            "value": 67.162
+          },
+          {
+            "period": "2011",
+            "value": 67.623
+          },
+          {
+            "period": "2012",
+            "value": 68.076
+          },
+          {
+            "period": "2013",
+            "value": 68.499
+          },
+          {
+            "period": "2014",
+            "value": 68.932
+          },
+          {
+            "period": "2015",
+            "value": 69.326
+          },
+          {
+            "period": "2016",
+            "value": 69.709
+          },
+          {
+            "period": "2017",
+            "value": 70.068
+          },
+          {
+            "period": "2018",
+            "value": 70.415
+          },
+          {
+            "period": "2019",
+            "value": 70.746
+          },
+          {
+            "period": "2020",
+            "value": 70.156
+          },
+          {
+            "period": "2021",
+            "value": 67.282
+          },
+          {
+            "period": "2022",
+            "value": 71.698
+          },
+          {
+            "period": "2023",
+            "value": 72.003
+          },
+          {
+            "period": "2024",
+            "value": 72.235
+          }
+        ]
+      },
+      "population": {
+        "latest": {
+          "period": "2025",
+          "value": 1463865525
+        },
+        "previous": {
+          "period": "2024",
+          "value": 1450935791
+        },
+        "observations": [
+          {
+            "period": "2010",
+            "value": 1243481564
+          },
+          {
+            "period": "2011",
+            "value": 1261224954
+          },
+          {
+            "period": "2012",
+            "value": 1278674502
+          },
+          {
+            "period": "2013",
+            "value": 1295829511
+          },
+          {
+            "period": "2014",
+            "value": 1312277191
+          },
+          {
+            "period": "2015",
+            "value": 1328024498
+          },
+          {
+            "period": "2016",
+            "value": 1343944296
+          },
+          {
+            "period": "2017",
+            "value": 1359657400
+          },
+          {
+            "period": "2018",
+            "value": 1374659064
+          },
+          {
+            "period": "2019",
+            "value": 1389030312
+          },
+          {
+            "period": "2020",
+            "value": 1402617695
+          },
+          {
+            "period": "2021",
+            "value": 1414203896
+          },
+          {
+            "period": "2022",
+            "value": 1425423212
+          },
+          {
+            "period": "2023",
+            "value": 1438069596
+          },
+          {
+            "period": "2024",
+            "value": 1450935791
+          },
+          {
+            "period": "2025",
+            "value": 1463865525
+          }
+        ]
+      },
+      "urban_share": {
+        "latest": {
+          "period": "2025",
+          "value": 35.689
+        },
+        "previous": {
+          "period": "2024",
+          "value": 35.379
+        },
+        "observations": [
+          {
+            "period": "2010",
+            "value": 30.904
+          },
+          {
+            "period": "2011",
+            "value": 31.275
+          },
+          {
+            "period": "2012",
+            "value": 31.59
+          },
+          {
+            "period": "2013",
+            "value": 31.91
+          },
+          {
+            "period": "2014",
+            "value": 32.229
+          },
+          {
+            "period": "2015",
+            "value": 32.547
+          },
+          {
+            "period": "2016",
+            "value": 32.865
+          },
+          {
+            "period": "2017",
+            "value": 33.182
+          },
+          {
+            "period": "2018",
+            "value": 33.498
+          },
+          {
+            "period": "2019",
+            "value": 33.814
+          },
+          {
+            "period": "2020",
+            "value": 34.129
+          },
+          {
+            "period": "2021",
+            "value": 34.443
+          },
+          {
+            "period": "2022",
+            "value": 34.756
+          },
+          {
+            "period": "2023",
+            "value": 35.068
+          },
+          {
+            "period": "2024",
+            "value": 35.379
+          },
+          {
+            "period": "2025",
+            "value": 35.689
+          }
+        ]
+      }
+    },
+    "SGP": {
+      "gdp_per_capita_ppp": {
+        "latest": {
+          "period": "2025",
+          "value": 163353.99
+        },
+        "previous": {
+          "period": "2024",
+          "value": 153161.175
+        },
+        "observations": [
+          {
+            "period": "2010",
+            "value": 75400.556
+          },
+          {
+            "period": "2011",
+            "value": 80052.391
+          },
+          {
+            "period": "2012",
+            "value": 82107.727
+          },
+          {
+            "period": "2013",
+            "value": 83088.319
+          },
+          {
+            "period": "2014",
+            "value": 84555.245
+          },
+          {
+            "period": "2015",
+            "value": 87156.187
+          },
+          {
+            "period": "2016",
+            "value": 90214.778
+          },
+          {
+            "period": "2017",
+            "value": 96056.701
+          },
+          {
+            "period": "2018",
+            "value": 104198.419
+          },
+          {
+            "period": "2019",
+            "value": 105521.619
+          },
+          {
+            "period": "2020",
+            "value": 102117.45
+          },
+          {
+            "period": "2021",
+            "value": 133990.187
+          },
+          {
+            "period": "2022",
+            "value": 144417.647
+          },
+          {
+            "period": "2023",
+            "value": 144728.385
+          },
+          {
+            "period": "2024",
+            "value": 153161.175
+          },
+          {
+            "period": "2025",
+            "value": 163353.99
+          }
+        ]
+      },
+      "gdp_per_capita_usd": {
+        "latest": {
+          "period": "2025",
+          "value": 98813.979
+        },
+        "previous": {
+          "period": "2024",
+          "value": 94896.562
+        },
+        "observations": [
+          {
+            "period": "2010",
+            "value": 47236.683
+          },
+          {
+            "period": "2011",
+            "value": 53891.457
+          },
+          {
+            "period": "2012",
+            "value": 55547.555
+          },
+          {
+            "period": "2013",
+            "value": 56967.426
+          },
+          {
+            "period": "2014",
+            "value": 57564.802
+          },
+          {
+            "period": "2015",
+            "value": 55645.607
+          },
+          {
+            "period": "2016",
+            "value": 57204.034
+          },
+          {
+            "period": "2017",
+            "value": 61436.133
+          },
+          {
+            "period": "2018",
+            "value": 67032.823
+          },
+          {
+            "period": "2019",
+            "value": 66068.7
+          },
+          {
+            "period": "2020",
+            "value": 61772.504
+          },
+          {
+            "period": "2021",
+            "value": 80884.857
+          },
+          {
+            "period": "2022",
+            "value": 91227.697
+          },
+          {
+            "period": "2023",
+            "value": 86382.59
+          },
+          {
+            "period": "2024",
+            "value": 94896.562
+          },
+          {
+            "period": "2025",
+            "value": 98813.979
+          }
+        ]
+      },
+      "household_spending_pc": {
+        "latest": {
+          "period": "2025",
+          "value": 25208.11
+        },
+        "previous": {
+          "period": "2024",
+          "value": 24564.818
+        },
+        "observations": [
+          {
+            "period": "2010",
+            "value": 18664.789
+          },
+          {
+            "period": "2011",
+            "value": 19003.674
+          },
+          {
+            "period": "2012",
+            "value": 19233.547
+          },
+          {
+            "period": "2013",
+            "value": 19457.388
+          },
+          {
+            "period": "2014",
+            "value": 19898.753
+          },
+          {
+            "period": "2015",
+            "value": 20676.839
+          },
+          {
+            "period": "2016",
+            "value": 21065.924
+          },
+          {
+            "period": "2017",
+            "value": 21749.303
+          },
+          {
+            "period": "2018",
+            "value": 22601.799
+          },
+          {
+            "period": "2019",
+            "value": 23139.336
+          },
+          {
+            "period": "2020",
+            "value": 20038.225
+          },
+          {
+            "period": "2021",
+            "value": 22504.545
+          },
+          {
+            "period": "2022",
+            "value": 23984.768
+          },
+          {
+            "period": "2023",
+            "value": 23694.345
+          },
+          {
+            "period": "2024",
+            "value": 24564.818
+          },
+          {
+            "period": "2025",
+            "value": 25208.11
+          }
+        ]
+      },
+      "inflation": {
+        "latest": {
+          "period": "2025",
+          "value": 0.903
+        },
+        "previous": {
+          "period": "2024",
+          "value": 2.39
+        },
+        "observations": [
+          {
+            "period": "2010",
+            "value": 2.829
+          },
+          {
+            "period": "2011",
+            "value": 5.251
+          },
+          {
+            "period": "2012",
+            "value": 4.581
+          },
+          {
+            "period": "2013",
+            "value": 2.364
+          },
+          {
+            "period": "2014",
+            "value": 1.033
+          },
+          {
+            "period": "2015",
+            "value": -0.522
+          },
+          {
+            "period": "2016",
+            "value": -0.53
+          },
+          {
+            "period": "2017",
+            "value": 0.577
+          },
+          {
+            "period": "2018",
+            "value": 0.439
+          },
+          {
+            "period": "2019",
+            "value": 0.568
+          },
+          {
+            "period": "2020",
+            "value": -0.172
+          },
+          {
+            "period": "2021",
+            "value": 2.316
+          },
+          {
+            "period": "2022",
+            "value": 6.131
+          },
+          {
+            "period": "2023",
+            "value": 4.834
+          },
+          {
+            "period": "2024",
+            "value": 2.39
+          },
+          {
+            "period": "2025",
+            "value": 0.903
+          }
+        ]
+      },
+      "unemployment": {
+        "latest": {
+          "period": "2025",
+          "value": 2.818
+        },
+        "previous": {
+          "period": "2024",
+          "value": 2.737
+        },
+        "observations": [
+          {
+            "period": "2010",
+            "value": 4.12
+          },
+          {
+            "period": "2011",
+            "value": 3.89
+          },
+          {
+            "period": "2012",
+            "value": 3.72
+          },
+          {
+            "period": "2013",
+            "value": 3.86
+          },
+          {
+            "period": "2014",
+            "value": 3.74
+          },
+          {
+            "period": "2015",
+            "value": 3.79
+          },
+          {
+            "period": "2016",
+            "value": 4.08
+          },
+          {
+            "period": "2017",
+            "value": 4.2
+          },
+          {
+            "period": "2018",
+            "value": 3.613
+          },
+          {
+            "period": "2019",
+            "value": 3.1
+          },
+          {
+            "period": "2020",
+            "value": 4.1
+          },
+          {
+            "period": "2021",
+            "value": 4.64
+          },
+          {
+            "period": "2022",
+            "value": 3.591
+          },
+          {
+            "period": "2023",
+            "value": 3.444
+          },
+          {
+            "period": "2024",
+            "value": 2.737
+          },
+          {
+            "period": "2025",
+            "value": 2.818
+          }
+        ]
+      },
+      "life_expectancy": {
+        "latest": {
+          "period": "2024",
+          "value": 83.346
+        },
+        "previous": {
+          "period": "2023",
+          "value": 83.098
+        },
+        "observations": [
+          {
+            "period": "2009",
+            "value": 81.241
+          },
+          {
+            "period": "2010",
+            "value": 81.541
+          },
+          {
+            "period": "2011",
+            "value": 81.744
+          },
+          {
+            "period": "2012",
+            "value": 81.995
+          },
+          {
+            "period": "2013",
+            "value": 82.246
+          },
+          {
+            "period": "2014",
+            "value": 82.495
+          },
+          {
+            "period": "2015",
+            "value": 82.744
+          },
+          {
+            "period": "2016",
+            "value": 82.846
+          },
+          {
+            "period": "2017",
+            "value": 83.095
+          },
+          {
+            "period": "2018",
+            "value": 83.298
+          },
+          {
+            "period": "2019",
+            "value": 83.595
+          },
+          {
+            "period": "2020",
+            "value": 83.544
+          },
+          {
+            "period": "2021",
+            "value": 83.093
+          },
+          {
+            "period": "2022",
+            "value": 82.895
+          },
+          {
+            "period": "2023",
+            "value": 83.098
+          },
+          {
+            "period": "2024",
+            "value": 83.346
+          }
+        ]
+      },
+      "population": {
+        "latest": {
+          "period": "2025",
+          "value": 6111175
+        },
+        "previous": {
+          "period": "2024",
+          "value": 6036860
+        },
+        "observations": [
+          {
+            "period": "2010",
+            "value": 5076732
+          },
+          {
+            "period": "2011",
+            "value": 5183688
+          },
+          {
+            "period": "2012",
+            "value": 5312437
+          },
+          {
+            "period": "2013",
+            "value": 5399162
+          },
+          {
+            "period": "2014",
+            "value": 5469724
+          },
+          {
+            "period": "2015",
+            "value": 5535002
+          },
+          {
+            "period": "2016",
+            "value": 5607283
+          },
+          {
+            "period": "2017",
+            "value": 5612253
+          },
+          {
+            "period": "2018",
+            "value": 5638676
+          },
+          {
+            "period": "2019",
+            "value": 5703569
+          },
+          {
+            "period": "2020",
+            "value": 5685807
+          },
+          {
+            "period": "2021",
+            "value": 5453566
+          },
+          {
+            "period": "2022",
+            "value": 5637022
+          },
+          {
+            "period": "2023",
+            "value": 5917648
+          },
+          {
+            "period": "2024",
+            "value": 6036860
+          },
+          {
+            "period": "2025",
+            "value": 6111175
+          }
+        ]
+      },
+      "urban_share": {
+        "latest": {
+          "period": "2025",
+          "value": 100
+        },
+        "previous": {
+          "period": "2024",
+          "value": 100
+        },
+        "observations": [
+          {
+            "period": "2010",
+            "value": 100
+          },
+          {
+            "period": "2011",
+            "value": 100
+          },
+          {
+            "period": "2012",
+            "value": 100
+          },
+          {
+            "period": "2013",
+            "value": 100
+          },
+          {
+            "period": "2014",
+            "value": 100
+          },
+          {
+            "period": "2015",
+            "value": 100
+          },
+          {
+            "period": "2016",
+            "value": 100
+          },
+          {
+            "period": "2017",
+            "value": 100
+          },
+          {
+            "period": "2018",
+            "value": 100
+          },
+          {
+            "period": "2019",
+            "value": 100
+          },
+          {
+            "period": "2020",
+            "value": 100
+          },
+          {
+            "period": "2021",
+            "value": 100
+          },
+          {
+            "period": "2022",
+            "value": 100
+          },
+          {
+            "period": "2023",
+            "value": 100
+          },
+          {
+            "period": "2024",
+            "value": 100
+          },
+          {
+            "period": "2025",
+            "value": 100
+          }
+        ]
+      }
+    },
+    "USA": {
+      "gdp_per_capita_ppp": {
+        "latest": {
+          "period": "2025",
+          "value": 90026.516
+        },
+        "previous": {
+          "period": "2024",
+          "value": 86169.664
+        },
+        "observations": [
+          {
+            "period": "2010",
+            "value": 48642.631
+          },
+          {
+            "period": "2011",
+            "value": 50024.881
+          },
+          {
+            "period": "2012",
+            "value": 51708.394
+          },
+          {
+            "period": "2013",
+            "value": 53297.386
+          },
+          {
+            "period": "2014",
+            "value": 55153.394
+          },
+          {
+            "period": "2015",
+            "value": 56849.47
+          },
+          {
+            "period": "2016",
+            "value": 57976.628
+          },
+          {
+            "period": "2017",
+            "value": 60047.719
+          },
+          {
+            "period": "2018",
+            "value": 62875.666
+          },
+          {
+            "period": "2019",
+            "value": 65227.957
+          },
+          {
+            "period": "2020",
+            "value": 64465.297
+          },
+          {
+            "period": "2021",
+            "value": 71441.232
+          },
+          {
+            "period": "2022",
+            "value": 78008.69
+          },
+          {
+            "period": "2023",
+            "value": 82586.785
+          },
+          {
+            "period": "2024",
+            "value": 86169.664
+          },
+          {
+            "period": "2025",
+            "value": 90026.516
+          }
+        ]
+      },
+      "gdp_per_capita_usd": {
+        "latest": {
+          "period": "2025",
+          "value": 90026.516
+        },
+        "previous": {
+          "period": "2024",
+          "value": 86169.664
+        },
+        "observations": [
+          {
+            "period": "2010",
+            "value": 48642.631
+          },
+          {
+            "period": "2011",
+            "value": 50024.881
+          },
+          {
+            "period": "2012",
+            "value": 51708.394
+          },
+          {
+            "period": "2013",
+            "value": 53297.386
+          },
+          {
+            "period": "2014",
+            "value": 55153.394
+          },
+          {
+            "period": "2015",
+            "value": 56849.47
+          },
+          {
+            "period": "2016",
+            "value": 57976.628
+          },
+          {
+            "period": "2017",
+            "value": 60047.719
+          },
+          {
+            "period": "2018",
+            "value": 62875.666
+          },
+          {
+            "period": "2019",
+            "value": 65227.957
+          },
+          {
+            "period": "2020",
+            "value": 64465.297
+          },
+          {
+            "period": "2021",
+            "value": 71441.232
+          },
+          {
+            "period": "2022",
+            "value": 78008.69
+          },
+          {
+            "period": "2023",
+            "value": 82586.785
+          },
+          {
+            "period": "2024",
+            "value": 86169.664
+          },
+          {
+            "period": "2025",
+            "value": 90026.516
+          }
+        ]
+      },
+      "household_spending_pc": {
+        "latest": {
+          "period": "2024",
+          "value": 46040.599
+        },
+        "previous": {
+          "period": "2023",
+          "value": 45153.579
+        },
+        "observations": [
+          {
+            "period": "2009",
+            "value": 35280.877
+          },
+          {
+            "period": "2010",
+            "value": 35650.371
+          },
+          {
+            "period": "2011",
+            "value": 35970.818
+          },
+          {
+            "period": "2012",
+            "value": 36172.71
+          },
+          {
+            "period": "2013",
+            "value": 36526.175
+          },
+          {
+            "period": "2014",
+            "value": 37262.177
+          },
+          {
+            "period": "2015",
+            "value": 38212.741
+          },
+          {
+            "period": "2016",
+            "value": 38844.312
+          },
+          {
+            "period": "2017",
+            "value": 39593.782
+          },
+          {
+            "period": "2018",
+            "value": 40441.199
+          },
+          {
+            "period": "2019",
+            "value": 41097.338
+          },
+          {
+            "period": "2020",
+            "value": 39898.995
+          },
+          {
+            "period": "2021",
+            "value": 43339.084
+          },
+          {
+            "period": "2022",
+            "value": 44387.622
+          },
+          {
+            "period": "2023",
+            "value": 45153.579
+          },
+          {
+            "period": "2024",
+            "value": 46040.599
+          }
+        ]
+      },
+      "inflation": {
+        "latest": {
+          "period": "2024",
+          "value": 2.95
+        },
+        "previous": {
+          "period": "2023",
+          "value": 4.116
+        },
+        "observations": [
+          {
+            "period": "2009",
+            "value": -0.356
+          },
+          {
+            "period": "2010",
+            "value": 1.64
+          },
+          {
+            "period": "2011",
+            "value": 3.157
+          },
+          {
+            "period": "2012",
+            "value": 2.069
+          },
+          {
+            "period": "2013",
+            "value": 1.465
+          },
+          {
+            "period": "2014",
+            "value": 1.622
+          },
+          {
+            "period": "2015",
+            "value": 0.119
+          },
+          {
+            "period": "2016",
+            "value": 1.262
+          },
+          {
+            "period": "2017",
+            "value": 2.13
+          },
+          {
+            "period": "2018",
+            "value": 2.443
+          },
+          {
+            "period": "2019",
+            "value": 1.812
+          },
+          {
+            "period": "2020",
+            "value": 1.234
+          },
+          {
+            "period": "2021",
+            "value": 4.698
+          },
+          {
+            "period": "2022",
+            "value": 8.003
+          },
+          {
+            "period": "2023",
+            "value": 4.116
+          },
+          {
+            "period": "2024",
+            "value": 2.95
+          }
+        ]
+      },
+      "unemployment": {
+        "latest": {
+          "period": "2025",
+          "value": 4.198
+        },
+        "previous": {
+          "period": "2024",
+          "value": 4.022
+        },
+        "observations": [
+          {
+            "period": "2010",
+            "value": 9.633
+          },
+          {
+            "period": "2011",
+            "value": 8.949
+          },
+          {
+            "period": "2012",
+            "value": 8.069
+          },
+          {
+            "period": "2013",
+            "value": 7.375
+          },
+          {
+            "period": "2014",
+            "value": 6.168
+          },
+          {
+            "period": "2015",
+            "value": 5.28
+          },
+          {
+            "period": "2016",
+            "value": 4.869
+          },
+          {
+            "period": "2017",
+            "value": 4.355
+          },
+          {
+            "period": "2018",
+            "value": 3.896
+          },
+          {
+            "period": "2019",
+            "value": 3.669
+          },
+          {
+            "period": "2020",
+            "value": 8.055
+          },
+          {
+            "period": "2021",
+            "value": 5.349
+          },
+          {
+            "period": "2022",
+            "value": 3.65
+          },
+          {
+            "period": "2023",
+            "value": 3.638
+          },
+          {
+            "period": "2024",
+            "value": 4.022
+          },
+          {
+            "period": "2025",
+            "value": 4.198
+          }
+        ]
+      },
+      "life_expectancy": {
+        "latest": {
+          "period": "2024",
+          "value": 78.89
+        },
+        "previous": {
+          "period": "2023",
+          "value": 78.385
+        },
+        "observations": [
+          {
+            "period": "2009",
+            "value": 78.39
+          },
+          {
+            "period": "2010",
+            "value": 78.541
+          },
+          {
+            "period": "2011",
+            "value": 78.641
+          },
+          {
+            "period": "2012",
+            "value": 78.741
+          },
+          {
+            "period": "2013",
+            "value": 78.741
+          },
+          {
+            "period": "2014",
+            "value": 78.841
+          },
+          {
+            "period": "2015",
+            "value": 78.69
+          },
+          {
+            "period": "2016",
+            "value": 78.539
+          },
+          {
+            "period": "2017",
+            "value": 78.539
+          },
+          {
+            "period": "2018",
+            "value": 78.639
+          },
+          {
+            "period": "2019",
+            "value": 78.788
+          },
+          {
+            "period": "2020",
+            "value": 76.98
+          },
+          {
+            "period": "2021",
+            "value": 76.329
+          },
+          {
+            "period": "2022",
+            "value": 77.434
+          },
+          {
+            "period": "2023",
+            "value": 78.385
+          },
+          {
+            "period": "2024",
+            "value": 78.89
+          }
+        ]
+      },
+      "population": {
+        "latest": {
+          "period": "2025",
+          "value": 341784857
+        },
+        "previous": {
+          "period": "2024",
+          "value": 340003797
+        },
+        "observations": [
+          {
+            "period": "2010",
+            "value": 309378227
+          },
+          {
+            "period": "2011",
+            "value": 311839461
+          },
+          {
+            "period": "2012",
+            "value": 314339099
+          },
+          {
+            "period": "2013",
+            "value": 316726282
+          },
+          {
+            "period": "2014",
+            "value": 319257560
+          },
+          {
+            "period": "2015",
+            "value": 321815121
+          },
+          {
+            "period": "2016",
+            "value": 324353340
+          },
+          {
+            "period": "2017",
+            "value": 326608609
+          },
+          {
+            "period": "2018",
+            "value": 328529577
+          },
+          {
+            "period": "2019",
+            "value": 330226227
+          },
+          {
+            "period": "2020",
+            "value": 331578104
+          },
+          {
+            "period": "2021",
+            "value": 332100166
+          },
+          {
+            "period": "2022",
+            "value": 333996304
+          },
+          {
+            "period": "2023",
+            "value": 336755052
+          },
+          {
+            "period": "2024",
+            "value": 340003797
+          },
+          {
+            "period": "2025",
+            "value": 341784857
+          }
+        ]
+      },
+      "urban_share": {
+        "latest": {
+          "period": "2025",
+          "value": 80.192
+        },
+        "previous": {
+          "period": "2024",
+          "value": 80.125
+        },
+        "observations": [
+          {
+            "period": "2010",
+            "value": 80.7
+          },
+          {
+            "period": "2011",
+            "value": 80.696
+          },
+          {
+            "period": "2012",
+            "value": 80.684
+          },
+          {
+            "period": "2013",
+            "value": 80.661
+          },
+          {
+            "period": "2014",
+            "value": 80.624
+          },
+          {
+            "period": "2015",
+            "value": 80.571
+          },
+          {
+            "period": "2016",
+            "value": 80.498
+          },
+          {
+            "period": "2017",
+            "value": 80.402
+          },
+          {
+            "period": "2018",
+            "value": 80.28
+          },
+          {
+            "period": "2019",
+            "value": 80.13
+          },
+          {
+            "period": "2020",
+            "value": 79.997
+          },
+          {
+            "period": "2021",
+            "value": 80.007
+          },
+          {
+            "period": "2022",
+            "value": 80.032
+          },
+          {
+            "period": "2023",
+            "value": 80.072
+          },
+          {
+            "period": "2024",
+            "value": 80.125
+          },
+          {
+            "period": "2025",
+            "value": 80.192
+          }
+        ]
+      }
+    },
+    "CAN": {
+      "gdp_per_capita_ppp": {
+        "latest": {
+          "period": "2025",
+          "value": 66745.825
+        },
+        "previous": {
+          "period": "2024",
+          "value": 65482.945
+        },
+        "observations": [
+          {
+            "period": "2010",
+            "value": 40103.256
+          },
+          {
+            "period": "2011",
+            "value": 41667.049
+          },
+          {
+            "period": "2012",
+            "value": 42291.811
+          },
+          {
+            "period": "2013",
+            "value": 44300.73
+          },
+          {
+            "period": "2014",
+            "value": 45758.147
+          },
+          {
+            "period": "2015",
+            "value": 44668.136
+          },
+          {
+            "period": "2016",
+            "value": 46470.693
+          },
+          {
+            "period": "2017",
+            "value": 48317.5
+          },
+          {
+            "period": "2018",
+            "value": 49982.645
+          },
+          {
+            "period": "2019",
+            "value": 50499.082
+          },
+          {
+            "period": "2020",
+            "value": 48590.749
+          },
+          {
+            "period": "2021",
+            "value": 56995.095
+          },
+          {
+            "period": "2022",
+            "value": 64217.044
+          },
+          {
+            "period": "2023",
+            "value": 64962.192
+          },
+          {
+            "period": "2024",
+            "value": 65482.945
+          },
+          {
+            "period": "2025",
+            "value": 66745.825
+          }
+        ]
+      },
+      "gdp_per_capita_usd": {
+        "latest": {
+          "period": "2025",
+          "value": 55697.664
+        },
+        "previous": {
+          "period": "2024",
+          "value": 55015.707
+        },
+        "observations": [
+          {
+            "period": "2010",
+            "value": 47560.838
+          },
+          {
+            "period": "2011",
+            "value": 52224.124
+          },
+          {
+            "period": "2012",
+            "value": 52670.143
+          },
+          {
+            "period": "2013",
+            "value": 52637.731
+          },
+          {
+            "period": "2014",
+            "value": 50960.894
+          },
+          {
+            "period": "2015",
+            "value": 43594.238
+          },
+          {
+            "period": "2016",
+            "value": 42314.103
+          },
+          {
+            "period": "2017",
+            "value": 45129.734
+          },
+          {
+            "period": "2018",
+            "value": 46539.218
+          },
+          {
+            "period": "2019",
+            "value": 46352.97
+          },
+          {
+            "period": "2020",
+            "value": 43537.898
+          },
+          {
+            "period": "2021",
+            "value": 52886.641
+          },
+          {
+            "period": "2022",
+            "value": 56496.928
+          },
+          {
+            "period": "2023",
+            "value": 54847.537
+          },
+          {
+            "period": "2024",
+            "value": 55015.707
+          },
+          {
+            "period": "2025",
+            "value": 55697.664
+          }
+        ]
+      },
+      "household_spending_pc": {
+        "latest": {
+          "period": "2025",
+          "value": 26971.983
+        },
+        "previous": {
+          "period": "2024",
+          "value": 26609.947
+        },
+        "observations": [
+          {
+            "period": "2010",
+            "value": 23570.577
+          },
+          {
+            "period": "2011",
+            "value": 23873.396
+          },
+          {
+            "period": "2012",
+            "value": 24063.875
+          },
+          {
+            "period": "2013",
+            "value": 24437.452
+          },
+          {
+            "period": "2014",
+            "value": 24817.699
+          },
+          {
+            "period": "2015",
+            "value": 25201.354
+          },
+          {
+            "period": "2016",
+            "value": 25442.138
+          },
+          {
+            "period": "2017",
+            "value": 26064.839
+          },
+          {
+            "period": "2018",
+            "value": 26372.699
+          },
+          {
+            "period": "2019",
+            "value": 26401.671
+          },
+          {
+            "period": "2020",
+            "value": 24482.677
+          },
+          {
+            "period": "2021",
+            "value": 25747.725
+          },
+          {
+            "period": "2022",
+            "value": 26983.216
+          },
+          {
+            "period": "2023",
+            "value": 26836.88
+          },
+          {
+            "period": "2024",
+            "value": 26609.947
+          },
+          {
+            "period": "2025",
+            "value": 26971.983
+          }
+        ]
+      },
+      "inflation": {
+        "latest": {
+          "period": "2025",
+          "value": 2.072
+        },
+        "previous": {
+          "period": "2024",
+          "value": 2.382
+        },
+        "observations": [
+          {
+            "period": "2010",
+            "value": 1.777
+          },
+          {
+            "period": "2011",
+            "value": 2.912
+          },
+          {
+            "period": "2012",
+            "value": 1.516
+          },
+          {
+            "period": "2013",
+            "value": 0.938
+          },
+          {
+            "period": "2014",
+            "value": 1.907
+          },
+          {
+            "period": "2015",
+            "value": 1.125
+          },
+          {
+            "period": "2016",
+            "value": 1.429
+          },
+          {
+            "period": "2017",
+            "value": 1.597
+          },
+          {
+            "period": "2018",
+            "value": 2.268
+          },
+          {
+            "period": "2019",
+            "value": 1.949
+          },
+          {
+            "period": "2020",
+            "value": 0.717
+          },
+          {
+            "period": "2021",
+            "value": 3.395
+          },
+          {
+            "period": "2022",
+            "value": 6.803
+          },
+          {
+            "period": "2023",
+            "value": 3.879
+          },
+          {
+            "period": "2024",
+            "value": 2.382
+          },
+          {
+            "period": "2025",
+            "value": 2.072
+          }
+        ]
+      },
+      "unemployment": {
+        "latest": {
+          "period": "2025",
+          "value": 6.907
+        },
+        "previous": {
+          "period": "2024",
+          "value": 6.351
+        },
+        "observations": [
+          {
+            "period": "2010",
+            "value": 8.178
+          },
+          {
+            "period": "2011",
+            "value": 7.637
+          },
+          {
+            "period": "2012",
+            "value": 7.392
+          },
+          {
+            "period": "2013",
+            "value": 7.143
+          },
+          {
+            "period": "2014",
+            "value": 7.023
+          },
+          {
+            "period": "2015",
+            "value": 6.945
+          },
+          {
+            "period": "2016",
+            "value": 7.038
+          },
+          {
+            "period": "2017",
+            "value": 6.426
+          },
+          {
+            "period": "2018",
+            "value": 5.837
+          },
+          {
+            "period": "2019",
+            "value": 5.69
+          },
+          {
+            "period": "2020",
+            "value": 9.657
+          },
+          {
+            "period": "2021",
+            "value": 7.527
+          },
+          {
+            "period": "2022",
+            "value": 5.279
+          },
+          {
+            "period": "2023",
+            "value": 5.415
+          },
+          {
+            "period": "2024",
+            "value": 6.351
+          },
+          {
+            "period": "2025",
+            "value": 6.907
+          }
+        ]
+      },
+      "life_expectancy": {
+        "latest": {
+          "period": "2024",
+          "value": 82.108
+        },
+        "previous": {
+          "period": "2023",
+          "value": 81.626
+        },
+        "observations": [
+          {
+            "period": "2009",
+            "value": 81.066
+          },
+          {
+            "period": "2010",
+            "value": 81.322
+          },
+          {
+            "period": "2011",
+            "value": 81.483
+          },
+          {
+            "period": "2012",
+            "value": 81.664
+          },
+          {
+            "period": "2013",
+            "value": 81.745
+          },
+          {
+            "period": "2014",
+            "value": 81.784
+          },
+          {
+            "period": "2015",
+            "value": 81.826
+          },
+          {
+            "period": "2016",
+            "value": 81.94
+          },
+          {
+            "period": "2017",
+            "value": 81.808
+          },
+          {
+            "period": "2018",
+            "value": 81.804
+          },
+          {
+            "period": "2019",
+            "value": 82.159
+          },
+          {
+            "period": "2020",
+            "value": 81.53
+          },
+          {
+            "period": "2021",
+            "value": 81.451
+          },
+          {
+            "period": "2022",
+            "value": 81.095
+          },
+          {
+            "period": "2023",
+            "value": 81.626
+          },
+          {
+            "period": "2024",
+            "value": 82.108
+          }
+        ]
+      },
+      "population": {
+        "latest": {
+          "period": "2025",
+          "value": 41651653
+        },
+        "previous": {
+          "period": "2024",
+          "value": 41262329
+        },
+        "observations": [
+          {
+            "period": "2010",
+            "value": 34005902
+          },
+          {
+            "period": "2011",
+            "value": 34339221
+          },
+          {
+            "period": "2012",
+            "value": 34713395
+          },
+          {
+            "period": "2013",
+            "value": 35080992
+          },
+          {
+            "period": "2014",
+            "value": 35434066
+          },
+          {
+            "period": "2015",
+            "value": 35704498
+          },
+          {
+            "period": "2016",
+            "value": 36110803
+          },
+          {
+            "period": "2017",
+            "value": 36545075
+          },
+          {
+            "period": "2018",
+            "value": 37072620
+          },
+          {
+            "period": "2019",
+            "value": 37618495
+          },
+          {
+            "period": "2020",
+            "value": 38028638
+          },
+          {
+            "period": "2021",
+            "value": 38239864
+          },
+          {
+            "period": "2022",
+            "value": 38950132
+          },
+          {
+            "period": "2023",
+            "value": 40049088
+          },
+          {
+            "period": "2024",
+            "value": 41262329
+          },
+          {
+            "period": "2025",
+            "value": 41651653
+          }
+        ]
+      },
+      "urban_share": {
+        "latest": {
+          "period": "2025",
+          "value": 82.876
+        },
+        "previous": {
+          "period": "2024",
+          "value": 82.7
+        },
+        "observations": [
+          {
+            "period": "2010",
+            "value": 81.012
+          },
+          {
+            "period": "2011",
+            "value": 81.103
+          },
+          {
+            "period": "2012",
+            "value": 81.151
+          },
+          {
+            "period": "2013",
+            "value": 81.183
+          },
+          {
+            "period": "2014",
+            "value": 81.211
+          },
+          {
+            "period": "2015",
+            "value": 81.247
+          },
+          {
+            "period": "2016",
+            "value": 81.302
+          },
+          {
+            "period": "2017",
+            "value": 81.402
+          },
+          {
+            "period": "2018",
+            "value": 81.55
+          },
+          {
+            "period": "2019",
+            "value": 81.736
+          },
+          {
+            "period": "2020",
+            "value": 81.951
+          },
+          {
+            "period": "2021",
+            "value": 82.178
+          },
+          {
+            "period": "2022",
+            "value": 82.35
+          },
+          {
+            "period": "2023",
+            "value": 82.525
+          },
+          {
+            "period": "2024",
+            "value": 82.7
+          },
+          {
+            "period": "2025",
+            "value": 82.876
+          }
+        ]
+      }
+    },
+    "DEU": {
+      "gdp_per_capita_ppp": {
+        "latest": {
+          "period": "2025",
+          "value": 75406.689
+        },
+        "previous": {
+          "period": "2024",
+          "value": 73957.001
+        },
+        "observations": [
+          {
+            "period": "2010",
+            "value": 39713.95
+          },
+          {
+            "period": "2011",
+            "value": 43384.13
+          },
+          {
+            "period": "2012",
+            "value": 44212.021
+          },
+          {
+            "period": "2013",
+            "value": 45876.214
+          },
+          {
+            "period": "2014",
+            "value": 47927.556
+          },
+          {
+            "period": "2015",
+            "value": 48567.112
+          },
+          {
+            "period": "2016",
+            "value": 51555.38
+          },
+          {
+            "period": "2017",
+            "value": 54142.741
+          },
+          {
+            "period": "2018",
+            "value": 56320.603
+          },
+          {
+            "period": "2019",
+            "value": 59310.969
+          },
+          {
+            "period": "2020",
+            "value": 58704.586
+          },
+          {
+            "period": "2021",
+            "value": 62630.775
+          },
+          {
+            "period": "2022",
+            "value": 69669.65
+          },
+          {
+            "period": "2023",
+            "value": 72262.224
+          },
+          {
+            "period": "2024",
+            "value": 73957.001
+          },
+          {
+            "period": "2025",
+            "value": 75406.689
+          }
+        ]
+      },
+      "gdp_per_capita_usd": {
+        "latest": {
+          "period": "2025",
+          "value": 60496.435
+        },
+        "previous": {
+          "period": "2024",
+          "value": 56103.732
+        },
+        "observations": [
+          {
+            "period": "2010",
+            "value": 42396.967
+          },
+          {
+            "period": "2011",
+            "value": 47630.976
+          },
+          {
+            "period": "2012",
+            "value": 44718.016
+          },
+          {
+            "period": "2013",
+            "value": 47206.835
+          },
+          {
+            "period": "2014",
+            "value": 48959.599
+          },
+          {
+            "period": "2015",
+            "value": 41929.755
+          },
+          {
+            "period": "2016",
+            "value": 42948.938
+          },
+          {
+            "period": "2017",
+            "value": 45553.934
+          },
+          {
+            "period": "2018",
+            "value": 48916.169
+          },
+          {
+            "period": "2019",
+            "value": 47656.2
+          },
+          {
+            "period": "2020",
+            "value": 47394.873
+          },
+          {
+            "period": "2021",
+            "value": 52349.246
+          },
+          {
+            "period": "2022",
+            "value": 50506.518
+          },
+          {
+            "period": "2023",
+            "value": 54776.767
+          },
+          {
+            "period": "2024",
+            "value": 56103.732
+          },
+          {
+            "period": "2025",
+            "value": 60496.435
+          }
+        ]
+      },
+      "household_spending_pc": {
+        "latest": {
+          "period": "2025",
+          "value": 24107.985
+        },
+        "previous": {
+          "period": "2024",
+          "value": 23731
+        },
+        "observations": [
+          {
+            "period": "2010",
+            "value": 21161.957
+          },
+          {
+            "period": "2011",
+            "value": 21812.779
+          },
+          {
+            "period": "2012",
+            "value": 22017.185
+          },
+          {
+            "period": "2013",
+            "value": 21975.304
+          },
+          {
+            "period": "2014",
+            "value": 22100.446
+          },
+          {
+            "period": "2015",
+            "value": 22415.372
+          },
+          {
+            "period": "2016",
+            "value": 22732.084
+          },
+          {
+            "period": "2017",
+            "value": 22987.649
+          },
+          {
+            "period": "2018",
+            "value": 23242.584
+          },
+          {
+            "period": "2019",
+            "value": 23577.17
+          },
+          {
+            "period": "2020",
+            "value": 21967.471
+          },
+          {
+            "period": "2021",
+            "value": 22390.751
+          },
+          {
+            "period": "2022",
+            "value": 23858.404
+          },
+          {
+            "period": "2023",
+            "value": 23671.315
+          },
+          {
+            "period": "2024",
+            "value": 23731
+          },
+          {
+            "period": "2025",
+            "value": 24107.985
+          }
+        ]
+      },
+      "inflation": {
+        "latest": {
+          "period": "2025",
+          "value": 2.172
+        },
+        "previous": {
+          "period": "2024",
+          "value": 2.256
+        },
+        "observations": [
+          {
+            "period": "2010",
+            "value": 1.104
+          },
+          {
+            "period": "2011",
+            "value": 2.075
+          },
+          {
+            "period": "2012",
+            "value": 2.008
+          },
+          {
+            "period": "2013",
+            "value": 1.505
+          },
+          {
+            "period": "2014",
+            "value": 0.907
+          },
+          {
+            "period": "2015",
+            "value": 0.514
+          },
+          {
+            "period": "2016",
+            "value": 0.492
+          },
+          {
+            "period": "2017",
+            "value": 1.509
+          },
+          {
+            "period": "2018",
+            "value": 1.732
+          },
+          {
+            "period": "2019",
+            "value": 1.446
+          },
+          {
+            "period": "2020",
+            "value": 0.145
+          },
+          {
+            "period": "2021",
+            "value": 3.067
+          },
+          {
+            "period": "2022",
+            "value": 6.873
+          },
+          {
+            "period": "2023",
+            "value": 5.946
+          },
+          {
+            "period": "2024",
+            "value": 2.256
+          },
+          {
+            "period": "2025",
+            "value": 2.172
+          }
+        ]
+      },
+      "unemployment": {
+        "latest": {
+          "period": "2025",
+          "value": 3.711
+        },
+        "previous": {
+          "period": "2024",
+          "value": 3.4
+        },
+        "observations": [
+          {
+            "period": "2010",
+            "value": 7.043
+          },
+          {
+            "period": "2011",
+            "value": 5.967
+          },
+          {
+            "period": "2012",
+            "value": 5.372
+          },
+          {
+            "period": "2013",
+            "value": 5.316
+          },
+          {
+            "period": "2014",
+            "value": 4.979
+          },
+          {
+            "period": "2015",
+            "value": 4.612
+          },
+          {
+            "period": "2016",
+            "value": 4.104
+          },
+          {
+            "period": "2017",
+            "value": 3.781
+          },
+          {
+            "period": "2018",
+            "value": 3.384
+          },
+          {
+            "period": "2019",
+            "value": 3.163
+          },
+          {
+            "period": "2020",
+            "value": 3.881
+          },
+          {
+            "period": "2021",
+            "value": 3.594
+          },
+          {
+            "period": "2022",
+            "value": 3.137
+          },
+          {
+            "period": "2023",
+            "value": 3.071
+          },
+          {
+            "period": "2024",
+            "value": 3.4
+          },
+          {
+            "period": "2025",
+            "value": 3.711
+          }
+        ]
+      },
+      "life_expectancy": {
+        "latest": {
+          "period": "2024",
+          "value": 80.793
+        },
+        "previous": {
+          "period": "2023",
+          "value": 81.041
+        },
+        "observations": [
+          {
+            "period": "2009",
+            "value": 79.837
+          },
+          {
+            "period": "2010",
+            "value": 79.988
+          },
+          {
+            "period": "2011",
+            "value": 80.437
+          },
+          {
+            "period": "2012",
+            "value": 80.539
+          },
+          {
+            "period": "2013",
+            "value": 80.49
+          },
+          {
+            "period": "2014",
+            "value": 81.09
+          },
+          {
+            "period": "2015",
+            "value": 80.641
+          },
+          {
+            "period": "2016",
+            "value": 80.99
+          },
+          {
+            "period": "2017",
+            "value": 80.993
+          },
+          {
+            "period": "2018",
+            "value": 80.893
+          },
+          {
+            "period": "2019",
+            "value": 81.293
+          },
+          {
+            "period": "2020",
+            "value": 81.041
+          },
+          {
+            "period": "2021",
+            "value": 80.79
+          },
+          {
+            "period": "2022",
+            "value": 80.608
+          },
+          {
+            "period": "2023",
+            "value": 81.041
+          },
+          {
+            "period": "2024",
+            "value": 80.793
+          }
+        ]
+      },
+      "population": {
+        "latest": {
+          "period": "2025",
+          "value": 83491249
+        },
+        "previous": {
+          "period": "2024",
+          "value": 83516593
+        },
+        "observations": [
+          {
+            "period": "2010",
+            "value": 81776930
+          },
+          {
+            "period": "2011",
+            "value": 80274983
+          },
+          {
+            "period": "2012",
+            "value": 80425823
+          },
+          {
+            "period": "2013",
+            "value": 80645605
+          },
+          {
+            "period": "2014",
+            "value": 80982500
+          },
+          {
+            "period": "2015",
+            "value": 81686611
+          },
+          {
+            "period": "2016",
+            "value": 82348669
+          },
+          {
+            "period": "2017",
+            "value": 82657002
+          },
+          {
+            "period": "2018",
+            "value": 82905782
+          },
+          {
+            "period": "2019",
+            "value": 83092962
+          },
+          {
+            "period": "2020",
+            "value": 83160871
+          },
+          {
+            "period": "2021",
+            "value": 83196078
+          },
+          {
+            "period": "2022",
+            "value": 83177813
+          },
+          {
+            "period": "2023",
+            "value": 83287273
+          },
+          {
+            "period": "2024",
+            "value": 83516593
+          },
+          {
+            "period": "2025",
+            "value": 83491249
+          }
+        ]
+      },
+      "urban_share": {
+        "latest": {
+          "period": "2025",
+          "value": 82.138
+        },
+        "previous": {
+          "period": "2024",
+          "value": 82.021
+        },
+        "observations": [
+          {
+            "period": "2010",
+            "value": 80.306
+          },
+          {
+            "period": "2011",
+            "value": 80.341
+          },
+          {
+            "period": "2012",
+            "value": 80.393
+          },
+          {
+            "period": "2013",
+            "value": 80.473
+          },
+          {
+            "period": "2014",
+            "value": 80.576
+          },
+          {
+            "period": "2015",
+            "value": 80.697
+          },
+          {
+            "period": "2016",
+            "value": 80.835
+          },
+          {
+            "period": "2017",
+            "value": 80.984
+          },
+          {
+            "period": "2018",
+            "value": 81.142
+          },
+          {
+            "period": "2019",
+            "value": 81.305
+          },
+          {
+            "period": "2020",
+            "value": 81.47
+          },
+          {
+            "period": "2021",
+            "value": 81.633
+          },
+          {
+            "period": "2022",
+            "value": 81.787
+          },
+          {
+            "period": "2023",
+            "value": 81.903
+          },
+          {
+            "period": "2024",
+            "value": 82.021
+          },
+          {
+            "period": "2025",
+            "value": 82.138
+          }
+        ]
+      }
+    },
+    "GBR": {
+      "gdp_per_capita_ppp": {
+        "latest": {
+          "period": "2025",
+          "value": 64606.496
+        },
+        "previous": {
+          "period": "2024",
+          "value": 62839.468
+        },
+        "observations": [
+          {
+            "period": "2010",
+            "value": 36648.822
+          },
+          {
+            "period": "2011",
+            "value": 37389.053
+          },
+          {
+            "period": "2012",
+            "value": 38515.403
+          },
+          {
+            "period": "2013",
+            "value": 40121.084
+          },
+          {
+            "period": "2014",
+            "value": 41545.571
+          },
+          {
+            "period": "2015",
+            "value": 42772.498
+          },
+          {
+            "period": "2016",
+            "value": 44376.07
+          },
+          {
+            "period": "2017",
+            "value": 46440.821
+          },
+          {
+            "period": "2018",
+            "value": 47636.013
+          },
+          {
+            "period": "2019",
+            "value": 50493.944
+          },
+          {
+            "period": "2020",
+            "value": 48719.834
+          },
+          {
+            "period": "2021",
+            "value": 51840.442
+          },
+          {
+            "period": "2022",
+            "value": 60266.747
+          },
+          {
+            "period": "2023",
+            "value": 60786.719
+          },
+          {
+            "period": "2024",
+            "value": 62839.468
+          },
+          {
+            "period": "2025",
+            "value": 64606.496
+          }
+        ]
+      },
+      "gdp_per_capita_usd": {
+        "latest": {
+          "period": "2025",
+          "value": 57601.962
+        },
+        "previous": {
+          "period": "2024",
+          "value": 53341.313
+        },
+        "observations": [
+          {
+            "period": "2010",
+            "value": 39778.322
+          },
+          {
+            "period": "2011",
+            "value": 42295.927
+          },
+          {
+            "period": "2012",
+            "value": 42688.326
+          },
+          {
+            "period": "2013",
+            "value": 43607.664
+          },
+          {
+            "period": "2014",
+            "value": 47746.981
+          },
+          {
+            "period": "2015",
+            "value": 45256.04
+          },
+          {
+            "period": "2016",
+            "value": 41258.537
+          },
+          {
+            "period": "2017",
+            "value": 40918.052
+          },
+          {
+            "period": "2018",
+            "value": 43704.316
+          },
+          {
+            "period": "2019",
+            "value": 43160.684
+          },
+          {
+            "period": "2020",
+            "value": 40815.126
+          },
+          {
+            "period": "2021",
+            "value": 47695.649
+          },
+          {
+            "period": "2022",
+            "value": 47034.78
+          },
+          {
+            "period": "2023",
+            "value": 49919.69
+          },
+          {
+            "period": "2024",
+            "value": 53341.313
+          },
+          {
+            "period": "2025",
+            "value": 57601.962
+          }
+        ]
+      },
+      "household_spending_pc": {
+        "latest": {
+          "period": "2025",
+          "value": 29689.124
+        },
+        "previous": {
+          "period": "2024",
+          "value": 29478.444
+        },
+        "observations": [
+          {
+            "period": "2010",
+            "value": 27216.683
+          },
+          {
+            "period": "2011",
+            "value": 26835.66
+          },
+          {
+            "period": "2012",
+            "value": 27171.567
+          },
+          {
+            "period": "2013",
+            "value": 27585.821
+          },
+          {
+            "period": "2014",
+            "value": 28139.424
+          },
+          {
+            "period": "2015",
+            "value": 28765.022
+          },
+          {
+            "period": "2016",
+            "value": 29554.913
+          },
+          {
+            "period": "2017",
+            "value": 30003.179
+          },
+          {
+            "period": "2018",
+            "value": 30474.371
+          },
+          {
+            "period": "2019",
+            "value": 30661.206
+          },
+          {
+            "period": "2020",
+            "value": 26658.008
+          },
+          {
+            "period": "2021",
+            "value": 28500.422
+          },
+          {
+            "period": "2022",
+            "value": 30378.128
+          },
+          {
+            "period": "2023",
+            "value": 29865.269
+          },
+          {
+            "period": "2024",
+            "value": 29478.444
+          },
+          {
+            "period": "2025",
+            "value": 29689.124
+          }
+        ]
+      },
+      "inflation": {
+        "latest": {
+          "period": "2025",
+          "value": 3.883
+        },
+        "previous": {
+          "period": "2024",
+          "value": 3.272
+        },
+        "observations": [
+          {
+            "period": "2010",
+            "value": 2.493
+          },
+          {
+            "period": "2011",
+            "value": 3.856
+          },
+          {
+            "period": "2012",
+            "value": 2.573
+          },
+          {
+            "period": "2013",
+            "value": 2.292
+          },
+          {
+            "period": "2014",
+            "value": 1.451
+          },
+          {
+            "period": "2015",
+            "value": 0.368
+          },
+          {
+            "period": "2016",
+            "value": 1.008
+          },
+          {
+            "period": "2017",
+            "value": 2.558
+          },
+          {
+            "period": "2018",
+            "value": 2.293
+          },
+          {
+            "period": "2019",
+            "value": 1.738
+          },
+          {
+            "period": "2020",
+            "value": 0.989
+          },
+          {
+            "period": "2021",
+            "value": 2.518
+          },
+          {
+            "period": "2022",
+            "value": 7.922
+          },
+          {
+            "period": "2023",
+            "value": 6.794
+          },
+          {
+            "period": "2024",
+            "value": 3.272
+          },
+          {
+            "period": "2025",
+            "value": 3.883
+          }
+        ]
+      },
+      "unemployment": {
+        "latest": {
+          "period": "2025",
+          "value": 4.746
+        },
+        "previous": {
+          "period": "2024",
+          "value": 4.361
+        },
+        "observations": [
+          {
+            "period": "2010",
+            "value": 7.973
+          },
+          {
+            "period": "2011",
+            "value": 8.195
+          },
+          {
+            "period": "2012",
+            "value": 8.279
+          },
+          {
+            "period": "2013",
+            "value": 7.752
+          },
+          {
+            "period": "2014",
+            "value": 6.398
+          },
+          {
+            "period": "2015",
+            "value": 5.552
+          },
+          {
+            "period": "2016",
+            "value": 4.909
+          },
+          {
+            "period": "2017",
+            "value": 4.501
+          },
+          {
+            "period": "2018",
+            "value": 4.145
+          },
+          {
+            "period": "2019",
+            "value": 3.657
+          },
+          {
+            "period": "2020",
+            "value": 4.472
+          },
+          {
+            "period": "2021",
+            "value": 4.864
+          },
+          {
+            "period": "2022",
+            "value": 3.768
+          },
+          {
+            "period": "2023",
+            "value": 4.025
+          },
+          {
+            "period": "2024",
+            "value": 4.361
+          },
+          {
+            "period": "2025",
+            "value": 4.746
+          }
+        ]
+      },
+      "life_expectancy": {
+        "latest": {
+          "period": "2024",
+          "value": 81.387
+        },
+        "previous": {
+          "period": "2023",
+          "value": 81.238
+        },
+        "observations": [
+          {
+            "period": "2009",
+            "value": 80.051
+          },
+          {
+            "period": "2010",
+            "value": 80.402
+          },
+          {
+            "period": "2011",
+            "value": 80.951
+          },
+          {
+            "period": "2012",
+            "value": 80.905
+          },
+          {
+            "period": "2013",
+            "value": 81.005
+          },
+          {
+            "period": "2014",
+            "value": 81.305
+          },
+          {
+            "period": "2015",
+            "value": 80.956
+          },
+          {
+            "period": "2016",
+            "value": 81.156
+          },
+          {
+            "period": "2017",
+            "value": 81.256
+          },
+          {
+            "period": "2018",
+            "value": 81.256
+          },
+          {
+            "period": "2019",
+            "value": 81.369
+          },
+          {
+            "period": "2020",
+            "value": 80.332
+          },
+          {
+            "period": "2021",
+            "value": 80.647
+          },
+          {
+            "period": "2022",
+            "value": 81.011
+          },
+          {
+            "period": "2023",
+            "value": 81.238
+          },
+          {
+            "period": "2024",
+            "value": 81.387
+          }
+        ]
+      },
+      "population": {
+        "latest": {
+          "period": "2025",
+          "value": 69487000
+        },
+        "previous": {
+          "period": "2024",
+          "value": 69281000
+        },
+        "observations": [
+          {
+            "period": "2010",
+            "value": 62766365
+          },
+          {
+            "period": "2011",
+            "value": 63258810
+          },
+          {
+            "period": "2012",
+            "value": 63711000
+          },
+          {
+            "period": "2013",
+            "value": 64138000
+          },
+          {
+            "period": "2014",
+            "value": 64619000
+          },
+          {
+            "period": "2015",
+            "value": 65087000
+          },
+          {
+            "period": "2016",
+            "value": 65606000
+          },
+          {
+            "period": "2017",
+            "value": 65964000
+          },
+          {
+            "period": "2018",
+            "value": 66287000
+          },
+          {
+            "period": "2019",
+            "value": 66628000
+          },
+          {
+            "period": "2020",
+            "value": 66740000
+          },
+          {
+            "period": "2021",
+            "value": 66978000
+          },
+          {
+            "period": "2022",
+            "value": 67636000
+          },
+          {
+            "period": "2023",
+            "value": 68526000
+          },
+          {
+            "period": "2024",
+            "value": 69281000
+          },
+          {
+            "period": "2025",
+            "value": 69487000
+          }
+        ]
+      },
+      "urban_share": {
+        "latest": {
+          "period": "2025",
+          "value": 83.324
+        },
+        "previous": {
+          "period": "2024",
+          "value": 83.243
+        },
+        "observations": [
+          {
+            "period": "2010",
+            "value": 80.995
+          },
+          {
+            "period": "2011",
+            "value": 81.136
+          },
+          {
+            "period": "2012",
+            "value": 81.291
+          },
+          {
+            "period": "2013",
+            "value": 81.457
+          },
+          {
+            "period": "2014",
+            "value": 81.636
+          },
+          {
+            "period": "2015",
+            "value": 81.824
+          },
+          {
+            "period": "2016",
+            "value": 82.023
+          },
+          {
+            "period": "2017",
+            "value": 82.231
+          },
+          {
+            "period": "2018",
+            "value": 82.447
+          },
+          {
+            "period": "2019",
+            "value": 82.67
+          },
+          {
+            "period": "2020",
+            "value": 82.9
+          },
+          {
+            "period": "2021",
+            "value": 82.989
+          },
+          {
+            "period": "2022",
+            "value": 83.075
+          },
+          {
+            "period": "2023",
+            "value": 83.16
+          },
+          {
+            "period": "2024",
+            "value": 83.243
+          },
+          {
+            "period": "2025",
+            "value": 83.324
+          }
+        ]
+      }
+    },
+    "FRA": {
+      "gdp_per_capita_ppp": {
+        "latest": {
+          "period": "2025",
+          "value": 63975.354
+        },
+        "previous": {
+          "period": "2024",
+          "value": 62524.543
+        },
+        "observations": [
+          {
+            "period": "2010",
+            "value": 35907.553
+          },
+          {
+            "period": "2011",
+            "value": 37510.376
+          },
+          {
+            "period": "2012",
+            "value": 37671.024
+          },
+          {
+            "period": "2013",
+            "value": 39583.352
+          },
+          {
+            "period": "2014",
+            "value": 40218.126
+          },
+          {
+            "period": "2015",
+            "value": 40905.177
+          },
+          {
+            "period": "2016",
+            "value": 42880.235
+          },
+          {
+            "period": "2017",
+            "value": 44469.146
+          },
+          {
+            "period": "2018",
+            "value": 46381.059
+          },
+          {
+            "period": "2019",
+            "value": 51130.472
+          },
+          {
+            "period": "2020",
+            "value": 49481.804
+          },
+          {
+            "period": "2021",
+            "value": 52517.335
+          },
+          {
+            "period": "2022",
+            "value": 57012.059
+          },
+          {
+            "period": "2023",
+            "value": 60927.036
+          },
+          {
+            "period": "2024",
+            "value": 62524.543
+          },
+          {
+            "period": "2025",
+            "value": 63975.354
+          }
+        ]
+      },
+      "gdp_per_capita_usd": {
+        "latest": {
+          "period": "2025",
+          "value": 48985.731
+        },
+        "previous": {
+          "period": "2024",
+          "value": 46103.084
+        },
+        "observations": [
+          {
+            "period": "2010",
+            "value": 40694.821
+          },
+          {
+            "period": "2011",
+            "value": 43929.784
+          },
+          {
+            "period": "2012",
+            "value": 40863.581
+          },
+          {
+            "period": "2013",
+            "value": 42669.18
+          },
+          {
+            "period": "2014",
+            "value": 43148.046
+          },
+          {
+            "period": "2015",
+            "value": 36702.432
+          },
+          {
+            "period": "2016",
+            "value": 37024.216
+          },
+          {
+            "period": "2017",
+            "value": 38687.163
+          },
+          {
+            "period": "2018",
+            "value": 41418.177
+          },
+          {
+            "period": "2019",
+            "value": 40408.285
+          },
+          {
+            "period": "2020",
+            "value": 39169.861
+          },
+          {
+            "period": "2021",
+            "value": 43725.1
+          },
+          {
+            "period": "2022",
+            "value": 40988.64
+          },
+          {
+            "period": "2023",
+            "value": 44700.138
+          },
+          {
+            "period": "2024",
+            "value": 46103.084
+          },
+          {
+            "period": "2025",
+            "value": 48985.731
+          }
+        ]
+      },
+      "household_spending_pc": {
+        "latest": {
+          "period": "2025",
+          "value": 21275.562
+        },
+        "previous": {
+          "period": "2024",
+          "value": 21249.151
+        },
+        "observations": [
+          {
+            "period": "2010",
+            "value": 19675.396
+          },
+          {
+            "period": "2011",
+            "value": 19737.333
+          },
+          {
+            "period": "2012",
+            "value": 19571.751
+          },
+          {
+            "period": "2013",
+            "value": 19588.143
+          },
+          {
+            "period": "2014",
+            "value": 19694.401
+          },
+          {
+            "period": "2015",
+            "value": 19940.867
+          },
+          {
+            "period": "2016",
+            "value": 20229.176
+          },
+          {
+            "period": "2017",
+            "value": 20466.996
+          },
+          {
+            "period": "2018",
+            "value": 20609.998
+          },
+          {
+            "period": "2019",
+            "value": 20885.815
+          },
+          {
+            "period": "2020",
+            "value": 19474.41
+          },
+          {
+            "period": "2021",
+            "value": 20424.578
+          },
+          {
+            "period": "2022",
+            "value": 20996.606
+          },
+          {
+            "period": "2023",
+            "value": 21080.762
+          },
+          {
+            "period": "2024",
+            "value": 21249.151
+          },
+          {
+            "period": "2025",
+            "value": 21275.562
+          }
+        ]
+      },
+      "inflation": {
+        "latest": {
+          "period": "2025",
+          "value": 0.944
+        },
+        "previous": {
+          "period": "2024",
+          "value": 1.997
+        },
+        "observations": [
+          {
+            "period": "2010",
+            "value": 1.533
+          },
+          {
+            "period": "2011",
+            "value": 2.108
+          },
+          {
+            "period": "2012",
+            "value": 1.955
+          },
+          {
+            "period": "2013",
+            "value": 0.863
+          },
+          {
+            "period": "2014",
+            "value": 0.508
+          },
+          {
+            "period": "2015",
+            "value": 0.04
+          },
+          {
+            "period": "2016",
+            "value": 0.184
+          },
+          {
+            "period": "2017",
+            "value": 1.029
+          },
+          {
+            "period": "2018",
+            "value": 1.852
+          },
+          {
+            "period": "2019",
+            "value": 1.107
+          },
+          {
+            "period": "2020",
+            "value": 0.478
+          },
+          {
+            "period": "2021",
+            "value": 1.641
+          },
+          {
+            "period": "2022",
+            "value": 5.223
+          },
+          {
+            "period": "2023",
+            "value": 4.88
+          },
+          {
+            "period": "2024",
+            "value": 1.997
+          },
+          {
+            "period": "2025",
+            "value": 0.944
+          }
+        ]
+      },
+      "unemployment": {
+        "latest": {
+          "period": "2025",
+          "value": 7.542
+        },
+        "previous": {
+          "period": "2024",
+          "value": 7.4
+        },
+        "observations": [
+          {
+            "period": "2010",
+            "value": 9.279
+          },
+          {
+            "period": "2011",
+            "value": 9.228
+          },
+          {
+            "period": "2012",
+            "value": 9.841
+          },
+          {
+            "period": "2013",
+            "value": 9.913
+          },
+          {
+            "period": "2014",
+            "value": 10.273
+          },
+          {
+            "period": "2015",
+            "value": 10.354
+          },
+          {
+            "period": "2016",
+            "value": 10.057
+          },
+          {
+            "period": "2017",
+            "value": 9.409
+          },
+          {
+            "period": "2018",
+            "value": 9.018
+          },
+          {
+            "period": "2019",
+            "value": 8.415
+          },
+          {
+            "period": "2020",
+            "value": 8.009
+          },
+          {
+            "period": "2021",
+            "value": 7.871
+          },
+          {
+            "period": "2022",
+            "value": 7.303
+          },
+          {
+            "period": "2023",
+            "value": 7.335
+          },
+          {
+            "period": "2024",
+            "value": 7.4
+          },
+          {
+            "period": "2025",
+            "value": 7.542
+          }
+        ]
+      },
+      "life_expectancy": {
+        "latest": {
+          "period": "2024",
+          "value": 82.98
+        },
+        "previous": {
+          "period": "2023",
+          "value": 82.832
+        },
+        "observations": [
+          {
+            "period": "2009",
+            "value": 81.415
+          },
+          {
+            "period": "2010",
+            "value": 81.663
+          },
+          {
+            "period": "2011",
+            "value": 82.115
+          },
+          {
+            "period": "2012",
+            "value": 81.968
+          },
+          {
+            "period": "2013",
+            "value": 82.22
+          },
+          {
+            "period": "2014",
+            "value": 82.72
+          },
+          {
+            "period": "2015",
+            "value": 82.322
+          },
+          {
+            "period": "2016",
+            "value": 82.573
+          },
+          {
+            "period": "2017",
+            "value": 82.576
+          },
+          {
+            "period": "2018",
+            "value": 82.676
+          },
+          {
+            "period": "2019",
+            "value": 82.827
+          },
+          {
+            "period": "2020",
+            "value": 82.176
+          },
+          {
+            "period": "2021",
+            "value": 82.324
+          },
+          {
+            "period": "2022",
+            "value": 82.129
+          },
+          {
+            "period": "2023",
+            "value": 82.832
+          },
+          {
+            "period": "2024",
+            "value": 82.98
+          }
+        ]
+      },
+      "population": {
+        "latest": {
+          "period": "2025",
+          "value": 68720337
+        },
+        "previous": {
+          "period": "2024",
+          "value": 68551653
+        },
+        "observations": [
+          {
+            "period": "2010",
+            "value": 65026211
+          },
+          {
+            "period": "2011",
+            "value": 65340830
+          },
+          {
+            "period": "2012",
+            "value": 65657659
+          },
+          {
+            "period": "2013",
+            "value": 65997932
+          },
+          {
+            "period": "2014",
+            "value": 66312067
+          },
+          {
+            "period": "2015",
+            "value": 66548272
+          },
+          {
+            "period": "2016",
+            "value": 66724104
+          },
+          {
+            "period": "2017",
+            "value": 66918020
+          },
+          {
+            "period": "2018",
+            "value": 67158348
+          },
+          {
+            "period": "2019",
+            "value": 67382061
+          },
+          {
+            "period": "2020",
+            "value": 67601110
+          },
+          {
+            "period": "2021",
+            "value": 67842811
+          },
+          {
+            "period": "2022",
+            "value": 68184457
+          },
+          {
+            "period": "2023",
+            "value": 68372286
+          },
+          {
+            "period": "2024",
+            "value": 68551653
+          },
+          {
+            "period": "2025",
+            "value": 68720337
+          }
+        ]
+      },
+      "urban_share": {
+        "latest": {
+          "period": "2025",
+          "value": 78.845
+        },
+        "previous": {
+          "period": "2024",
+          "value": 78.8
+        },
+        "observations": [
+          {
+            "period": "2010",
+            "value": 77.096
+          },
+          {
+            "period": "2011",
+            "value": 77.118
+          },
+          {
+            "period": "2012",
+            "value": 77.167
+          },
+          {
+            "period": "2013",
+            "value": 77.244
+          },
+          {
+            "period": "2014",
+            "value": 77.352
+          },
+          {
+            "period": "2015",
+            "value": 77.761
+          },
+          {
+            "period": "2016",
+            "value": 78.6
+          },
+          {
+            "period": "2017",
+            "value": 78.647
+          },
+          {
+            "period": "2018",
+            "value": 78.671
+          },
+          {
+            "period": "2019",
+            "value": 78.689
+          },
+          {
+            "period": "2020",
+            "value": 78.712
+          },
+          {
+            "period": "2021",
+            "value": 78.736
+          },
+          {
+            "period": "2022",
+            "value": 78.759
+          },
+          {
+            "period": "2023",
+            "value": 78.78
+          },
+          {
+            "period": "2024",
+            "value": 78.8
+          },
+          {
+            "period": "2025",
+            "value": 78.845
+          }
+        ]
+      }
+    },
+    "AUS": {
+      "gdp_per_capita_ppp": {
+        "latest": {
+          "period": "2025",
+          "value": 71934.403
+        },
+        "previous": {
+          "period": "2024",
+          "value": 72117.883
+        },
+        "observations": [
+          {
+            "period": "2010",
+            "value": 39504.361
+          },
+          {
+            "period": "2011",
+            "value": 42152.816
+          },
+          {
+            "period": "2012",
+            "value": 43007.27
+          },
+          {
+            "period": "2013",
+            "value": 46123.475
+          },
+          {
+            "period": "2014",
+            "value": 47108.591
+          },
+          {
+            "period": "2015",
+            "value": 46464.587
+          },
+          {
+            "period": "2016",
+            "value": 47446.21
+          },
+          {
+            "period": "2017",
+            "value": 48564.829
+          },
+          {
+            "period": "2018",
+            "value": 50371.234
+          },
+          {
+            "period": "2019",
+            "value": 52885.831
+          },
+          {
+            "period": "2020",
+            "value": 54184.161
+          },
+          {
+            "period": "2021",
+            "value": 58327.415
+          },
+          {
+            "period": "2022",
+            "value": 66103.18
+          },
+          {
+            "period": "2023",
+            "value": 72272.709
+          },
+          {
+            "period": "2024",
+            "value": 72117.883
+          },
+          {
+            "period": "2025",
+            "value": 71934.403
+          }
+        ]
+      },
+      "gdp_per_capita_usd": {
+        "latest": {
+          "period": "2025",
+          "value": 65129.723
+        },
+        "previous": {
+          "period": "2024",
+          "value": 64609.987
+        },
+        "observations": [
+          {
+            "period": "2010",
+            "value": 52313.894
+          },
+          {
+            "period": "2011",
+            "value": 62799.39
+          },
+          {
+            "period": "2012",
+            "value": 68301.44
+          },
+          {
+            "period": "2013",
+            "value": 68476.679
+          },
+          {
+            "period": "2014",
+            "value": 62817.206
+          },
+          {
+            "period": "2015",
+            "value": 56970.361
+          },
+          {
+            "period": "2016",
+            "value": 50084.444
+          },
+          {
+            "period": "2017",
+            "value": 54117.548
+          },
+          {
+            "period": "2018",
+            "value": 57410.174
+          },
+          {
+            "period": "2019",
+            "value": 55194.759
+          },
+          {
+            "period": "2020",
+            "value": 51983.452
+          },
+          {
+            "period": "2021",
+            "value": 60758.904
+          },
+          {
+            "period": "2022",
+            "value": 65169.519
+          },
+          {
+            "period": "2023",
+            "value": 65058.377
+          },
+          {
+            "period": "2024",
+            "value": 64609.987
+          },
+          {
+            "period": "2025",
+            "value": 65129.723
+          }
+        ]
+      },
+      "household_spending_pc": {
+        "latest": {
+          "period": "2025",
+          "value": 33633.916
+        },
+        "previous": {
+          "period": "2024",
+          "value": 33781.576
+        },
+        "observations": [
+          {
+            "period": "2010",
+            "value": 30207.882
+          },
+          {
+            "period": "2011",
+            "value": 30988.823
+          },
+          {
+            "period": "2012",
+            "value": 31351.616
+          },
+          {
+            "period": "2013",
+            "value": 31439.026
+          },
+          {
+            "period": "2014",
+            "value": 31685.724
+          },
+          {
+            "period": "2015",
+            "value": 32044.442
+          },
+          {
+            "period": "2016",
+            "value": 32389.915
+          },
+          {
+            "period": "2017",
+            "value": 32648.6
+          },
+          {
+            "period": "2018",
+            "value": 33071.299
+          },
+          {
+            "period": "2019",
+            "value": 33138.356
+          },
+          {
+            "period": "2020",
+            "value": 31660.452
+          },
+          {
+            "period": "2021",
+            "value": 31843.64
+          },
+          {
+            "period": "2022",
+            "value": 32787.765
+          },
+          {
+            "period": "2023",
+            "value": 34105.103
+          },
+          {
+            "period": "2024",
+            "value": 33781.576
+          },
+          {
+            "period": "2025",
+            "value": 33633.916
+          }
+        ]
+      },
+      "inflation": {
+        "latest": {
+          "period": "2025",
+          "value": 2.874
+        },
+        "previous": {
+          "period": "2024",
+          "value": 3.167
+        },
+        "observations": [
+          {
+            "period": "2010",
+            "value": 2.918
+          },
+          {
+            "period": "2011",
+            "value": 3.304
+          },
+          {
+            "period": "2012",
+            "value": 1.763
+          },
+          {
+            "period": "2013",
+            "value": 2.45
+          },
+          {
+            "period": "2014",
+            "value": 2.488
+          },
+          {
+            "period": "2015",
+            "value": 1.508
+          },
+          {
+            "period": "2016",
+            "value": 1.277
+          },
+          {
+            "period": "2017",
+            "value": 1.949
+          },
+          {
+            "period": "2018",
+            "value": 1.911
+          },
+          {
+            "period": "2019",
+            "value": 1.611
+          },
+          {
+            "period": "2020",
+            "value": 0.847
+          },
+          {
+            "period": "2021",
+            "value": 2.864
+          },
+          {
+            "period": "2022",
+            "value": 6.594
+          },
+          {
+            "period": "2023",
+            "value": 5.597
+          },
+          {
+            "period": "2024",
+            "value": 3.167
+          },
+          {
+            "period": "2025",
+            "value": 2.874
+          }
+        ]
+      },
+      "unemployment": {
+        "latest": {
+          "period": "2025",
+          "value": 4.09
+        },
+        "previous": {
+          "period": "2024",
+          "value": 3.942
+        },
+        "observations": [
+          {
+            "period": "2010",
+            "value": 5.214
+          },
+          {
+            "period": "2011",
+            "value": 5.083
+          },
+          {
+            "period": "2012",
+            "value": 5.225
+          },
+          {
+            "period": "2013",
+            "value": 5.663
+          },
+          {
+            "period": "2014",
+            "value": 6.078
+          },
+          {
+            "period": "2015",
+            "value": 6.055
+          },
+          {
+            "period": "2016",
+            "value": 5.711
+          },
+          {
+            "period": "2017",
+            "value": 5.592
+          },
+          {
+            "period": "2018",
+            "value": 5.345
+          },
+          {
+            "period": "2019",
+            "value": 5.143
+          },
+          {
+            "period": "2020",
+            "value": 6.394
+          },
+          {
+            "period": "2021",
+            "value": 5.022
+          },
+          {
+            "period": "2022",
+            "value": 3.728
+          },
+          {
+            "period": "2023",
+            "value": 3.668
+          },
+          {
+            "period": "2024",
+            "value": 3.942
+          },
+          {
+            "period": "2025",
+            "value": 4.09
+          }
+        ]
+      },
+      "life_expectancy": {
+        "latest": {
+          "period": "2024",
+          "value": 83.051
+        },
+        "previous": {
+          "period": "2023",
+          "value": 83.051
+        },
+        "observations": [
+          {
+            "period": "2009",
+            "value": 81.544
+          },
+          {
+            "period": "2010",
+            "value": 81.695
+          },
+          {
+            "period": "2011",
+            "value": 81.895
+          },
+          {
+            "period": "2012",
+            "value": 82.046
+          },
+          {
+            "period": "2013",
+            "value": 82.149
+          },
+          {
+            "period": "2014",
+            "value": 82.3
+          },
+          {
+            "period": "2015",
+            "value": 82.4
+          },
+          {
+            "period": "2016",
+            "value": 82.449
+          },
+          {
+            "period": "2017",
+            "value": 82.5
+          },
+          {
+            "period": "2018",
+            "value": 82.749
+          },
+          {
+            "period": "2019",
+            "value": 82.9
+          },
+          {
+            "period": "2020",
+            "value": 83.2
+          },
+          {
+            "period": "2021",
+            "value": 83.3
+          },
+          {
+            "period": "2022",
+            "value": 83.2
+          },
+          {
+            "period": "2023",
+            "value": 83.051
+          },
+          {
+            "period": "2024",
+            "value": 83.051
+          }
+        ]
+      },
+      "population": {
+        "latest": {
+          "period": "2025",
+          "value": 27614411
+        },
+        "previous": {
+          "period": "2024",
+          "value": 27194286
+        },
+        "observations": [
+          {
+            "period": "2010",
+            "value": 22031750
+          },
+          {
+            "period": "2011",
+            "value": 22340024
+          },
+          {
+            "period": "2012",
+            "value": 22733465
+          },
+          {
+            "period": "2013",
+            "value": 23128129
+          },
+          {
+            "period": "2014",
+            "value": 23475686
+          },
+          {
+            "period": "2015",
+            "value": 23815995
+          },
+          {
+            "period": "2016",
+            "value": 24190907
+          },
+          {
+            "period": "2017",
+            "value": 24592588
+          },
+          {
+            "period": "2018",
+            "value": 24963258
+          },
+          {
+            "period": "2019",
+            "value": 25334826
+          },
+          {
+            "period": "2020",
+            "value": 25649248
+          },
+          {
+            "period": "2021",
+            "value": 25685412
+          },
+          {
+            "period": "2022",
+            "value": 26018721
+          },
+          {
+            "period": "2023",
+            "value": 26659922
+          },
+          {
+            "period": "2024",
+            "value": 27194286
+          },
+          {
+            "period": "2025",
+            "value": 27614411
+          }
+        ]
+      },
+      "urban_share": {
+        "latest": {
+          "period": "2025",
+          "value": 87.719
+        },
+        "previous": {
+          "period": "2024",
+          "value": 87.602
+        },
+        "observations": [
+          {
+            "period": "2010",
+            "value": 86.22
+          },
+          {
+            "period": "2011",
+            "value": 86.327
+          },
+          {
+            "period": "2012",
+            "value": 86.445
+          },
+          {
+            "period": "2013",
+            "value": 86.574
+          },
+          {
+            "period": "2014",
+            "value": 86.722
+          },
+          {
+            "period": "2015",
+            "value": 86.878
+          },
+          {
+            "period": "2016",
+            "value": 87.017
+          },
+          {
+            "period": "2017",
+            "value": 87.128
+          },
+          {
+            "period": "2018",
+            "value": 87.227
+          },
+          {
+            "period": "2019",
+            "value": 87.302
+          },
+          {
+            "period": "2020",
+            "value": 87.271
+          },
+          {
+            "period": "2021",
+            "value": 87.235
+          },
+          {
+            "period": "2022",
+            "value": 87.334
+          },
+          {
+            "period": "2023",
+            "value": 87.487
+          },
+          {
+            "period": "2024",
+            "value": 87.602
+          },
+          {
+            "period": "2025",
+            "value": 87.719
+          }
+        ]
+      }
+    }
+  },
+  "counts": {
+    "countries": 11,
+    "indicators": 8,
+    "readings": 88
+  }
+}

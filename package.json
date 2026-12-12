@@ -10,7 +10,8 @@
     "lint": "eslint .",
     "typecheck": "tsc --noEmit",
     "test": "node --test tests/*.test.mjs && node scripts/validate-population.mjs",
-    "data:verify": "node scripts/verify-world-bank-source.mjs && node scripts/collect-verified-wdi.mjs && node scripts/verify-reb-csv.mjs && node scripts/verify-kosis-csv.mjs && python scripts/verify-molit-xlsx.py"
+    "data:verify": "node scripts/verify-world-bank-source.mjs && node scripts/collect-verified-wdi.mjs && node scripts/verify-reb-csv.mjs && node scripts/verify-kosis-csv.mjs && python scripts/verify-molit-xlsx.py",
+    "data:board": "node scripts/collect-world-board.mjs"
   },
   "dependencies": {
     "next": "16.4.6",

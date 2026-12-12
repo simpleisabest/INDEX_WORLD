@@ -1,9 +1,7 @@
-import {
-  HeaderBlock,
-  HeroBlock,
-  PopularDataBlock,
-  ShareBlock,
-} from "@/components/blocks";
+import { PopularDataBlock, ShareBlock } from "@/components/blocks";
+import { IndexHeader } from "@/components/index-header";
+import { WorldBoard } from "@/components/world-board";
+import { reviewedMolitSeries } from "@/lib/data/verified-molit";
 import { SearchBlock } from "@/components/search-block";
 import { KPIBlock } from "@/components/kpi-block";
 import { AdSlot } from "@/components/ad-slot";
@@ -27,13 +25,35 @@ const structuredData = [
   { "@context":"https://schema.org", "@type":"Dataset", name:"World Development Indicators radar readings", description:"Latest official annual World Bank WDI readings for the world and the Republic of Korea, collected automatically every day.", url:"https://indexworld.app/#radar", sameAs:"https://datacatalog.worldbank.org/search/dataset/0037712/world-development-indicators", creator:{"@type":"Organization",name:"World Bank"}, license:"https://creativecommons.org/licenses/by/4.0/", spatialCoverage:[{"@type":"Place",name:"World"},{"@type":"Place",name:"Korea, Rep."}], variableMeasured:"Economy, technology, population and infrastructure indicators" },
 ];
 
+// Korea's unsold housing is a monthly verified series, not a World Bank one:
+// the board shows it beside the country matrix but never mixes the two layers.
+function housingPanel() {
+  const unsold = reviewedMolitSeries("unsold_housing");
+  const completed = reviewedMolitSeries("unsold_completed_housing");
+  const latest = unsold.at(-1);
+  const latestCompleted = completed.at(-1);
+  if (!latest || !latestCompleted) throw new Error("home: verified housing series missing");
+  const yearAgoPeriod = `${Number(latest.reference_period.slice(0, 4)) - 1}${latest.reference_period.slice(4)}`;
+  const yearAgo = unsold.find((point) => point.reference_period === yearAgoPeriod) ?? null;
+  return {
+    unsold: {
+      period: latest.reference_period,
+      value: latest.value,
+      series: unsold.slice(-13).map((point) => ({ period: point.reference_period, value: point.value })),
+      yearAgo: yearAgo && yearAgo.value ? Number((((latest.value - yearAgo.value) / yearAgo.value) * 100).toFixed(1)) : null,
+    },
+    completed: { period: latestCompleted.reference_period, value: latestCompleted.value, yearAgo: null },
+  };
+}
+
 export default function Home() {
+  const housing = housingPanel();
   return (
     <main>
       <script type="application/ld+json" dangerouslySetInnerHTML={{__html:JSON.stringify(structuredData).replace(/</g,"\\u003c")}} />
       <ContentAnchor />
-      <HeaderBlock />
-      <HeroBlock />
+      <IndexHeader />
+      <WorldBoard housing={housing} />
       <SearchBlock />
       <CategoryCatalog />
       <AdSlot id="A" placement="after-search" format="responsive" />

@@ -1011,3 +1011,214 @@ body { background:#f3f4f0; }
 .reward-banner__terms { margin:10px 0 0; color:var(--muted); font-size:10px; line-height:1.6; }
 
 @media(max-width:760px){ .country-selector { display:none; } .site-header { gap:10px; } .lang-trigger { padding:6px 9px; } .lang-name { display:none; } .lang-menu { position:fixed; left:12px; right:12px; top:auto; width:auto; } .reward-banner { padding:16px; } .header-share-panel { width:182px; right:-6px; } }
+
+/* ───────────────────────────────────────────────────────────────────────────
+   INDEX TERMINAL (2026-12-13) — 홈 상단 헤더·지수 보드
+   세계 경제 인덱스 포털의 관례(얇은 상단 바 → 실시간 티커 → 지표 보드 →
+   국가 비교 매트릭스)를 따른다. 흰 바탕 + 얇은 괘선 + 숫자 정렬(tabular).
+   모든 규칙은 .ixh-/.ixb- 이름공간 안에서만 산다.
+   ─────────────────────────────────────────────────────────────────────────── */
+.ixh { background:#fff; border-bottom:1px solid #e5e7eb; position:relative; z-index:45; }
+.ixh-bar { display:flex; align-items:center; gap:24px; height:62px; }
+.ixh-brand { display:flex; align-items:center; flex:0 0 auto; }
+.ixh-brand img { display:block; width:158px; height:auto; aspect-ratio:3 / 1; object-fit:contain; }
+.ixh-nav { display:flex; align-items:center; gap:20px; font-size:13px; font-weight:600; color:#3b4453; letter-spacing:-.01em; }
+.ixh-nav a { padding:20px 0; }
+.ixh-nav a:hover, .ixh-nav a:focus-visible { color:#0b1220; text-decoration:underline; text-underline-offset:6px; text-decoration-thickness:2px; outline:none; }
+.ixh-search { display:flex; align-items:center; gap:6px; margin-left:auto; height:36px; min-width:220px; max-width:300px; padding:0 4px 0 10px; border:1px solid #d7dbe2; border-radius:9px; background:#f7f8fa; }
+.ixh-search:focus-within { border-color:#1759d5; background:#fff; box-shadow:0 0 0 3px rgba(23,89,213,.1); }
+.ixh-search svg { width:15px; height:15px; flex:none; fill:none; stroke:#6b7280; stroke-width:1.7; stroke-linecap:round; }
+.ixh-search input { flex:1 1 auto; min-width:0; border:0; background:transparent; color:#0b1220; font-size:13px; outline:none; }
+.ixh-search input::placeholder { color:#9aa1ad; }
+.ixh-search button { flex:none; display:grid; place-items:center; width:28px; height:28px; border:0; border-radius:7px; background:#0b1220; color:#fff; cursor:pointer; }
+.ixh-search button svg { width:14px; height:14px; stroke:#fff; }
+.ixh-actions { display:flex; align-items:center; gap:12px; flex:0 0 auto; }
+.ixh-ticker { position:relative; border-top:1px solid #eef0f3; background:#fff; }
+.ixh-ticker::after { content:""; position:absolute; top:0; right:0; bottom:0; width:36px; background:linear-gradient(90deg,rgba(255,255,255,0),#fff 78%); pointer-events:none; }
+.ixh-ticker-track { display:flex; align-items:stretch; overflow-x:auto; scrollbar-width:none; max-width:1320px; margin-inline:auto; }
+.ixh-ticker-track::-webkit-scrollbar { display:none; }
+.ixh-ticker-kicker { display:flex; align-items:center; gap:6px; flex:none; padding:0 14px; background:#0b1220; color:#fff; font-size:10px; font-weight:800; letter-spacing:.14em; }
+.ixh-tick { display:flex; align-items:center; gap:7px; flex:none; padding:9px 14px; border-right:1px solid #eef0f3; font-size:12px; color:#4b5563; white-space:nowrap; }
+.ixh-tick:hover { background:#f7f9fc; }
+.ixh-tick-label { font-weight:600; color:#374151; }
+.ixh-tick strong { color:#0b1220; font-variant-numeric:tabular-nums; font-weight:700; }
+.ixh-tick em { font-style:normal; font-size:11px; font-weight:700; font-variant-numeric:tabular-nums; color:#6b7280; }
+.ixh-tick em.is-up { color:#0f7a3d; }
+.ixh-tick em.is-down { color:#c02626; }
+.ixh-tick sup { font-size:9px; color:#9aa1ad; align-self:flex-start; margin-top:1px; }
+
+.ixb { background:#fff; padding:30px 0 44px; border-bottom:1px solid #e5e7eb; }
+#board, #countries, #korea-housing { scroll-margin-top:110px; }
+.ixb-head { display:grid; grid-template-columns:minmax(0,1fr) 292px; gap:44px; align-items:end; padding-bottom:22px; border-bottom:1px solid #e5e7eb; }
+.ixb-kicker { margin:0; font-size:10px; font-weight:800; letter-spacing:.15em; color:#1759d5; }
+.ixb-head h1 { margin:10px 0 12px; font-size:clamp(32px,4.2vw,49px); line-height:1.02; letter-spacing:-.05em; font-weight:700; color:#0b1220; }
+.ixb-head h1 em { font-style:normal; color:#1759d5; }
+.ixb-lede { margin:0; max-width:660px; font-size:14px; line-height:1.66; color:#4b5563; }
+.ixb-meta { margin:0; display:grid; gap:7px; font-size:11px; }
+.ixb-meta div { display:flex; justify-content:space-between; gap:12px; padding-bottom:6px; border-bottom:1px dotted #d9dde4; }
+.ixb-meta dt { display:flex; align-items:center; gap:6px; color:#6b7280; }
+.ixb-meta dd { margin:0; font-weight:700; color:#111827; font-variant-numeric:tabular-nums; text-align:right; }
+.ixb-meta dd a { text-decoration:underline; text-underline-offset:2px; }
+.ixb-live { width:7px; height:7px; border-radius:50%; background:#16a34a; box-shadow:0 0 0 3px rgba(22,163,74,.14); }
+
+.ixb-tiles { display:grid; grid-template-columns:repeat(4,minmax(0,1fr)); border:1px solid #e5e7eb; border-top:0; }
+.ixb-tile { display:flex; flex-direction:column; gap:6px; min-width:0; padding:16px 18px 13px; border-right:1px solid #e5e7eb; }
+.ixb-tile:last-child { border-right:0; }
+.ixb-tile-label { display:flex; justify-content:space-between; gap:8px; margin:0; font-size:11px; font-weight:600; color:#6b7280; }
+.ixb-tile-label span { overflow:hidden; text-overflow:ellipsis; white-space:nowrap; }
+.ixb-tile-label sup { color:#9aa1ad; font-size:9px; }
+.ixb-tile-value { font-size:clamp(23px,2.5vw,31px); line-height:1.1; letter-spacing:-.035em; font-weight:700; color:#0b1220; font-variant-numeric:tabular-nums; }
+.ixb-tile-foot { display:flex; align-items:flex-end; justify-content:space-between; gap:8px; margin-top:2px; }
+.ixb-tile-foot .ix-spark { flex:0 1 auto; min-width:0; }
+.ixb-tile-rank { margin:0; font-size:10px; color:#9aa1ad; letter-spacing:.02em; }
+.ixb-delta { flex:none; font-size:12px; font-weight:800; font-variant-numeric:tabular-nums; white-space:nowrap; }
+.ixb .is-up { color:#0f7a3d; }
+.ixb .is-down { color:#c02626; }
+.ixb .is-good { color:#0f7a3d; }
+.ixb .is-bad { color:#c02626; }
+.ixb .is-flat { color:#6b7280; }
+.ixb .ixb-delta i, .ixb .ixb-trend-delta i { font-style:normal; font-size:9px; }
+.ix-spark { display:block; overflow:visible; }
+.ix-spark-line { fill:none; stroke:currentColor; stroke-width:1.6; stroke-linejoin:round; stroke-linecap:round; }
+.ix-spark-area { fill:currentColor; opacity:.1; stroke:none; }
+.ixb .ix-spark.is-up { color:#16a34a; }
+.ixb .ix-spark.is-down { color:#dc2626; }
+.ixb .ix-spark.is-good { color:#16a34a; }
+.ixb .ix-spark.is-bad { color:#dc2626; }
+
+.ixb-countries { margin-top:32px; }
+.ixb-section-head { display:flex; align-items:flex-end; justify-content:space-between; gap:24px; margin-bottom:14px; }
+.ixb-section-head h2 { margin:0; font-size:24px; letter-spacing:-.035em; color:#0b1220; }
+.ixb-section-head p { margin:0; max-width:440px; font-size:12px; line-height:1.6; color:#6b7280; text-align:right; }
+.ixb-toolbar { display:flex; align-items:center; justify-content:space-between; gap:12px; flex-wrap:wrap; margin-bottom:14px; }
+.ixb-chips { display:flex; flex-wrap:wrap; gap:6px; }
+.ixb-chip { padding:7px 13px; border:1px solid #d7dbe2; border-radius:999px; background:#fff; color:#3b4453; font-size:12px; font-weight:600; cursor:pointer; transition:background .15s ease,color .15s ease,border-color .15s ease; }
+.ixb-chip:hover { border-color:#0b1220; }
+.ixb-chip[aria-pressed="true"] { background:#0b1220; border-color:#0b1220; color:#fff; }
+.ixb-chips-metric .ixb-chip[aria-pressed="true"] { background:#1759d5; border-color:#1759d5; }
+.ixb-table-wrap { overflow-x:auto; border-top:2px solid #0b1220; }
+.ixb-table { width:100%; border-collapse:collapse; font-size:13px; }
+.ixb-table th, .ixb-table td { padding:11px 12px; border-bottom:1px solid #e8eaee; text-align:right; vertical-align:middle; font-variant-numeric:tabular-nums; }
+.ixb-table thead th { padding:9px 12px 8px; background:#f7f8fa; border-bottom:1px solid #dfe3e9; font-weight:700; vertical-align:bottom; }
+.ixb-th-country, .ixb-country { text-align:left !important; }
+.ixb-th-country { font-size:11px; letter-spacing:.1em; color:#6b7280; white-space:nowrap; }
+.ixb-th-country span { display:inline-block; margin-left:6px; padding:1px 6px; border-radius:999px; background:#e8ebf0; color:#374151; font-size:10px; letter-spacing:0; }
+.ixb-th-btn { display:inline-flex; align-items:baseline; justify-content:flex-end; gap:4px; width:100%; padding:0; border:0; background:transparent; color:#374151; font-size:11px; font-weight:700; text-align:right; cursor:pointer; }
+.ixb-th-btn span { white-space:nowrap; }
+.ixb-th-btn sup { color:#9aa1ad; font-size:9px; font-weight:600; }
+.ixb-th-btn i { font-style:normal; color:#9aa1ad; font-size:10px; }
+.ixb-th-btn i.is-desc, .ixb-th-btn i.is-asc { color:#1759d5; }
+.ixb-th-btn:hover i { color:#0b1220; }
+.ixb-country { display:flex; align-items:center; gap:9px; white-space:nowrap; }
+.ixb-iso { display:inline-grid; place-items:center; min-width:38px; padding:3px 5px; border:1px solid #d7dbe2; border-radius:4px; font-size:10px; font-weight:800; letter-spacing:.06em; color:#4b5563; }
+.ixb-name { font-weight:700; color:#0b1220; }
+.ixb-rank { color:#9aa1ad; font-size:10px; font-weight:600; }
+.ixb-table tbody tr:hover { background:#fbfcfe; }
+.ixb-table tr.is-korea { background:#f3f7ff; }
+.ixb-table tr.is-korea:hover { background:#edf3ff; }
+.ixb-table tr.is-korea .ixb-iso { background:#1759d5; border-color:#1759d5; color:#fff; }
+.ixb-table tr.is-korea .ixb-rank { color:#1759d5; }
+.ixb-value { display:inline-block; font-weight:600; color:#111827; }
+.ixb-value sup { margin-left:2px; color:#9aa1ad; font-size:9px; font-weight:600; }
+.ixb-bar { display:block; height:3px; margin-top:5px; border-radius:2px; background:#eef0f4; overflow:hidden; }
+.ixb-bar i { display:block; height:100%; border-radius:2px; background:#93b2e8; }
+.ixb-table td.is-sorted .ixb-bar i { background:#1759d5; }
+.ixb-trend { white-space:nowrap; }
+.ixb-trend-delta { display:inline-block; margin-left:8px; font-size:11px; font-weight:700; }
+.ixb-note { margin:12px 0 0; font-size:11px; line-height:1.6; color:#6b7280; }
+.ixb-note a { text-decoration:underline; text-underline-offset:2px; }
+
+.ixb-housing { display:grid; grid-template-columns:minmax(0,1.35fr) minmax(0,1fr); gap:0; margin-top:36px; border:1px solid #e5e7eb; background:#fbfcfe; }
+.ixb-housing-main { padding:22px 24px 18px; border-right:1px solid #e5e7eb; }
+.ixb-housing-main h2 { margin:8px 0 14px; font-size:24px; letter-spacing:-.035em; color:#0b1220; }
+.ixb-housing-figures { display:flex; flex-wrap:wrap; gap:32px; }
+.ixb-housing-figures > div { display:flex; flex-direction:column; gap:2px; }
+.ixb-housing-figures span { font-size:11px; font-weight:600; color:#6b7280; }
+.ixb-housing-figures strong { font-size:clamp(26px,3vw,34px); letter-spacing:-.03em; color:#0b1220; font-variant-numeric:tabular-nums; }
+.ixb-housing-figures small { margin-left:2px; font-size:13px; font-weight:600; color:#6b7280; }
+.ixb-housing-figures em { font-style:normal; font-size:11px; font-weight:700; font-variant-numeric:tabular-nums; }
+.ixb-housing-spark { margin:14px 0 6px; width:100%; max-width:420px; }
+.ixb .ixb-housing-spark.is-up { color:#1759d5; }
+.ixb-housing-note { margin:0; font-size:11px; line-height:1.6; color:#6b7280; }
+.ixb-housing-links { display:flex; flex-wrap:wrap; gap:14px; margin-top:12px; font-size:12px; font-weight:700; color:#1759d5; }
+.ixb-housing-links a { border-bottom:1px solid rgba(23,89,213,.35); padding-bottom:1px; }
+.ixb-housing-side { padding:22px 24px 18px; }
+.ixb-housing-side h3 { margin:0 0 10px; font-size:11px; letter-spacing:.08em; color:#6b7280; font-weight:700; }
+.ixb-housing-side ul { margin:0; padding:0; list-style:none; }
+.ixb-housing-side li { border-bottom:1px dotted #d9dde4; }
+.ixb-housing-side li:last-child { border-bottom:0; }
+.ixb-housing-side a { display:flex; align-items:baseline; justify-content:space-between; gap:12px; padding:9px 0; font-size:12px; color:#374151; }
+.ixb-housing-side a:hover { color:#1759d5; }
+.ixb-housing-side strong { font-size:14px; color:#0b1220; font-variant-numeric:tabular-nums; }
+
+.ixb-cross { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:14px; margin-top:22px; }
+.ixb-cross-card { position:relative; display:block; padding:18px 20px 16px; border:1px solid #d7dbe2; border-radius:12px; background:#fff; transition:border-color .15s ease,box-shadow .15s ease,transform .15s ease; }
+.ixb-cross-card:hover { border-color:#0b1220; box-shadow:0 10px 24px rgba(11,18,32,.08); transform:translateY(-1px); }
+.ixb-cross-brand { display:inline-block; padding:2px 7px; border-radius:4px; background:#0b1220; color:#fff; font-size:10px; font-weight:800; letter-spacing:.08em; }
+.ixb-cross-card strong { display:block; margin:9px 0 5px; font-size:16px; letter-spacing:-.02em; color:#0b1220; }
+.ixb-cross-card p { margin:0; font-size:12px; line-height:1.6; color:#6b7280; }
+.ixb-cross-card i { position:absolute; top:16px; right:18px; font-style:normal; font-size:15px; color:#9aa1ad; }
+
+@media (min-width:900px) {
+  .ixh { position:sticky; top:0; }
+}
+@media (max-width:1000px) {
+  .ixb-head { grid-template-columns:minmax(0,1fr) 250px; gap:28px; }
+  .ixh-nav { gap:14px; font-size:12px; }
+  .ixh-search { min-width:170px; }
+}
+@media (max-width:760px) {
+  .ixh-bar { height:56px; gap:10px; }
+  .ixh-brand img { width:122px; }
+  #board, #countries, #korea-housing { scroll-margin-top:14px; }
+  .ixh-nav { order:3; width:100%; gap:16px; overflow-x:auto; scrollbar-width:none; font-size:12px; padding-bottom:2px; }
+  .ixh-nav::-webkit-scrollbar { display:none; }
+  .ixh-nav a { padding:6px 0; white-space:nowrap; }
+  .ixh-bar { flex-wrap:wrap; height:auto; padding:10px 0 8px; row-gap:6px; }
+  .ixh-search { flex:1 1 140px; min-width:0; max-width:none; order:2; margin-left:8px; height:34px; }
+  .ixh-search button { width:26px; height:26px; }
+  .ixh-actions { order:1; margin-left:auto; gap:8px; }
+  .ixh-ticker-kicker { padding:0 10px; font-size:9px; }
+  .ixh-tick { padding:7px 11px; font-size:11px; }
+  .ixb { padding:22px 0 34px; }
+  .ixb-head { grid-template-columns:minmax(0,1fr); gap:16px; padding-bottom:16px; }
+  .ixb-head h1 { margin:8px 0 8px; font-size:clamp(28px,8.6vw,36px); }
+  .ixb-lede { font-size:12.5px; }
+  .ixb-meta { grid-template-columns:1fr; font-size:10.5px; }
+  .ixb-tiles { grid-template-columns:1fr 1fr; }
+  .ixb-tile { padding:13px 12px 11px; border-bottom:1px solid #e5e7eb; }
+  .ixb-tile:nth-child(2n) { border-right:0; }
+  .ixb-tile:nth-last-child(-n+2) { border-bottom:0; }
+  .ixb-tile-value { font-size:22px; }
+  .ixb-tile-label { font-size:10px; align-items:baseline; }
+  .ixb-tile-label span { white-space:normal; word-break:keep-all; line-height:1.35; display:-webkit-box; -webkit-line-clamp:2; -webkit-box-orient:vertical; }
+  .ixb-section-head { flex-direction:column; align-items:flex-start; gap:6px; }
+  .ixb-section-head p { text-align:left; }
+  .ixb-table-wrap { overflow:visible; border-top-width:2px; }
+  .ixb-table thead { display:none; }
+  .ixb-table, .ixb-table tbody, .ixb-table tr, .ixb-table th, .ixb-table td { display:block; width:100%; }
+  .ixb-table tr { display:grid; grid-template-columns:1fr 1fr; column-gap:12px; padding:9px 2px 9px; border-bottom:1px solid #e8eaee; }
+  .ixb-table tr.is-korea { background:#f3f7ff; }
+  .ixb-table th.ixb-country { grid-column:1 / -1; display:flex; padding:0 2px 8px; }
+  .ixb-table td { border:0; padding:5px 2px; text-align:left; }
+  .ixb-table td::before { content:attr(data-label); display:block; margin-bottom:2px; font-size:10px; font-weight:600; color:#6b7280; }
+  .ixb-value { font-size:14px; }
+  .ixb-trend { grid-column:1 / -1; display:flex; align-items:center; gap:8px; padding-top:2px; }
+  .ixb-trend::before { margin-bottom:0; }
+  .ixb-trend .ix-spark { width:76px; height:18px; }
+  .ixb-table td { padding:4px 2px; }
+  .ixb-bar { margin-top:3px; height:2px; }
+  .ixb-housing { grid-template-columns:1fr; }
+  .ixb-housing-main { border-right:0; border-bottom:1px solid #e5e7eb; padding:18px 16px 16px; }
+  .ixb-housing-side { padding:16px; }
+  .ixb-housing-figures { gap:20px; }
+  .ixb-housing-spark { max-width:100%; }
+  .ixb-cross { grid-template-columns:1fr; }
+}
+@media (max-width:360px) {
+  .ixh-brand img { width:104px; }
+  .ixh-search { flex:1 1 100%; order:2; min-width:0; margin-left:0; height:32px; }
+  .ixb-tile-value { font-size:20px; }
+  .ixb-tile-foot .ix-spark { width:70px; height:20px; }
+  .ixb-table td { padding:4px 2px; }
+}

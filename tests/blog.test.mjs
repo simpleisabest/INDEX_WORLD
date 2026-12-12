@@ -109,6 +109,8 @@ test('blog: in-body figures and recommendation cards point at real files', () =>
       for (const item of block.items) {
         // 다른 운영자 서비스 안내는 외부 절대 주소를 쓴다(2026-12-10 패밀리 교차 안내).
         if (/^https:\/\/[a-z0-9.-]+(\/|$)/i.test(item.href)) continue;
+        // A contact mail is not a page: 2026-12-13 글 묶음이 문의 메일 링크를 쓴다.
+        if (/^mailto:[^\s@]+@[^\s@]+\.[a-z]{2,}$/i.test(item.href)) continue;
         assert.match(item.href, /^\/(blog|korea|guides|methodology)\/[a-z0-9-]+\/$/, item.href);
       }
     }
@@ -123,7 +125,9 @@ test('blog: in-body figures and recommendation cards point at real files', () =>
 
 test('blog: every guide ships a unique thumbnail and hashtag chips', () => {
   for (const post of blogPosts) {
-    assert.match(post.image.src, /^\/blog\/[a-z0-9-]+\.svg$/, post.slug);
+    // 썸네일은 가벼운 SVG 포스터가 기본이지만, 2026-12-13 글 묶음부터
+    // 생성형 래스터 포스터(jpg/webp)도 같은 자리에 쓰인다.
+    assert.match(post.image.src, /^\/blog\/[a-z0-9-]+\.(svg|jpg|webp)$/, post.slug);
     assert.ok(post.image.alt.length > 10, `${post.slug}: alt`);
     assert.ok(existsSync(`public${post.image.src}`), `${post.slug}: thumbnail missing`);
     assert.ok(post.hashtags.length >= 5 && post.hashtags.length <= 8, `${post.slug}: hashtags`);
