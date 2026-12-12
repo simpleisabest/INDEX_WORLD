@@ -245,7 +245,7 @@ test('the homepage shows the radar with its collection time and licence', async 
   }
 });
 
-test('the radar workflow runs daily at zero cost and deploys through Pages', async () => {
+test('the radar workflow runs daily at zero cost and lets Cloudflare Pages build the push', async () => {
   const file = existsSync(new URL('../.github/workflows/index-world-radar.yml', import.meta.url))
     ? '../.github/workflows/index-world-radar.yml'
     : '../docs/radar-workflow.yml';
@@ -255,6 +255,10 @@ test('the radar workflow runs daily at zero cost and deploys through Pages', asy
   assert.match(workflow, /contents: write/);
   assert.match(workflow, /node scripts\/radar-collect\.mjs/);
   assert.match(workflow, /node --test tests\/radar\.test\.mjs/);
-  assert.match(workflow, /gh workflow run "Deploy INDEX WORLD Pages"/);
+  // 2026-12-12: apex가 Cloudflare Pages로 넘어가며 GitHub Pages 배포 워크플로를 지웠다.
+  // 스냅샷 커밋이 main으로 push되면 Cloudflare Pages GitHub App이 직접 빌드하므로,
+  // 워크플로가 Pages 배포를 다시 부르지 않는다(부르면 실패 메일만 쌓인다).
+  assert.doesNotMatch(workflow, /gh workflow run/);
+  assert.equal(existsSync(new URL('../.github/workflows/preview.yml', import.meta.url)), false);
   assert.doesNotMatch(workflow, /API_KEY|api_key|secrets\.(?!GITHUB_TOKEN)[A-Z_]+/);
 });
