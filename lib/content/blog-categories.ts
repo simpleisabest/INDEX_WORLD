@@ -131,7 +131,7 @@ export const INDEX_CATEGORIES: IndexCategory[] = [
       "바스켓과 가중치를 다뤄요.",
     ],
     keywords: ["소비자물가", "CPI", "물가 바스켓", "체감물가"],
-    posts: ["cpi-basket-weights", "variance-across-categories"],
+    posts: ["cpi-basket-weights", "variance-across-categories", "cpi-vs-gdp-deflator"],
   },
   {
     slug: "core-inflation",
@@ -157,7 +157,7 @@ export const INDEX_CATEGORIES: IndexCategory[] = [
       "기준을 바꿔 읽는 순서를 다뤄요.",
     ],
     keywords: ["성장률", "GDP 성장률", "전기비", "연율"],
-    posts: ["growth-rate-reading"],
+    posts: ["growth-rate-reading", "negative-growth-not-recession"],
   },
   {
     slug: "national-accounts",
@@ -261,7 +261,7 @@ export const INDEX_CATEGORIES: IndexCategory[] = [
       "세 숫자의 관계를 다뤄요.",
     ],
     keywords: ["실업률", "고용률", "경제활동참가율", "고용 지표"],
-    posts: ["unemployment-three-rates", "participation-rate-with-unemployment"],
+    posts: ["unemployment-three-rates", "participation-rate-with-unemployment", "youth-vs-overall-unemployment"],
   },
   {
     slug: "real-wages",
