@@ -975,7 +975,7 @@ body { background:#f3f4f0; }
 .header-share-button:hover, .header-share-button:focus-visible { background:var(--ink); color:var(--paper); outline:none; }
 .header-share-panel { position:absolute; top:calc(100% + 10px); right:-2px; z-index:130; width:196px; padding:14px 14px 12px; display:flex; flex-direction:column; align-items:center; gap:9px; border:1px solid var(--line); border-radius:16px; background:var(--paper); box-shadow:0 18px 40px -26px rgba(0,0,0,.55); text-align:center; }
 .header-share-panel img { display:block; width:148px; height:148px; border-radius:8px; background:#fff; }
-.header-share-panel p { margin:0; color:var(--muted); font-size:10.5px; line-height:1.5; letter-spacing:0; font-weight:500; }
+.header-share-panel p { margin:0; color:var(--muted); font-size:10.5px; line-height:1.5; letter-spacing:0; font-weight:500; word-break:keep-all; }
 .header-share-copy { width:100%; padding:9px 10px; border:1px solid var(--ink); border-radius:999px; background:var(--ink); color:var(--paper); font-size:10px; font-weight:700; letter-spacing:.04em; cursor:pointer; }
 .header-share-copy:hover, .header-share-copy:focus-visible { opacity:.85; outline:none; }
 .header-share-toast { position:fixed; left:50%; bottom:24px; z-index:120; padding:10px 16px; border-radius:999px; background:var(--ink); color:var(--paper); font-size:12px; font-weight:600; opacity:0; pointer-events:none; transform:translate(-50%,12px); transition:opacity .2s ease, transform .2s ease; }
