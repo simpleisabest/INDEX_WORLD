@@ -3,6 +3,7 @@ import { batch3Posts } from "./blog-batch3.ts";
 import { batch4Posts } from "./blog-batch4.ts";
 import { batch5Posts } from "./blog-batch5.ts";
 import { batch6Posts } from "./blog-batch6.ts";
+import { batch7Posts } from "./blog-batch7.ts";
 import { INDEX_CATEGORIES } from "./blog-categories.ts";
 
 // Static editorial content for /blog.
@@ -770,7 +771,7 @@ const basePosts: BlogPost[] = [
   }
 ];
 
-export const blogPosts: BlogPost[] = [...basePosts, ...batch2Posts, ...batch3Posts, ...batch4Posts, ...batch5Posts, ...batch6Posts];
+export const blogPosts: BlogPost[] = [...basePosts, ...batch2Posts, ...batch3Posts, ...batch4Posts, ...batch5Posts, ...batch6Posts, ...batch7Posts];
 
 export function blogPost(slug: string): BlogPost | undefined {
   return blogPosts.find((post) => post.slug === slug);
