@@ -96,7 +96,7 @@ export const gdpVsGni: BlogPost = {
       ]
     },
     {
-      id: "related-terms",
+      id: "companion-indicators",
       heading: "함께 보는 지표",
       blocks: [
           {
