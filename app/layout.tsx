@@ -12,7 +12,8 @@ const adsenseClient = "ca-pub-6775676862232694";
 export const metadata: Metadata = {
   metadataBase: new URL("https://indexworld.app"),
   title: "INDEX WORLD™ | 세상을 숫자로 보다",
-  description: "세계 각국의 데이터를 검색하고 비교하고 발견하는 글로벌 데이터 플랫폼입니다.",
+  description:
+    "세계 각국의 인구·경제·물가·에너지 데이터를 한 화면에서 검색하고 비교하세요. 출처가 확인된 공식 통계만 골라 70개국 숫자를 매일 새로 정리합니다.",
   alternates: { canonical: "/" },
   manifest: `${basePath}/manifest.webmanifest`,
   icons: {
@@ -30,12 +31,28 @@ export const metadata: Metadata = {
     shortcut: `${basePath}/favicon.ico`,
   },
   openGraph: {
-    title: "INDEX WORLD™",
-    description: "세상을 숫자로 보다.",
+    title: "INDEX WORLD™ | 세상을 숫자로 보다",
+    description:
+      "세계 각국의 인구·경제·물가 데이터를 한 화면에서 비교하는 글로벌 데이터 플랫폼 INDEX WORLD™",
     url: "https://indexworld.app",
     siteName: "INDEX WORLD",
     locale: "ko_KR",
     type: "website",
+    images: [
+      {
+        url: `${basePath}/og-image.png`,
+        width: 1200,
+        height: 630,
+        alt: "INDEX WORLD™ — 세계 70개국 숫자를 한 화면에서",
+      },
+    ],
+  },
+  twitter: {
+    card: "summary_large_image",
+    title: "INDEX WORLD™ | 세상을 숫자로 보다",
+    description:
+      "세계 각국의 인구·경제·물가 데이터를 한 화면에서 비교하는 글로벌 데이터 플랫폼 INDEX WORLD™",
+    images: [`${basePath}/og-image.png`],
   },
   verification: { google: "zbncMKizlw8qpzA_Y7dSGXr01WsHIHtzrh2qY7YMnkE" },
   robots: isPreview
