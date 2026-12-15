@@ -2,6 +2,7 @@
 
 import Image from "next/image";
 import { HeaderShareButton } from "@/components/header-share-button";
+import { ThemeToggle } from "@/components/theme-toggle";
 import { shareTextFor } from "@/lib/share-copy";
 
 const basePath = process.env.NEXT_PUBLIC_BASE_PATH ?? "";
@@ -29,6 +30,7 @@ export function SubHeader({ links = [], navLabel = "페이지 메뉴" }: { links
         </nav>
       ) : null}
       <div className="policy-header-actions">
+        <ThemeToggle label="라이트 모드와 다크 모드 전환" />
         <HeaderShareButton label="공유" copied="링크를 복사했습니다" failed="복사하지 못했습니다" title="INDEX WORLD" text={shareTextFor("ko")} />
       </div>
     </header>

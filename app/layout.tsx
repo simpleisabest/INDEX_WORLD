@@ -4,6 +4,7 @@ import { LocaleProvider } from "@/components/locale-provider";
 import { PixelTracker } from "@/components/pixel/pixel-tracker";
 import { ServiceWorkerRegistration } from "@/components/service-worker-registration";
 import { TopBanner } from "@/components/top-banner";
+import { THEME_SCRIPT } from "@/lib/theme-script";
 
 const basePath = process.env.NEXT_PUBLIC_BASE_PATH ?? "";
 const isPreview = basePath === "/preview";
@@ -72,6 +73,9 @@ export default function RootLayout({ children }: Readonly<{ children: React.Reac
       <head>
         {/* 비자이토 통계 허브 — 방문·이탈 집계(stats.bizaito.com). 쿠키·개인정보 없음. */}
         <script async src="https://stats.bizaito.com/t.js" data-site="idx" />
+        {/* 첫 페인트 전에 저장된 테마를 복원한다. 기본은 라이트이며 OS 설정은 따르지 않는다. */}
+        {/* biome-ignore lint/security/noDangerouslySetInnerHtml: 저장된 테마를 복원하는 고정 문자열이며 외부 입력이 들어가지 않는다. */}
+        <script dangerouslySetInnerHTML={{ __html: THEME_SCRIPT }} />
         {!isPreview && <script async src={`https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=${adsenseClient}`} crossOrigin="anonymous" />}
       </head>
       <body>

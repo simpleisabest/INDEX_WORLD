@@ -5,6 +5,7 @@ import { FormEvent } from "react";
 import { useLocale } from "@/components/locale-provider";
 import { LanguagePicker } from "@/components/language-picker";
 import { HeaderShareButton } from "@/components/header-share-button";
+import { ThemeToggle } from "@/components/theme-toggle";
 import { shareTextFor } from "@/lib/share-copy";
 import { validateRadarSnapshot, type RadarEntry, type RadarSnapshot } from "@/lib/radar/core";
 import { radarUnitLabels, type RadarUnit } from "@/lib/radar/specs";
@@ -95,6 +96,7 @@ export function IndexHeader() {
 
         <div className="ixh-actions">
           <LanguagePicker />
+          <ThemeToggle label={t("theme.action")} />
           <HeaderShareButton label={t("share.action")} copied={t("share.copied")} failed={t("share.failed")} title="INDEX WORLD" text={shareTextFor(isKo ? "ko" : "en")} />
         </div>
       </div>
