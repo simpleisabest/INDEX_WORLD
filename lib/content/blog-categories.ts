@@ -248,7 +248,7 @@ export const INDEX_CATEGORIES: IndexCategory[] = [
       "데이터를 비교할 때 확인할 것을 다뤄요.",
     ],
     keywords: ["세계은행 데이터", "최신 연도", "결측값", "국가 비교"],
-    posts: ["world-bank-data-latest-year"],
+    posts: ["world-bank-data-latest-year", "seasonal-adjustment-explained"],
   },
   {
     slug: "employment",
