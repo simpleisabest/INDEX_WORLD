@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" role="img" aria-labelledby="t d">
+  <title id="t">원계열과 계절조정 계열의 차이</title>
+  <desc id="d">원계열은 같은 계절마다 오르내리는 파동을 보이고, 계절조정 계열은 그 파동을 걷어 낸 완만한 흐름을 보인다.</desc>
+  <rect width="1200" height="630" fill="#ffffff"/>
+  <g font-family="system-ui, -apple-system, 'Segoe UI', sans-serif">
+    <text x="80" y="90" font-size="40" font-weight="700" fill="#111827">원계열과 계절조정 계열</text>
+    <text x="80" y="136" font-size="22" fill="#4b5563">같은 지표, 다른 질문 — 규모는 원계열, 흐름은 계절조정</text>
+
+    <line x1="80" y1="540" x2="1120" y2="540" stroke="#d1d5db" stroke-width="2"/>
+    <line x1="80" y1="220" x2="80" y2="540" stroke="#d1d5db" stroke-width="2"/>
+    <g stroke="#eef2f7" stroke-width="1">
+      <line x1="80" y1="300" x2="1120" y2="300"/>
+      <line x1="80" y1="380" x2="1120" y2="380"/>
+      <line x1="80" y1="460" x2="1120" y2="460"/>
+    </g>
+
+    <!-- 원계열: 계절 파동이 큰 선 -->
+    <polyline fill="none" stroke="#9ca3af" stroke-width="4" stroke-linejoin="round"
+      points="100,430 140,380 180,470 220,420 260,500 300,440 340,330 380,470 420,400 460,480 500,410 540,320 580,460 620,390 660,470 700,400 740,310 780,450 820,380 860,460 900,390 940,300 980,440 1020,370 1060,450 1100,380"/>
+    <text x="100" y="580" font-size="20" fill="#6b7280">원계열 — 실제 발생액(계절 변동 포함)</text>
+
+    <!-- 계절조정 계열: 완만한 선 -->
+    <polyline fill="none" stroke="#2563eb" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"
+      points="100,470 180,462 260,455 340,448 420,440 500,432 580,425 660,418 740,410 820,402 900,394 980,386 1060,378 1100,374"/>
+    <text x="100" y="612" font-size="20" fill="#2563eb">계절조정 계열 — 계절 변동을 걷어 낸 흐름</text>
+
+    <g fill="#111827" font-size="18">
+      <text x="820" y="250">계절마다 반복되는 파동은</text>
+      <text x="820" y="278">경기 판단을 흐립니다.</text>
+    </g>
+  </g>
+</svg>
