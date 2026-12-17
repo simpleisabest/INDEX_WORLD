@@ -157,6 +157,16 @@ export const batch10Posts: BlogPost[] = [
             ],
           },
           {
+            type: "links",
+            title: "도움이 필요할 때",
+            items: [
+              { label: "오토액션 — 매일 검색 유입 글이 자동 발행되는 시스템", href: "https://autoaction.site" },
+              { label: "내 사이트 무료 진단 — 100점 만점 점수와 고칠 곳", href: "https://seo100point.com" },
+              { label: "당근 모임 ‘AI·ChatGPT·Codex·Claude’", href: "https://www.daangn.com/kr/group/791226/" },
+              { label: "문의 메일 asizio@naver.com", href: "mailto:asizio@naver.com" },
+            ],
+          },
+          {
             type: "p",
             text: "이 글은 정보 제공을 목적으로 하며 투자 조언이 아닙니다. 수치는 각 기관의 공식 발표 자료를 확인하세요.",
           },
@@ -345,6 +355,16 @@ export const batch10Posts: BlogPost[] = [
             ],
           },
           {
+            type: "links",
+            title: "도움이 필요할 때",
+            items: [
+              { label: "오토액션 — 매일 검색 유입 글이 자동 발행되는 시스템", href: "https://autoaction.site" },
+              { label: "내 사이트 무료 진단 — 100점 만점 점수와 고칠 곳", href: "https://seo100point.com" },
+              { label: "당근 모임 ‘AI·ChatGPT·Codex·Claude’", href: "https://www.daangn.com/kr/group/791226/" },
+              { label: "문의 메일 asizio@naver.com", href: "mailto:asizio@naver.com" },
+            ],
+          },
+          {
             type: "p",
             text: "이 글은 정보 제공을 목적으로 하며 투자 조언이 아닙니다.",
           },
@@ -526,6 +546,16 @@ export const batch10Posts: BlogPost[] = [
               { label: "거시지표를 함께 보는 순서", href: "/blog/macro-indicators-together" },
               { label: "금리 기초 읽기", href: "/blog/interest-rate-basics" },
               { label: "교역조건과 GDI", href: "/blog/terms-of-trade-gdi" },
+            ],
+          },
+          {
+            type: "links",
+            title: "도움이 필요할 때",
+            items: [
+              { label: "오토액션 — 매일 검색 유입 글이 자동 발행되는 시스템", href: "https://autoaction.site" },
+              { label: "내 사이트 무료 진단 — 100점 만점 점수와 고칠 곳", href: "https://seo100point.com" },
+              { label: "당근 모임 ‘AI·ChatGPT·Codex·Claude’", href: "https://www.daangn.com/kr/group/791226/" },
+              { label: "문의 메일 asizio@naver.com", href: "mailto:asizio@naver.com" },
             ],
           },
           {
