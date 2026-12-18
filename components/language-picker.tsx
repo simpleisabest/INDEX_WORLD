@@ -5,7 +5,7 @@ import { useLocale } from "@/components/locale-provider";
 import { flagEmoji, localeEntry, localeFlags, localeNames, searchLocales, type Locale } from "@/lib/i18n/config";
 
 /**
- * 70개 언어 선택기 (2열 + 검색).
+ * 전 세계 언어 선택기 (2열 + 검색).
  *
  * 모든 행은 `국기 + 자국어명 + 나라 이름 + 코드`를 함께 보여 준다. 국기는 레지스트리의
  * ISO 국가 코드에서 계산되므로 국기와 나라가 어긋날 수 없고, 영어·스페인어·아랍어처럼

@@ -29,7 +29,7 @@ export function LocaleProvider({ children }: { children: ReactNode }) {
     setDictionary(nextDictionary);
     setLocaleState(nextLocale);
     document.documentElement.lang = nextLocale;
-    // 70개 언어 중 아랍어·페르시아어·히브리어·우르두어는 오른쪽에서 왼쪽으로 읽는다.
+    // 지원 언어 중 아랍어·페르시아어·히브리어·우르두어는 오른쪽에서 왼쪽으로 읽는다.
     document.documentElement.dir = localeDirections[nextLocale] ?? "ltr";
     // 번역 사전이 없는 언어는 영어 본문으로 폴백한다는 사실을 화면이 알 수 있게 표시한다.
     document.documentElement.dataset.dictionary = hasDictionary(nextLocale) ? "localized" : "english-fallback";

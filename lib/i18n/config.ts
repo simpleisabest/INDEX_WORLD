@@ -1,5 +1,5 @@
 /**
- * 70개 언어 레지스트리 — FIX WORLD와 같은 목록·같은 국기를 쓴다.
+ * 전 세계 언어 레지스트리 — FIX WORLD와 같은 목록·같은 국기를 쓴다.
  *
  * 규칙(대표님 지시): 국기와 나라 이름은 절대 틀리면 안 된다. 그래서 국기 이모지를
  * 손으로 적지 않고, 언어마다 대표 국가의 ISO 3166-1 alpha-2 코드 하나만 두고
@@ -117,7 +117,7 @@ export function hasDictionary(code: string): boolean {
 
 const fold = (value: string) => value.normalize("NFKD").replace(/\p{M}/gu, "").toLowerCase();
 
-/** 자국어명·영어명·코드·나라 이름으로 70개 언어를 검색한다. */
+/** 자국어명·영어명·코드·나라 이름으로 지원 언어를 검색한다. */
 export function searchLocales(query: string): readonly LocaleEntry[] {
   const needle = fold(query.trim());
   if (!needle) return LOCALES;
