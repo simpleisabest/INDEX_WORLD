@@ -18,18 +18,18 @@ export const metadata: Metadata = {
   alternates: { canonical: "/" },
   manifest: `${basePath}/manifest.webmanifest`,
   icons: {
-    // Circular official mark, transparent background: the tab and the Android
-    // install icon show the logo itself, never a black plate behind it.
+    // App-icon mark (navy→royal-blue squircle + globe), 2026-12-19 logo swap.
+    // v= query makes returning browsers pick up the new files past the 7-day icon cache.
     icon: [
-      { url: `${basePath}/favicon.ico`, sizes: "16x16 32x32 48x48" },
-      { url: `${basePath}/icons/favicon-16x16.png`, type: "image/png", sizes: "16x16" },
-      { url: `${basePath}/icons/favicon-32x32.png`, type: "image/png", sizes: "32x32" },
-      { url: `${basePath}/icons/favicon-48x48.png`, type: "image/png", sizes: "48x48" },
-      { url: `${basePath}/icons/app-icon-192.png`, type: "image/png", sizes: "192x192" },
-      { url: `${basePath}/icons/app-icon-512.png`, type: "image/png", sizes: "512x512" },
+      { url: `${basePath}/favicon.ico?v=20261219`, sizes: "16x16 32x32 48x48" },
+      { url: `${basePath}/icons/favicon-16x16.png?v=20261219`, type: "image/png", sizes: "16x16" },
+      { url: `${basePath}/icons/favicon-32x32.png?v=20261219`, type: "image/png", sizes: "32x32" },
+      { url: `${basePath}/icons/favicon-48x48.png?v=20261219`, type: "image/png", sizes: "48x48" },
+      { url: `${basePath}/icons/app-icon-192.png?v=20261219`, type: "image/png", sizes: "192x192" },
+      { url: `${basePath}/icons/app-icon-512.png?v=20261219`, type: "image/png", sizes: "512x512" },
     ],
-    apple: [{ url: `${basePath}/icons/apple-touch-icon.png`, sizes: "180x180", type: "image/png" }],
-    shortcut: `${basePath}/favicon.ico`,
+    apple: [{ url: `${basePath}/icons/apple-touch-icon.png?v=20261219`, sizes: "180x180", type: "image/png" }],
+    shortcut: `${basePath}/favicon.ico?v=20261219`,
   },
   openGraph: {
     title: "INDEX WORLD™ | 세상을 숫자로 보다",
