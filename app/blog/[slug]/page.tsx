@@ -44,6 +44,7 @@ export async function generateMetadata({ params }: PageProps): Promise<Metadata>
       locale: "ko_KR",
       publishedTime: `${post.publishedAt}T09:00:00+09:00`,
       modifiedTime: `${post.revisedAt}T09:00:00+09:00`,
+      images: [{ url: "https://indexworld.app/og-image.png", width: 1200, height: 630, alt: post.title }],
     },
   };
 }
