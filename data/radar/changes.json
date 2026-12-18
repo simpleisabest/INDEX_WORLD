@@ -1,1 +1,1772 @@
-[]
+[
+  {
+    "entry_id": "world_gdp_current_usd",
+    "indicator_code": "NY.GDP.MKTP.CD",
+    "geography": "world",
+    "title": {
+      "ko": "명목 GDP",
+      "en": "GDP (current US$)"
+    },
+    "detected_at": "2026-12-18T00:08:18.069Z",
+    "source_last_updated": "2026-12-16",
+    "kind": "new_release",
+    "period": "2025",
+    "previous_value": null,
+    "value": 118618878739043
+  },
+  {
+    "entry_id": "world_gdp_current_usd",
+    "indicator_code": "NY.GDP.MKTP.CD",
+    "geography": "world",
+    "title": {
+      "ko": "명목 GDP",
+      "en": "GDP (current US$)"
+    },
+    "detected_at": "2026-12-18T00:08:18.069Z",
+    "source_last_updated": "2026-12-16",
+    "kind": "revision",
+    "period": "2022",
+    "previous_value": 102862471365575,
+    "value": 102945962594237
+  },
+  {
+    "entry_id": "world_gdp_current_usd",
+    "indicator_code": "NY.GDP.MKTP.CD",
+    "geography": "world",
+    "title": {
+      "ko": "명목 GDP",
+      "en": "GDP (current US$)"
+    },
+    "detected_at": "2026-12-18T00:08:18.069Z",
+    "source_last_updated": "2026-12-16",
+    "kind": "revision",
+    "period": "2023",
+    "previous_value": 107348614073350,
+    "value": 107497875590360
+  },
+  {
+    "entry_id": "world_gdp_current_usd",
+    "indicator_code": "NY.GDP.MKTP.CD",
+    "geography": "world",
+    "title": {
+      "ko": "명목 GDP",
+      "en": "GDP (current US$)"
+    },
+    "detected_at": "2026-12-18T00:08:18.069Z",
+    "source_last_updated": "2026-12-16",
+    "kind": "revision",
+    "period": "2024",
+    "previous_value": 111669432109121,
+    "value": 111929253908205
+  },
+  {
+    "entry_id": "world_gdp_current_usd",
+    "indicator_code": "NY.GDP.MKTP.CD",
+    "geography": "world",
+    "title": {
+      "ko": "명목 GDP",
+      "en": "GDP (current US$)"
+    },
+    "detected_at": "2026-12-18T00:08:18.069Z",
+    "source_last_updated": "2026-12-16",
+    "kind": "revision",
+    "period": "2025",
+    "previous_value": 118350166039396,
+    "value": 118618878739043
+  },
+  {
+    "entry_id": "korea_gdp_current_usd",
+    "indicator_code": "NY.GDP.MKTP.CD",
+    "geography": "korea",
+    "title": {
+      "ko": "명목 GDP",
+      "en": "GDP (current US$)"
+    },
+    "detected_at": "2026-12-18T00:08:18.069Z",
+    "source_last_updated": "2026-12-16",
+    "kind": "new_release",
+    "period": "2025",
+    "previous_value": null,
+    "value": 1881747723984.24
+  },
+  {
+    "entry_id": "korea_gdp_current_usd",
+    "indicator_code": "NY.GDP.MKTP.CD",
+    "geography": "korea",
+    "title": {
+      "ko": "명목 GDP",
+      "en": "GDP (current US$)"
+    },
+    "detected_at": "2026-12-18T00:08:18.069Z",
+    "source_last_updated": "2026-12-16",
+    "kind": "revision",
+    "period": "2022",
+    "previous_value": 1799363116866.52,
+    "value": 1802760469705.1
+  },
+  {
+    "entry_id": "korea_gdp_current_usd",
+    "indicator_code": "NY.GDP.MKTP.CD",
+    "geography": "korea",
+    "title": {
+      "ko": "명목 GDP",
+      "en": "GDP (current US$)"
+    },
+    "detected_at": "2026-12-18T00:08:18.069Z",
+    "source_last_updated": "2026-12-16",
+    "kind": "revision",
+    "period": "2023",
+    "previous_value": 1844800934391.54,
+    "value": 1843949565833.44
+  },
+  {
+    "entry_id": "korea_gdp_current_usd",
+    "indicator_code": "NY.GDP.MKTP.CD",
+    "geography": "korea",
+    "title": {
+      "ko": "명목 GDP",
+      "en": "GDP (current US$)"
+    },
+    "detected_at": "2026-12-18T00:08:18.069Z",
+    "source_last_updated": "2026-12-16",
+    "kind": "revision",
+    "period": "2024",
+    "previous_value": 1875388209406.8,
+    "value": 1880776895571.65
+  },
+  {
+    "entry_id": "korea_gdp_current_usd",
+    "indicator_code": "NY.GDP.MKTP.CD",
+    "geography": "korea",
+    "title": {
+      "ko": "명목 GDP",
+      "en": "GDP (current US$)"
+    },
+    "detected_at": "2026-12-18T00:08:18.069Z",
+    "source_last_updated": "2026-12-16",
+    "kind": "revision",
+    "period": "2025",
+    "previous_value": 1872374961553.15,
+    "value": 1881747723984.24
+  },
+  {
+    "entry_id": "world_gdp_per_capita_current_usd",
+    "indicator_code": "NY.GDP.PCAP.CD",
+    "geography": "world",
+    "title": {
+      "ko": "1인당 GDP",
+      "en": "GDP per capita (current US$)"
+    },
+    "detected_at": "2026-12-18T00:08:18.069Z",
+    "source_last_updated": "2026-12-16",
+    "kind": "new_release",
+    "period": "2025",
+    "previous_value": null,
+    "value": 14436.9131403132
+  },
+  {
+    "entry_id": "world_gdp_per_capita_current_usd",
+    "indicator_code": "NY.GDP.PCAP.CD",
+    "geography": "world",
+    "title": {
+      "ko": "1인당 GDP",
+      "en": "GDP per capita (current US$)"
+    },
+    "detected_at": "2026-12-18T00:08:18.069Z",
+    "source_last_updated": "2026-12-16",
+    "kind": "revision",
+    "period": "2022",
+    "previous_value": 12876.2377124072,
+    "value": 12885.3637474586
+  },
+  {
+    "entry_id": "world_gdp_per_capita_current_usd",
+    "indicator_code": "NY.GDP.PCAP.CD",
+    "geography": "world",
+    "title": {
+      "ko": "1인당 GDP",
+      "en": "GDP per capita (current US$)"
+    },
+    "detected_at": "2026-12-18T00:08:18.069Z",
+    "source_last_updated": "2026-12-16",
+    "kind": "revision",
+    "period": "2023",
+    "previous_value": 13313.8575826001,
+    "value": 13330.3927191823
+  },
+  {
+    "entry_id": "world_gdp_per_capita_current_usd",
+    "indicator_code": "NY.GDP.PCAP.CD",
+    "geography": "world",
+    "title": {
+      "ko": "1인당 GDP",
+      "en": "GDP per capita (current US$)"
+    },
+    "detected_at": "2026-12-18T00:08:18.069Z",
+    "source_last_updated": "2026-12-16",
+    "kind": "revision",
+    "period": "2024",
+    "previous_value": 13717.0909956338,
+    "value": 13747.007461383
+  },
+  {
+    "entry_id": "world_gdp_per_capita_current_usd",
+    "indicator_code": "NY.GDP.PCAP.CD",
+    "geography": "world",
+    "title": {
+      "ko": "1인당 GDP",
+      "en": "GDP per capita (current US$)"
+    },
+    "detected_at": "2026-12-18T00:08:18.069Z",
+    "source_last_updated": "2026-12-16",
+    "kind": "revision",
+    "period": "2025",
+    "previous_value": 14405.8484595528,
+    "value": 14436.9131403132
+  },
+  {
+    "entry_id": "korea_gdp_per_capita_current_usd",
+    "indicator_code": "NY.GDP.PCAP.CD",
+    "geography": "korea",
+    "title": {
+      "ko": "1인당 GDP",
+      "en": "GDP per capita (current US$)"
+    },
+    "detected_at": "2026-12-18T00:08:18.069Z",
+    "source_last_updated": "2026-12-16",
+    "kind": "new_release",
+    "period": "2025",
+    "previous_value": null,
+    "value": 36408.3118507925
+  },
+  {
+    "entry_id": "korea_gdp_per_capita_current_usd",
+    "indicator_code": "NY.GDP.PCAP.CD",
+    "geography": "korea",
+    "title": {
+      "ko": "1인당 GDP",
+      "en": "GDP per capita (current US$)"
+    },
+    "detected_at": "2026-12-18T00:08:18.069Z",
+    "source_last_updated": "2026-12-16",
+    "kind": "revision",
+    "period": "2022",
+    "previous_value": 34822.4048404971,
+    "value": 34888.1525457946
+  },
+  {
+    "entry_id": "korea_gdp_per_capita_current_usd",
+    "indicator_code": "NY.GDP.PCAP.CD",
+    "geography": "korea",
+    "title": {
+      "ko": "1인당 GDP",
+      "en": "GDP per capita (current US$)"
+    },
+    "detected_at": "2026-12-18T00:08:18.069Z",
+    "source_last_updated": "2026-12-16",
+    "kind": "revision",
+    "period": "2023",
+    "previous_value": 35674.095995632,
+    "value": 35657.6325371074
+  },
+  {
+    "entry_id": "korea_gdp_per_capita_current_usd",
+    "indicator_code": "NY.GDP.PCAP.CD",
+    "geography": "korea",
+    "title": {
+      "ko": "1인당 GDP",
+      "en": "GDP per capita (current US$)"
+    },
+    "detected_at": "2026-12-18T00:08:18.069Z",
+    "source_last_updated": "2026-12-16",
+    "kind": "revision",
+    "period": "2024",
+    "previous_value": 36238.639908315,
+    "value": 36342.7669666634
+  },
+  {
+    "entry_id": "korea_gdp_per_capita_current_usd",
+    "indicator_code": "NY.GDP.PCAP.CD",
+    "geography": "korea",
+    "title": {
+      "ko": "1인당 GDP",
+      "en": "GDP per capita (current US$)"
+    },
+    "detected_at": "2026-12-18T00:08:18.069Z",
+    "source_last_updated": "2026-12-16",
+    "kind": "revision",
+    "period": "2025",
+    "previous_value": 36226.9663637512,
+    "value": 36408.3118507925
+  },
+  {
+    "entry_id": "world_gdp_growth_annual",
+    "indicator_code": "NY.GDP.MKTP.KD.ZG",
+    "geography": "world",
+    "title": {
+      "ko": "경제성장률",
+      "en": "GDP growth"
+    },
+    "detected_at": "2026-12-18T00:08:18.069Z",
+    "source_last_updated": "2026-12-16",
+    "kind": "new_release",
+    "period": "2025",
+    "previous_value": null,
+    "value": 2.94930181793272
+  },
+  {
+    "entry_id": "world_gdp_growth_annual",
+    "indicator_code": "NY.GDP.MKTP.KD.ZG",
+    "geography": "world",
+    "title": {
+      "ko": "경제성장률",
+      "en": "GDP growth"
+    },
+    "detected_at": "2026-12-18T00:08:18.069Z",
+    "source_last_updated": "2026-12-16",
+    "kind": "revision",
+    "period": "2022",
+    "previous_value": 3.44001097265658,
+    "value": 3.45755895562081
+  },
+  {
+    "entry_id": "world_gdp_growth_annual",
+    "indicator_code": "NY.GDP.MKTP.KD.ZG",
+    "geography": "world",
+    "title": {
+      "ko": "경제성장률",
+      "en": "GDP growth"
+    },
+    "detected_at": "2026-12-18T00:08:18.069Z",
+    "source_last_updated": "2026-12-16",
+    "kind": "revision",
+    "period": "2023",
+    "previous_value": 2.85938493335971,
+    "value": 2.86043018935295
+  },
+  {
+    "entry_id": "world_gdp_growth_annual",
+    "indicator_code": "NY.GDP.MKTP.KD.ZG",
+    "geography": "world",
+    "title": {
+      "ko": "경제성장률",
+      "en": "GDP growth"
+    },
+    "detected_at": "2026-12-18T00:08:18.069Z",
+    "source_last_updated": "2026-12-16",
+    "kind": "revision",
+    "period": "2024",
+    "previous_value": 2.90001340156711,
+    "value": 2.98309191782802
+  },
+  {
+    "entry_id": "world_gdp_growth_annual",
+    "indicator_code": "NY.GDP.MKTP.KD.ZG",
+    "geography": "world",
+    "title": {
+      "ko": "경제성장률",
+      "en": "GDP growth"
+    },
+    "detected_at": "2026-12-18T00:08:18.069Z",
+    "source_last_updated": "2026-12-16",
+    "kind": "revision",
+    "period": "2025",
+    "previous_value": 2.92127318539153,
+    "value": 2.94930181793272
+  },
+  {
+    "entry_id": "korea_gdp_growth_annual",
+    "indicator_code": "NY.GDP.MKTP.KD.ZG",
+    "geography": "korea",
+    "title": {
+      "ko": "경제성장률",
+      "en": "GDP growth"
+    },
+    "detected_at": "2026-12-18T00:08:18.069Z",
+    "source_last_updated": "2026-12-16",
+    "kind": "new_release",
+    "period": "2025",
+    "previous_value": null,
+    "value": 1.13903989041719
+  },
+  {
+    "entry_id": "korea_gdp_growth_annual",
+    "indicator_code": "NY.GDP.MKTP.KD.ZG",
+    "geography": "korea",
+    "title": {
+      "ko": "경제성장률",
+      "en": "GDP growth"
+    },
+    "detected_at": "2026-12-18T00:08:18.069Z",
+    "source_last_updated": "2026-12-16",
+    "kind": "revision",
+    "period": "2022",
+    "previous_value": 2.72756456708991,
+    "value": 2.90863775204883
+  },
+  {
+    "entry_id": "korea_gdp_growth_annual",
+    "indicator_code": "NY.GDP.MKTP.KD.ZG",
+    "geography": "korea",
+    "title": {
+      "ko": "경제성장률",
+      "en": "GDP growth"
+    },
+    "detected_at": "2026-12-18T00:08:18.069Z",
+    "source_last_updated": "2026-12-16",
+    "kind": "revision",
+    "period": "2023",
+    "previous_value": 1.58301467403629,
+    "value": 1.48249535288623
+  },
+  {
+    "entry_id": "korea_gdp_growth_annual",
+    "indicator_code": "NY.GDP.MKTP.KD.ZG",
+    "geography": "korea",
+    "title": {
+      "ko": "경제성장률",
+      "en": "GDP growth"
+    },
+    "detected_at": "2026-12-18T00:08:18.069Z",
+    "source_last_updated": "2026-12-16",
+    "kind": "revision",
+    "period": "2024",
+    "previous_value": 2.00361101838986,
+    "value": 2.19314603044359
+  },
+  {
+    "entry_id": "korea_gdp_growth_annual",
+    "indicator_code": "NY.GDP.MKTP.KD.ZG",
+    "geography": "korea",
+    "title": {
+      "ko": "경제성장률",
+      "en": "GDP growth"
+    },
+    "detected_at": "2026-12-18T00:08:18.069Z",
+    "source_last_updated": "2026-12-16",
+    "kind": "revision",
+    "period": "2025",
+    "previous_value": 1.00701840291242,
+    "value": 1.13903989041719
+  },
+  {
+    "entry_id": "world_inflation_cpi_annual",
+    "indicator_code": "FP.CPI.TOTL.ZG",
+    "geography": "world",
+    "title": {
+      "ko": "소비자물가 상승률",
+      "en": "Consumer price inflation"
+    },
+    "detected_at": "2026-12-18T00:08:18.069Z",
+    "source_last_updated": "2026-12-16",
+    "kind": "new_release",
+    "period": "2025",
+    "previous_value": null,
+    "value": 3.17253034260247
+  },
+  {
+    "entry_id": "world_inflation_cpi_annual",
+    "indicator_code": "FP.CPI.TOTL.ZG",
+    "geography": "world",
+    "title": {
+      "ko": "소비자물가 상승률",
+      "en": "Consumer price inflation"
+    },
+    "detected_at": "2026-12-18T00:08:18.069Z",
+    "source_last_updated": "2026-12-16",
+    "kind": "revision",
+    "period": "2021",
+    "previous_value": 3.4676759410803,
+    "value": 3.49505757399448
+  },
+  {
+    "entry_id": "world_inflation_cpi_annual",
+    "indicator_code": "FP.CPI.TOTL.ZG",
+    "geography": "world",
+    "title": {
+      "ko": "소비자물가 상승률",
+      "en": "Consumer price inflation"
+    },
+    "detected_at": "2026-12-18T00:08:18.069Z",
+    "source_last_updated": "2026-12-16",
+    "kind": "revision",
+    "period": "2022",
+    "previous_value": 8.00279982052121,
+    "value": 8.16059031991844
+  },
+  {
+    "entry_id": "world_inflation_cpi_annual",
+    "indicator_code": "FP.CPI.TOTL.ZG",
+    "geography": "world",
+    "title": {
+      "ko": "소비자물가 상승률",
+      "en": "Consumer price inflation"
+    },
+    "detected_at": "2026-12-18T00:08:18.069Z",
+    "source_last_updated": "2026-12-16",
+    "kind": "revision",
+    "period": "2024",
+    "previous_value": 3.01447576977999,
+    "value": 3.06587783058698
+  },
+  {
+    "entry_id": "world_inflation_cpi_annual",
+    "indicator_code": "FP.CPI.TOTL.ZG",
+    "geography": "world",
+    "title": {
+      "ko": "소비자물가 상승률",
+      "en": "Consumer price inflation"
+    },
+    "detected_at": "2026-12-18T00:08:18.069Z",
+    "source_last_updated": "2026-12-16",
+    "kind": "revision",
+    "period": "2025",
+    "previous_value": 3.04141321556539,
+    "value": 3.17253034260247
+  },
+  {
+    "entry_id": "korea_inflation_cpi_annual",
+    "indicator_code": "FP.CPI.TOTL.ZG",
+    "geography": "korea",
+    "title": {
+      "ko": "소비자물가 상승률",
+      "en": "Consumer price inflation"
+    },
+    "detected_at": "2026-12-18T00:08:18.069Z",
+    "source_last_updated": "2026-12-16",
+    "kind": "new_release",
+    "period": "2025",
+    "previous_value": null,
+    "value": 2.12309421458659
+  },
+  {
+    "entry_id": "world_trade_share_of_gdp",
+    "indicator_code": "NE.TRD.GNFS.ZS",
+    "geography": "world",
+    "title": {
+      "ko": "무역 비중",
+      "en": "Trade (% of GDP)"
+    },
+    "detected_at": "2026-12-18T00:08:18.069Z",
+    "source_last_updated": "2026-12-16",
+    "kind": "new_release",
+    "period": "2025",
+    "previous_value": null,
+    "value": 69.7192159586291
+  },
+  {
+    "entry_id": "world_trade_share_of_gdp",
+    "indicator_code": "NE.TRD.GNFS.ZS",
+    "geography": "world",
+    "title": {
+      "ko": "무역 비중",
+      "en": "Trade (% of GDP)"
+    },
+    "detected_at": "2026-12-18T00:08:18.069Z",
+    "source_last_updated": "2026-12-16",
+    "kind": "revision",
+    "period": "2022",
+    "previous_value": 62.1470721214396,
+    "value": 62.1488983183731
+  },
+  {
+    "entry_id": "world_trade_share_of_gdp",
+    "indicator_code": "NE.TRD.GNFS.ZS",
+    "geography": "world",
+    "title": {
+      "ko": "무역 비중",
+      "en": "Trade (% of GDP)"
+    },
+    "detected_at": "2026-12-18T00:08:18.069Z",
+    "source_last_updated": "2026-12-16",
+    "kind": "revision",
+    "period": "2023",
+    "previous_value": 58.0658951471515,
+    "value": 58.0390564987088
+  },
+  {
+    "entry_id": "world_trade_share_of_gdp",
+    "indicator_code": "NE.TRD.GNFS.ZS",
+    "geography": "world",
+    "title": {
+      "ko": "무역 비중",
+      "en": "Trade (% of GDP)"
+    },
+    "detected_at": "2026-12-18T00:08:18.069Z",
+    "source_last_updated": "2026-12-16",
+    "kind": "revision",
+    "period": "2024",
+    "previous_value": 56.7228465365693,
+    "value": 57.4262464420788
+  },
+  {
+    "entry_id": "world_trade_share_of_gdp",
+    "indicator_code": "NE.TRD.GNFS.ZS",
+    "geography": "world",
+    "title": {
+      "ko": "무역 비중",
+      "en": "Trade (% of GDP)"
+    },
+    "detected_at": "2026-12-18T00:08:18.069Z",
+    "source_last_updated": "2026-12-16",
+    "kind": "revision",
+    "period": "2025",
+    "previous_value": 68.4920790757033,
+    "value": 69.7192159586291
+  },
+  {
+    "entry_id": "korea_trade_share_of_gdp",
+    "indicator_code": "NE.TRD.GNFS.ZS",
+    "geography": "korea",
+    "title": {
+      "ko": "무역 비중",
+      "en": "Trade (% of GDP)"
+    },
+    "detected_at": "2026-12-18T00:08:18.069Z",
+    "source_last_updated": "2026-12-16",
+    "kind": "new_release",
+    "period": "2025",
+    "previous_value": null,
+    "value": 86.5088355148709
+  },
+  {
+    "entry_id": "korea_trade_share_of_gdp",
+    "indicator_code": "NE.TRD.GNFS.ZS",
+    "geography": "korea",
+    "title": {
+      "ko": "무역 비중",
+      "en": "Trade (% of GDP)"
+    },
+    "detected_at": "2026-12-18T00:08:18.069Z",
+    "source_last_updated": "2026-12-16",
+    "kind": "revision",
+    "period": "2022",
+    "previous_value": 90.5851475278549,
+    "value": 90.9501114395046
+  },
+  {
+    "entry_id": "korea_trade_share_of_gdp",
+    "indicator_code": "NE.TRD.GNFS.ZS",
+    "geography": "korea",
+    "title": {
+      "ko": "무역 비중",
+      "en": "Trade (% of GDP)"
+    },
+    "detected_at": "2026-12-18T00:08:18.069Z",
+    "source_last_updated": "2026-12-16",
+    "kind": "revision",
+    "period": "2023",
+    "previous_value": 82.2580090716629,
+    "value": 82.1185152301332
+  },
+  {
+    "entry_id": "korea_trade_share_of_gdp",
+    "indicator_code": "NE.TRD.GNFS.ZS",
+    "geography": "korea",
+    "title": {
+      "ko": "무역 비중",
+      "en": "Trade (% of GDP)"
+    },
+    "detected_at": "2026-12-18T00:08:18.069Z",
+    "source_last_updated": "2026-12-16",
+    "kind": "revision",
+    "period": "2024",
+    "previous_value": 84.6424951192038,
+    "value": 85.0904892831858
+  },
+  {
+    "entry_id": "korea_trade_share_of_gdp",
+    "indicator_code": "NE.TRD.GNFS.ZS",
+    "geography": "korea",
+    "title": {
+      "ko": "무역 비중",
+      "en": "Trade (% of GDP)"
+    },
+    "detected_at": "2026-12-18T00:08:18.069Z",
+    "source_last_updated": "2026-12-16",
+    "kind": "revision",
+    "period": "2025",
+    "previous_value": 86.3616006442431,
+    "value": 86.5088355148709
+  },
+  {
+    "entry_id": "world_wdi_population_total",
+    "indicator_code": "SP.POP.TOTL",
+    "geography": "world",
+    "title": {
+      "ko": "총인구",
+      "en": "Total population"
+    },
+    "detected_at": "2026-12-18T00:08:18.069Z",
+    "source_last_updated": "2026-12-16",
+    "kind": "new_release",
+    "period": "2025",
+    "previous_value": null,
+    "value": 8216360214
+  },
+  {
+    "entry_id": "world_wdi_population_total",
+    "indicator_code": "SP.POP.TOTL",
+    "geography": "world",
+    "title": {
+      "ko": "총인구",
+      "en": "Total population"
+    },
+    "detected_at": "2026-12-18T00:08:18.069Z",
+    "source_last_updated": "2026-12-16",
+    "kind": "revision",
+    "period": "2022",
+    "previous_value": 7988550201,
+    "value": 7989371865
+  },
+  {
+    "entry_id": "world_wdi_population_total",
+    "indicator_code": "SP.POP.TOTL",
+    "geography": "world",
+    "title": {
+      "ko": "총인구",
+      "en": "Total population"
+    },
+    "detected_at": "2026-12-18T00:08:18.069Z",
+    "source_last_updated": "2026-12-16",
+    "kind": "revision",
+    "period": "2023",
+    "previous_value": 8062923417,
+    "value": 8064119179
+  },
+  {
+    "entry_id": "world_wdi_population_total",
+    "indicator_code": "SP.POP.TOTL",
+    "geography": "world",
+    "title": {
+      "ko": "총인구",
+      "en": "Total population"
+    },
+    "detected_at": "2026-12-18T00:08:18.069Z",
+    "source_last_updated": "2026-12-16",
+    "kind": "revision",
+    "period": "2024",
+    "previous_value": 8140897523,
+    "value": 8142081411
+  },
+  {
+    "entry_id": "world_wdi_population_total",
+    "indicator_code": "SP.POP.TOTL",
+    "geography": "world",
+    "title": {
+      "ko": "총인구",
+      "en": "Total population"
+    },
+    "detected_at": "2026-12-18T00:08:18.069Z",
+    "source_last_updated": "2026-12-16",
+    "kind": "revision",
+    "period": "2025",
+    "previous_value": 8215424893,
+    "value": 8216360214
+  },
+  {
+    "entry_id": "korea_urban_population_share",
+    "indicator_code": "SP.URB.TOTL.IN.ZS",
+    "geography": "korea",
+    "title": {
+      "ko": "도시인구 비율",
+      "en": "Urban population share"
+    },
+    "detected_at": "2026-12-18T00:08:18.069Z",
+    "source_last_updated": "2026-12-16",
+    "kind": "new_release",
+    "period": "2025",
+    "previous_value": null,
+    "value": 81.1740263306674
+  },
+  {
+    "entry_id": "world_life_expectancy_at_birth",
+    "indicator_code": "SP.DYN.LE00.IN",
+    "geography": "world",
+    "title": {
+      "ko": "기대수명",
+      "en": "Life expectancy at birth"
+    },
+    "detected_at": "2026-12-18T00:08:18.069Z",
+    "source_last_updated": "2026-12-16",
+    "kind": "new_release",
+    "period": "2024",
+    "previous_value": null,
+    "value": 73.4830732048507
+  },
+  {
+    "entry_id": "world_life_expectancy_at_birth",
+    "indicator_code": "SP.DYN.LE00.IN",
+    "geography": "world",
+    "title": {
+      "ko": "기대수명",
+      "en": "Life expectancy at birth"
+    },
+    "detected_at": "2026-12-18T00:08:18.069Z",
+    "source_last_updated": "2026-12-16",
+    "kind": "revision",
+    "period": "2021",
+    "previous_value": 71.2160780260296,
+    "value": 71.2164693463275
+  },
+  {
+    "entry_id": "world_life_expectancy_at_birth",
+    "indicator_code": "SP.DYN.LE00.IN",
+    "geography": "world",
+    "title": {
+      "ko": "기대수명",
+      "en": "Life expectancy at birth"
+    },
+    "detected_at": "2026-12-18T00:08:18.069Z",
+    "source_last_updated": "2026-12-16",
+    "kind": "revision",
+    "period": "2022",
+    "previous_value": 72.9689585478052,
+    "value": 72.9697343561482
+  },
+  {
+    "entry_id": "world_life_expectancy_at_birth",
+    "indicator_code": "SP.DYN.LE00.IN",
+    "geography": "world",
+    "title": {
+      "ko": "기대수명",
+      "en": "Life expectancy at birth"
+    },
+    "detected_at": "2026-12-18T00:08:18.069Z",
+    "source_last_updated": "2026-12-16",
+    "kind": "revision",
+    "period": "2023",
+    "previous_value": 73.3302230276375,
+    "value": 73.3314470316846
+  },
+  {
+    "entry_id": "world_life_expectancy_at_birth",
+    "indicator_code": "SP.DYN.LE00.IN",
+    "geography": "world",
+    "title": {
+      "ko": "기대수명",
+      "en": "Life expectancy at birth"
+    },
+    "detected_at": "2026-12-18T00:08:18.069Z",
+    "source_last_updated": "2026-12-16",
+    "kind": "revision",
+    "period": "2024",
+    "previous_value": 73.4818184164654,
+    "value": 73.4830732048507
+  },
+  {
+    "entry_id": "korea_life_expectancy_at_birth",
+    "indicator_code": "SP.DYN.LE00.IN",
+    "geography": "korea",
+    "title": {
+      "ko": "기대수명",
+      "en": "Life expectancy at birth"
+    },
+    "detected_at": "2026-12-18T00:08:18.069Z",
+    "source_last_updated": "2026-12-16",
+    "kind": "new_release",
+    "period": "2024",
+    "previous_value": null,
+    "value": 83.6292682926829
+  },
+  {
+    "entry_id": "world_internet_users_share",
+    "indicator_code": "IT.NET.USER.ZS",
+    "geography": "world",
+    "title": {
+      "ko": "인터넷 사용자 비율",
+      "en": "Internet users"
+    },
+    "detected_at": "2026-12-18T00:08:18.069Z",
+    "source_last_updated": "2026-12-16",
+    "kind": "new_release",
+    "period": "2025",
+    "previous_value": null,
+    "value": 74.1
+  },
+  {
+    "entry_id": "world_internet_users_share",
+    "indicator_code": "IT.NET.USER.ZS",
+    "geography": "world",
+    "title": {
+      "ko": "인터넷 사용자 비율",
+      "en": "Internet users"
+    },
+    "detected_at": "2026-12-18T00:08:18.069Z",
+    "source_last_updated": "2026-12-16",
+    "kind": "revision",
+    "period": "2022",
+    "previous_value": 67,
+    "value": 67.5
+  },
+  {
+    "entry_id": "world_internet_users_share",
+    "indicator_code": "IT.NET.USER.ZS",
+    "geography": "world",
+    "title": {
+      "ko": "인터넷 사용자 비율",
+      "en": "Internet users"
+    },
+    "detected_at": "2026-12-18T00:08:18.069Z",
+    "source_last_updated": "2026-12-16",
+    "kind": "revision",
+    "period": "2023",
+    "previous_value": 69.2,
+    "value": 70.2
+  },
+  {
+    "entry_id": "world_internet_users_share",
+    "indicator_code": "IT.NET.USER.ZS",
+    "geography": "world",
+    "title": {
+      "ko": "인터넷 사용자 비율",
+      "en": "Internet users"
+    },
+    "detected_at": "2026-12-18T00:08:18.069Z",
+    "source_last_updated": "2026-12-16",
+    "kind": "revision",
+    "period": "2024",
+    "previous_value": 71.2,
+    "value": 72.3
+  },
+  {
+    "entry_id": "world_internet_users_share",
+    "indicator_code": "IT.NET.USER.ZS",
+    "geography": "world",
+    "title": {
+      "ko": "인터넷 사용자 비율",
+      "en": "Internet users"
+    },
+    "detected_at": "2026-12-18T00:08:18.069Z",
+    "source_last_updated": "2026-12-16",
+    "kind": "revision",
+    "period": "2025",
+    "previous_value": 73.6,
+    "value": 74.1
+  },
+  {
+    "entry_id": "korea_internet_users_share",
+    "indicator_code": "IT.NET.USER.ZS",
+    "geography": "korea",
+    "title": {
+      "ko": "인터넷 사용자 비율",
+      "en": "Internet users"
+    },
+    "detected_at": "2026-12-18T00:08:18.069Z",
+    "source_last_updated": "2026-12-16",
+    "kind": "new_release",
+    "period": "2025",
+    "previous_value": null,
+    "value": 96.09182149
+  },
+  {
+    "entry_id": "korea_internet_users_share",
+    "indicator_code": "IT.NET.USER.ZS",
+    "geography": "korea",
+    "title": {
+      "ko": "인터넷 사용자 비율",
+      "en": "Internet users"
+    },
+    "detected_at": "2026-12-18T00:08:18.069Z",
+    "source_last_updated": "2026-12-16",
+    "kind": "new_observation",
+    "period": "2025",
+    "previous_value": 97.89563777,
+    "value": 96.09182149
+  },
+  {
+    "entry_id": "korea_internet_users_share",
+    "indicator_code": "IT.NET.USER.ZS",
+    "geography": "korea",
+    "title": {
+      "ko": "인터넷 사용자 비율",
+      "en": "Internet users"
+    },
+    "detected_at": "2026-12-18T00:08:18.069Z",
+    "source_last_updated": "2026-12-16",
+    "kind": "removed_observation",
+    "period": "2000",
+    "previous_value": 44.7,
+    "value": null
+  },
+  {
+    "entry_id": "world_mobile_subscriptions_per_100",
+    "indicator_code": "IT.CEL.SETS.P2",
+    "geography": "world",
+    "title": {
+      "ko": "이동통신 가입",
+      "en": "Mobile subscriptions"
+    },
+    "detected_at": "2026-12-18T00:08:18.069Z",
+    "source_last_updated": "2026-12-16",
+    "kind": "new_release",
+    "period": "2025",
+    "previous_value": null,
+    "value": 112.6
+  },
+  {
+    "entry_id": "world_mobile_subscriptions_per_100",
+    "indicator_code": "IT.CEL.SETS.P2",
+    "geography": "world",
+    "title": {
+      "ko": "이동통신 가입",
+      "en": "Mobile subscriptions"
+    },
+    "detected_at": "2026-12-18T00:08:18.069Z",
+    "source_last_updated": "2026-12-16",
+    "kind": "revision",
+    "period": "2020",
+    "previous_value": 104.8,
+    "value": 104.9
+  },
+  {
+    "entry_id": "world_mobile_subscriptions_per_100",
+    "indicator_code": "IT.CEL.SETS.P2",
+    "geography": "world",
+    "title": {
+      "ko": "이동통신 가입",
+      "en": "Mobile subscriptions"
+    },
+    "detected_at": "2026-12-18T00:08:18.069Z",
+    "source_last_updated": "2026-12-16",
+    "kind": "revision",
+    "period": "2023",
+    "previous_value": 109.8,
+    "value": 109.9
+  },
+  {
+    "entry_id": "world_mobile_subscriptions_per_100",
+    "indicator_code": "IT.CEL.SETS.P2",
+    "geography": "world",
+    "title": {
+      "ko": "이동통신 가입",
+      "en": "Mobile subscriptions"
+    },
+    "detected_at": "2026-12-18T00:08:18.069Z",
+    "source_last_updated": "2026-12-16",
+    "kind": "revision",
+    "period": "2024",
+    "previous_value": 110.4,
+    "value": 110.5
+  },
+  {
+    "entry_id": "world_mobile_subscriptions_per_100",
+    "indicator_code": "IT.CEL.SETS.P2",
+    "geography": "world",
+    "title": {
+      "ko": "이동통신 가입",
+      "en": "Mobile subscriptions"
+    },
+    "detected_at": "2026-12-18T00:08:18.069Z",
+    "source_last_updated": "2026-12-16",
+    "kind": "revision",
+    "period": "2025",
+    "previous_value": 111.5,
+    "value": 112.6
+  },
+  {
+    "entry_id": "korea_mobile_subscriptions_per_100",
+    "indicator_code": "IT.CEL.SETS.P2",
+    "geography": "korea",
+    "title": {
+      "ko": "이동통신 가입",
+      "en": "Mobile subscriptions"
+    },
+    "detected_at": "2026-12-18T00:08:18.069Z",
+    "source_last_updated": "2026-12-16",
+    "kind": "new_release",
+    "period": "2025",
+    "previous_value": null,
+    "value": 180.722206806201
+  },
+  {
+    "entry_id": "korea_mobile_subscriptions_per_100",
+    "indicator_code": "IT.CEL.SETS.P2",
+    "geography": "korea",
+    "title": {
+      "ko": "이동통신 가입",
+      "en": "Mobile subscriptions"
+    },
+    "detected_at": "2026-12-18T00:08:18.069Z",
+    "source_last_updated": "2026-12-16",
+    "kind": "new_observation",
+    "period": "2025",
+    "previous_value": 172.520241179065,
+    "value": 180.722206806201
+  },
+  {
+    "entry_id": "korea_mobile_subscriptions_per_100",
+    "indicator_code": "IT.CEL.SETS.P2",
+    "geography": "korea",
+    "title": {
+      "ko": "이동통신 가입",
+      "en": "Mobile subscriptions"
+    },
+    "detected_at": "2026-12-18T00:08:18.069Z",
+    "source_last_updated": "2026-12-16",
+    "kind": "removed_observation",
+    "period": "2000",
+    "previous_value": 57.3408437262605,
+    "value": null
+  },
+  {
+    "entry_id": "world_fixed_broadband_per_100",
+    "indicator_code": "IT.NET.BBND.P2",
+    "geography": "world",
+    "title": {
+      "ko": "유선 초고속 인터넷",
+      "en": "Fixed broadband subscriptions"
+    },
+    "detected_at": "2026-12-18T00:08:18.069Z",
+    "source_last_updated": "2026-12-16",
+    "kind": "new_release",
+    "period": "2025",
+    "previous_value": null,
+    "value": 20.1
+  },
+  {
+    "entry_id": "world_fixed_broadband_per_100",
+    "indicator_code": "IT.NET.BBND.P2",
+    "geography": "world",
+    "title": {
+      "ko": "유선 초고속 인터넷",
+      "en": "Fixed broadband subscriptions"
+    },
+    "detected_at": "2026-12-18T00:08:18.069Z",
+    "source_last_updated": "2026-12-16",
+    "kind": "revision",
+    "period": "2022",
+    "previous_value": 17.73,
+    "value": 17.8
+  },
+  {
+    "entry_id": "world_fixed_broadband_per_100",
+    "indicator_code": "IT.NET.BBND.P2",
+    "geography": "world",
+    "title": {
+      "ko": "유선 초고속 인터넷",
+      "en": "Fixed broadband subscriptions"
+    },
+    "detected_at": "2026-12-18T00:08:18.069Z",
+    "source_last_updated": "2026-12-16",
+    "kind": "revision",
+    "period": "2023",
+    "previous_value": 18.58,
+    "value": 18.6
+  },
+  {
+    "entry_id": "world_fixed_broadband_per_100",
+    "indicator_code": "IT.NET.BBND.P2",
+    "geography": "world",
+    "title": {
+      "ko": "유선 초고속 인터넷",
+      "en": "Fixed broadband subscriptions"
+    },
+    "detected_at": "2026-12-18T00:08:18.069Z",
+    "source_last_updated": "2026-12-16",
+    "kind": "revision",
+    "period": "2024",
+    "previous_value": 19.31,
+    "value": 19.4
+  },
+  {
+    "entry_id": "world_fixed_broadband_per_100",
+    "indicator_code": "IT.NET.BBND.P2",
+    "geography": "world",
+    "title": {
+      "ko": "유선 초고속 인터넷",
+      "en": "Fixed broadband subscriptions"
+    },
+    "detected_at": "2026-12-18T00:08:18.069Z",
+    "source_last_updated": "2026-12-16",
+    "kind": "revision",
+    "period": "2025",
+    "previous_value": 20.11,
+    "value": 20.1
+  },
+  {
+    "entry_id": "korea_fixed_broadband_per_100",
+    "indicator_code": "IT.NET.BBND.P2",
+    "geography": "korea",
+    "title": {
+      "ko": "유선 초고속 인터넷",
+      "en": "Fixed broadband subscriptions"
+    },
+    "detected_at": "2026-12-18T00:08:18.069Z",
+    "source_last_updated": "2026-12-16",
+    "kind": "new_release",
+    "period": "2025",
+    "previous_value": null,
+    "value": 48.8392916883221
+  },
+  {
+    "entry_id": "korea_fixed_broadband_per_100",
+    "indicator_code": "IT.NET.BBND.P2",
+    "geography": "korea",
+    "title": {
+      "ko": "유선 초고속 인터넷",
+      "en": "Fixed broadband subscriptions"
+    },
+    "detected_at": "2026-12-18T00:08:18.069Z",
+    "source_last_updated": "2026-12-16",
+    "kind": "new_observation",
+    "period": "2025",
+    "previous_value": 47.8014965507867,
+    "value": 48.8392916883221
+  },
+  {
+    "entry_id": "korea_fixed_broadband_per_100",
+    "indicator_code": "IT.NET.BBND.P2",
+    "geography": "korea",
+    "title": {
+      "ko": "유선 초고속 인터넷",
+      "en": "Fixed broadband subscriptions"
+    },
+    "detected_at": "2026-12-18T00:08:18.069Z",
+    "source_last_updated": "2026-12-16",
+    "kind": "removed_observation",
+    "period": "2000",
+    "previous_value": 8.27512573540369,
+    "value": null
+  },
+  {
+    "entry_id": "world_research_spending_share_gdp",
+    "indicator_code": "GB.XPD.RSDV.GD.ZS",
+    "geography": "world",
+    "title": {
+      "ko": "R&D 지출",
+      "en": "Research and development expenditure"
+    },
+    "detected_at": "2026-12-18T00:08:18.069Z",
+    "source_last_updated": "2026-12-16",
+    "kind": "new_release",
+    "period": "2023",
+    "previous_value": null,
+    "value": 2.58216029401052
+  },
+  {
+    "entry_id": "world_research_spending_share_gdp",
+    "indicator_code": "GB.XPD.RSDV.GD.ZS",
+    "geography": "world",
+    "title": {
+      "ko": "R&D 지출",
+      "en": "Research and development expenditure"
+    },
+    "detected_at": "2026-12-18T00:08:18.069Z",
+    "source_last_updated": "2026-12-16",
+    "kind": "revision",
+    "period": "2020",
+    "previous_value": 2.45606936077903,
+    "value": 2.44842575850014
+  },
+  {
+    "entry_id": "world_research_spending_share_gdp",
+    "indicator_code": "GB.XPD.RSDV.GD.ZS",
+    "geography": "world",
+    "title": {
+      "ko": "R&D 지출",
+      "en": "Research and development expenditure"
+    },
+    "detected_at": "2026-12-18T00:08:18.069Z",
+    "source_last_updated": "2026-12-16",
+    "kind": "revision",
+    "period": "2021",
+    "previous_value": 2.5227995854217,
+    "value": 2.44324434687396
+  },
+  {
+    "entry_id": "world_research_spending_share_gdp",
+    "indicator_code": "GB.XPD.RSDV.GD.ZS",
+    "geography": "world",
+    "title": {
+      "ko": "R&D 지출",
+      "en": "Research and development expenditure"
+    },
+    "detected_at": "2026-12-18T00:08:18.069Z",
+    "source_last_updated": "2026-12-16",
+    "kind": "revision",
+    "period": "2022",
+    "previous_value": 2.5711591602204,
+    "value": 2.48571795846324
+  },
+  {
+    "entry_id": "world_research_spending_share_gdp",
+    "indicator_code": "GB.XPD.RSDV.GD.ZS",
+    "geography": "world",
+    "title": {
+      "ko": "R&D 지출",
+      "en": "Research and development expenditure"
+    },
+    "detected_at": "2026-12-18T00:08:18.069Z",
+    "source_last_updated": "2026-12-16",
+    "kind": "revision",
+    "period": "2023",
+    "previous_value": 2.59737836465431,
+    "value": 2.58216029401052
+  },
+  {
+    "entry_id": "korea_research_spending_share_gdp",
+    "indicator_code": "GB.XPD.RSDV.GD.ZS",
+    "geography": "korea",
+    "title": {
+      "ko": "R&D 지출",
+      "en": "Research and development expenditure"
+    },
+    "detected_at": "2026-12-18T00:08:18.069Z",
+    "source_last_updated": "2026-12-16",
+    "kind": "new_release",
+    "period": "2023",
+    "previous_value": null,
+    "value": 4.94352
+  },
+  {
+    "entry_id": "korea_research_spending_share_gdp",
+    "indicator_code": "GB.XPD.RSDV.GD.ZS",
+    "geography": "korea",
+    "title": {
+      "ko": "R&D 지출",
+      "en": "Research and development expenditure"
+    },
+    "detected_at": "2026-12-18T00:08:18.069Z",
+    "source_last_updated": "2026-12-16",
+    "kind": "revision",
+    "period": "2016",
+    "previous_value": 3.78638,
+    "value": 3.78639
+  },
+  {
+    "entry_id": "korea_research_spending_share_gdp",
+    "indicator_code": "GB.XPD.RSDV.GD.ZS",
+    "geography": "korea",
+    "title": {
+      "ko": "R&D 지출",
+      "en": "Research and development expenditure"
+    },
+    "detected_at": "2026-12-18T00:08:18.069Z",
+    "source_last_updated": "2026-12-16",
+    "kind": "revision",
+    "period": "2018",
+    "previous_value": 4.27155,
+    "value": 4.27154
+  },
+  {
+    "entry_id": "korea_research_spending_share_gdp",
+    "indicator_code": "GB.XPD.RSDV.GD.ZS",
+    "geography": "korea",
+    "title": {
+      "ko": "R&D 지출",
+      "en": "Research and development expenditure"
+    },
+    "detected_at": "2026-12-18T00:08:18.069Z",
+    "source_last_updated": "2026-12-16",
+    "kind": "revision",
+    "period": "2019",
+    "previous_value": 4.36379,
+    "value": 4.36378
+  },
+  {
+    "entry_id": "korea_research_spending_share_gdp",
+    "indicator_code": "GB.XPD.RSDV.GD.ZS",
+    "geography": "korea",
+    "title": {
+      "ko": "R&D 지출",
+      "en": "Research and development expenditure"
+    },
+    "detected_at": "2026-12-18T00:08:18.069Z",
+    "source_last_updated": "2026-12-16",
+    "kind": "revision",
+    "period": "2020",
+    "previous_value": 4.5214,
+    "value": 4.52141
+  },
+  {
+    "entry_id": "world_patent_applications_residents",
+    "indicator_code": "IP.PAT.RESD",
+    "geography": "world",
+    "title": {
+      "ko": "내국인 특허 출원",
+      "en": "Patent applications, residents"
+    },
+    "detected_at": "2026-12-18T00:08:18.069Z",
+    "source_last_updated": "2026-12-16",
+    "kind": "new_release",
+    "period": "2024",
+    "previous_value": null,
+    "value": 2702600
+  },
+  {
+    "entry_id": "korea_patent_applications_residents",
+    "indicator_code": "IP.PAT.RESD",
+    "geography": "korea",
+    "title": {
+      "ko": "내국인 특허 출원",
+      "en": "Patent applications, residents"
+    },
+    "detected_at": "2026-12-18T00:08:18.069Z",
+    "source_last_updated": "2026-12-16",
+    "kind": "new_release",
+    "period": "2024",
+    "previous_value": null,
+    "value": 195786
+  },
+  {
+    "entry_id": "world_high_tech_exports_share",
+    "indicator_code": "TX.VAL.TECH.MF.ZS",
+    "geography": "world",
+    "title": {
+      "ko": "첨단기술 수출 비중",
+      "en": "High-technology exports"
+    },
+    "detected_at": "2026-12-18T00:08:18.069Z",
+    "source_last_updated": "2026-12-16",
+    "kind": "new_release",
+    "period": "2025",
+    "previous_value": null,
+    "value": 27.045990376125
+  },
+  {
+    "entry_id": "world_high_tech_exports_share",
+    "indicator_code": "TX.VAL.TECH.MF.ZS",
+    "geography": "world",
+    "title": {
+      "ko": "첨단기술 수출 비중",
+      "en": "High-technology exports"
+    },
+    "detected_at": "2026-12-18T00:08:18.069Z",
+    "source_last_updated": "2026-12-16",
+    "kind": "revision",
+    "period": "2021",
+    "previous_value": 21.5133051689366,
+    "value": 21.5046517036699
+  },
+  {
+    "entry_id": "world_high_tech_exports_share",
+    "indicator_code": "TX.VAL.TECH.MF.ZS",
+    "geography": "world",
+    "title": {
+      "ko": "첨단기술 수출 비중",
+      "en": "High-technology exports"
+    },
+    "detected_at": "2026-12-18T00:08:18.069Z",
+    "source_last_updated": "2026-12-16",
+    "kind": "revision",
+    "period": "2022",
+    "previous_value": 22.9271648072471,
+    "value": 22.9009441546534
+  },
+  {
+    "entry_id": "world_high_tech_exports_share",
+    "indicator_code": "TX.VAL.TECH.MF.ZS",
+    "geography": "world",
+    "title": {
+      "ko": "첨단기술 수출 비중",
+      "en": "High-technology exports"
+    },
+    "detected_at": "2026-12-18T00:08:18.069Z",
+    "source_last_updated": "2026-12-16",
+    "kind": "revision",
+    "period": "2023",
+    "previous_value": 22.983213200506,
+    "value": 22.8390412189255
+  },
+  {
+    "entry_id": "world_high_tech_exports_share",
+    "indicator_code": "TX.VAL.TECH.MF.ZS",
+    "geography": "world",
+    "title": {
+      "ko": "첨단기술 수출 비중",
+      "en": "High-technology exports"
+    },
+    "detected_at": "2026-12-18T00:08:18.069Z",
+    "source_last_updated": "2026-12-16",
+    "kind": "revision",
+    "period": "2024",
+    "previous_value": 24.6923279470414,
+    "value": 24.4520500901509
+  },
+  {
+    "entry_id": "world_high_tech_exports_share",
+    "indicator_code": "TX.VAL.TECH.MF.ZS",
+    "geography": "world",
+    "title": {
+      "ko": "첨단기술 수출 비중",
+      "en": "High-technology exports"
+    },
+    "detected_at": "2026-12-18T00:08:18.069Z",
+    "source_last_updated": "2026-12-16",
+    "kind": "new_observation",
+    "period": "2025",
+    "previous_value": 24.6923279470414,
+    "value": 27.045990376125
+  },
+  {
+    "entry_id": "korea_high_tech_exports_share",
+    "indicator_code": "TX.VAL.TECH.MF.ZS",
+    "geography": "korea",
+    "title": {
+      "ko": "첨단기술 수출 비중",
+      "en": "High-technology exports"
+    },
+    "detected_at": "2026-12-18T00:08:18.069Z",
+    "source_last_updated": "2026-12-16",
+    "kind": "new_release",
+    "period": "2025",
+    "previous_value": null,
+    "value": 39.9775284413626
+  },
+  {
+    "entry_id": "korea_high_tech_exports_share",
+    "indicator_code": "TX.VAL.TECH.MF.ZS",
+    "geography": "korea",
+    "title": {
+      "ko": "첨단기술 수출 비중",
+      "en": "High-technology exports"
+    },
+    "detected_at": "2026-12-18T00:08:18.069Z",
+    "source_last_updated": "2026-12-16",
+    "kind": "new_observation",
+    "period": "2025",
+    "previous_value": 36.2582559366674,
+    "value": 39.9775284413626
+  },
+  {
+    "entry_id": "world_electricity_access_share",
+    "indicator_code": "EG.ELC.ACCS.ZS",
+    "geography": "world",
+    "title": {
+      "ko": "전력 접근률",
+      "en": "Access to electricity"
+    },
+    "detected_at": "2026-12-18T00:08:18.069Z",
+    "source_last_updated": "2026-12-16",
+    "kind": "new_release",
+    "period": "2024",
+    "previous_value": null,
+    "value": 91.927707906267
+  },
+  {
+    "entry_id": "world_electricity_access_share",
+    "indicator_code": "EG.ELC.ACCS.ZS",
+    "geography": "world",
+    "title": {
+      "ko": "전력 접근률",
+      "en": "Access to electricity"
+    },
+    "detected_at": "2026-12-18T00:08:18.069Z",
+    "source_last_updated": "2026-12-16",
+    "kind": "revision",
+    "period": "2021",
+    "previous_value": 91.3385144099012,
+    "value": 91.3389194646685
+  },
+  {
+    "entry_id": "world_electricity_access_share",
+    "indicator_code": "EG.ELC.ACCS.ZS",
+    "geography": "world",
+    "title": {
+      "ko": "전력 접근률",
+      "en": "Access to electricity"
+    },
+    "detected_at": "2026-12-18T00:08:18.069Z",
+    "source_last_updated": "2026-12-16",
+    "kind": "revision",
+    "period": "2022",
+    "previous_value": 91.2817736699915,
+    "value": 91.2826731075471
+  },
+  {
+    "entry_id": "world_electricity_access_share",
+    "indicator_code": "EG.ELC.ACCS.ZS",
+    "geography": "world",
+    "title": {
+      "ko": "전력 접근률",
+      "en": "Access to electricity"
+    },
+    "detected_at": "2026-12-18T00:08:18.069Z",
+    "source_last_updated": "2026-12-16",
+    "kind": "revision",
+    "period": "2023",
+    "previous_value": 91.6034762480239,
+    "value": 91.6047251874962
+  },
+  {
+    "entry_id": "world_electricity_access_share",
+    "indicator_code": "EG.ELC.ACCS.ZS",
+    "geography": "world",
+    "title": {
+      "ko": "전력 접근률",
+      "en": "Access to electricity"
+    },
+    "detected_at": "2026-12-18T00:08:18.069Z",
+    "source_last_updated": "2026-12-16",
+    "kind": "revision",
+    "period": "2024",
+    "previous_value": 91.9264843853681,
+    "value": 91.927707906267
+  },
+  {
+    "entry_id": "korea_electricity_access_share",
+    "indicator_code": "EG.ELC.ACCS.ZS",
+    "geography": "korea",
+    "title": {
+      "ko": "전력 접근률",
+      "en": "Access to electricity"
+    },
+    "detected_at": "2026-12-18T00:08:18.069Z",
+    "source_last_updated": "2026-12-16",
+    "kind": "new_release",
+    "period": "2024",
+    "previous_value": null,
+    "value": 100
+  },
+  {
+    "entry_id": "world_electricity_use_per_capita",
+    "indicator_code": "EG.USE.ELEC.KH.PC",
+    "geography": "world",
+    "title": {
+      "ko": "1인당 전력 소비",
+      "en": "Electricity use per capita"
+    },
+    "detected_at": "2026-12-18T00:08:18.069Z",
+    "source_last_updated": "2026-12-16",
+    "kind": "new_release",
+    "period": "2024",
+    "previous_value": null,
+    "value": 3707.90397605818
+  },
+  {
+    "entry_id": "world_electricity_use_per_capita",
+    "indicator_code": "EG.USE.ELEC.KH.PC",
+    "geography": "world",
+    "title": {
+      "ko": "1인당 전력 소비",
+      "en": "Electricity use per capita"
+    },
+    "detected_at": "2026-12-18T00:08:18.069Z",
+    "source_last_updated": "2026-12-16",
+    "kind": "revision",
+    "period": "2021",
+    "previous_value": 3438.02849730032,
+    "value": 3437.8643008697
+  },
+  {
+    "entry_id": "world_electricity_use_per_capita",
+    "indicator_code": "EG.USE.ELEC.KH.PC",
+    "geography": "world",
+    "title": {
+      "ko": "1인당 전력 소비",
+      "en": "Electricity use per capita"
+    },
+    "detected_at": "2026-12-18T00:08:18.069Z",
+    "source_last_updated": "2026-12-16",
+    "kind": "revision",
+    "period": "2022",
+    "previous_value": 3496.84053586248,
+    "value": 3496.47197578109
+  },
+  {
+    "entry_id": "world_electricity_use_per_capita",
+    "indicator_code": "EG.USE.ELEC.KH.PC",
+    "geography": "world",
+    "title": {
+      "ko": "1인당 전력 소비",
+      "en": "Electricity use per capita"
+    },
+    "detected_at": "2026-12-18T00:08:18.069Z",
+    "source_last_updated": "2026-12-16",
+    "kind": "revision",
+    "period": "2023",
+    "previous_value": 3577.5292559598,
+    "value": 3576.98542768599
+  },
+  {
+    "entry_id": "world_electricity_use_per_capita",
+    "indicator_code": "EG.USE.ELEC.KH.PC",
+    "geography": "world",
+    "title": {
+      "ko": "1인당 전력 소비",
+      "en": "Electricity use per capita"
+    },
+    "detected_at": "2026-12-18T00:08:18.069Z",
+    "source_last_updated": "2026-12-16",
+    "kind": "revision",
+    "period": "2024",
+    "previous_value": 3708.45696996666,
+    "value": 3707.90397605818
+  },
+  {
+    "entry_id": "korea_electricity_use_per_capita",
+    "indicator_code": "EG.USE.ELEC.KH.PC",
+    "geography": "korea",
+    "title": {
+      "ko": "1인당 전력 소비",
+      "en": "Electricity use per capita"
+    },
+    "detected_at": "2026-12-18T00:08:18.069Z",
+    "source_last_updated": "2026-12-16",
+    "kind": "new_release",
+    "period": "2025",
+    "previous_value": null,
+    "value": 12071.3217199627
+  },
+  {
+    "entry_id": "world_air_transport_passengers",
+    "indicator_code": "IS.AIR.PSGR",
+    "geography": "world",
+    "title": {
+      "ko": "항공 여객",
+      "en": "Air transport passengers"
+    },
+    "detected_at": "2026-12-18T00:08:18.069Z",
+    "source_last_updated": "2026-12-16",
+    "kind": "new_release",
+    "period": "2023",
+    "previous_value": null,
+    "value": 4268984474.03796
+  },
+  {
+    "entry_id": "korea_air_transport_passengers",
+    "indicator_code": "IS.AIR.PSGR",
+    "geography": "korea",
+    "title": {
+      "ko": "항공 여객",
+      "en": "Air transport passengers"
+    },
+    "detected_at": "2026-12-18T00:08:18.069Z",
+    "source_last_updated": "2026-12-16",
+    "kind": "new_release",
+    "period": "2023",
+    "previous_value": null,
+    "value": 76272453.877
+  },
+  {
+    "entry_id": "world_renewable_energy_share",
+    "indicator_code": "EG.FEC.RNEW.ZS",
+    "geography": "world",
+    "title": {
+      "ko": "재생에너지 비중",
+      "en": "Renewable energy share"
+    },
+    "detected_at": "2026-12-18T00:08:18.069Z",
+    "source_last_updated": "2026-12-16",
+    "kind": "new_release",
+    "period": "2020",
+    "previous_value": null,
+    "value": 19.7355641050053
+  },
+  {
+    "entry_id": "korea_renewable_energy_share",
+    "indicator_code": "EG.FEC.RNEW.ZS",
+    "geography": "korea",
+    "title": {
+      "ko": "재생에너지 비중",
+      "en": "Renewable energy share"
+    },
+    "detected_at": "2026-12-18T00:08:18.069Z",
+    "source_last_updated": "2026-12-16",
+    "kind": "new_release",
+    "period": "2021",
+    "previous_value": null,
+    "value": 3.6
+  }
+]
