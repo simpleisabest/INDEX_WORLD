@@ -1,6 +1,8 @@
 import type { Metadata } from "next";
+import type { CSSProperties } from "react";
 import { notFound } from "next/navigation";
 import { BlogShell } from "@/components/blog-shell";
+import { BlogInteractiveDock, type DockNextTool } from "@/components/BlogInteractiveDock";
 import { PartnerCtaKo } from "@/components/partner-cta-ko";
 import {
   articleJsonLd,
@@ -17,6 +19,62 @@ import {
 
 
 const basePath = process.env.NEXT_PUBLIC_BASE_PATH ?? "";
+
+const DOCK_SKIP = /자주 묻는 질문|이어서 읽기|함께 보면|관련 글|목차|마무리|\?$/i;
+const DOCK_FALLBACK = [
+  "이 글에서 설명한 지표의 정의와 산출 방식을 내 언어로 다시 정리해 봤다",
+  "숫자를 볼 때 기준시점과 단위를 먼저 확인했다",
+  "발표처가 어디인지 원문 출처를 확인했다",
+  "전년·전월 대비 변화를 직접 계산해 봤다",
+  "아래 지표 해설에서 다음 개념을 확인했다",
+];
+const DOCK_NEXT: DockNextTool[] = [
+  { href: "/guides/", label: "지표 해설", note: "정의·산출 방식·최신 값을 해설로 확인", badge: "해설" },
+  { href: "/methodology/", label: "데이터 방법론", note: "출처·기준시점·품질 상태 공개", badge: "근거" },
+  { href: "/", label: "전체 지표 보드", note: "국가별 인구·주거·경제·고용 지표 검색", badge: "지표" },
+];
+/** 도크 색을 사이트 테마(라이트·다크) 변수에 맞춘다. */
+const DOCK_STYLE = {
+  "--bid-bg": "var(--card)",
+  "--bid-surface": "var(--panel-soft)",
+  "--bid-ink": "var(--ink)",
+  "--bid-muted": "var(--muted)",
+  "--bid-line": "var(--line)",
+} as CSSProperties;
+
+type DocSection = { id: string; heading: string; blocks: BlogBlock[] };
+
+/** 글 내용(섹션 제목·짧은 목록)에서 자가진단 5~8문항을 뽑는다(2026-12-19). */
+function checklistItems(sections: readonly DocSection[]): string[] {
+  const out: string[] = [];
+  const add = (raw: string, max = 44) => {
+    const t = raw.replace(/^\d+[.)]\s*/, "").replace(/\s+/g, " ").trim().replace(/[.。]+$/, "");
+    if (t.length < 4 || t.length > max || DOCK_SKIP.test(t)) return;
+    if (out.some((x) => x === t || x.includes(t) || t.includes(x))) return;
+    out.push(t);
+  };
+  for (const s of sections) add(s.heading);
+  if (out.length < 5) {
+    for (const s of sections) {
+      for (const b of s.blocks) {
+        if (b.type !== "list" && b.type !== "steps" && b.type !== "checklist") continue;
+        for (const item of b.items) if (out.length < 8) add(item, 36);
+      }
+    }
+  }
+  for (const f of DOCK_FALLBACK) {
+    if (out.length >= 5) break;
+    out.push(f);
+  }
+  return out.slice(0, 8);
+}
+
+/** 본문 40% 지점의 섹션 앞에 위젯을 끼워 넣는다. */
+function dockInsertIndex(sections: readonly DocSection[]): number {
+  const n = sections.length;
+  if (n < 2) return n;
+  return Math.max(1, Math.min(n - 1, Math.round(n * 0.4)));
+}
 
 type PageProps = { params: Promise<{ slug: string }> };
 
@@ -150,6 +208,8 @@ export default async function BlogPostPage({ params }: PageProps) {
   if (!post) notFound();
   const related = relatedPosts(post);
   const faq = faqJsonLd(post);
+  const dockAt = dockInsertIndex(post.sections);
+  const dockItems = checklistItems(post.sections);
 
   return (
     <BlogShell>
@@ -195,7 +255,29 @@ export default async function BlogPostPage({ params }: PageProps) {
         </nav>
 
         <div className="blog-body">
-          {post.sections.map((section) => (
+          {post.sections.slice(0, dockAt).map((section) => (
+            <section key={section.id} id={section.id}>
+              <h2>{section.heading}</h2>
+              {section.blocks.map((block, index) => (
+                <Block key={`${section.id}:${block.type}:${index}`} block={block} />
+              ))}
+            </section>
+          ))}
+        </div>
+
+        <BlogInteractiveDock
+          slug={post.slug}
+          accent="var(--blue)"
+          style={DOCK_STYLE}
+          checklist={{
+            title: `${post.category} 자가진단 — 이 글 핵심만 체크`,
+            items: dockItems,
+          }}
+          nextTools={DOCK_NEXT}
+        />
+
+        <div className="blog-body">
+          {post.sections.slice(dockAt).map((section) => (
             <section key={section.id} id={section.id}>
               <h2>{section.heading}</h2>
               {section.blocks.map((block, index) => (
