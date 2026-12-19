@@ -10,6 +10,8 @@ import { LanguagePicker } from "@/components/language-picker";
 import { DiscoveryBlock } from "@/components/discovery-block";
 import { latestPopulationObservation, populationObservations } from "@/lib/data/population";
 import { operator, operatorSummary } from "@/lib/site";
+import { B2bPromo } from "@/components/b2b-promo";
+import { SupportMail } from "@/components/support-mail";
 
 const iconBasePath = process.env.NEXT_PUBLIC_BASE_PATH ?? "";
 
@@ -77,12 +79,17 @@ export function ShareBlock() {
       </div>
       </section>
       <FamilyGrid current="index-world" />
+      {/* 2026-12-20 대표님 최종 확정(`[#133112]`) — 푸터 법적 고지 바로 위, 운영사 안내 박스 1장. */}
+      <div className="shell b2b-promo-shell">
+        <B2bPromo />
+      </div>
       <footer className="shell footer">
         <a className="footer-logo-link" href={`${iconBasePath}/`} aria-label="INDEX WORLD Home"><BrandLogo footer /></a>
         <div className="footer-center">
           <p>{t("footer.statement")}</p>
-          <nav aria-label="Footer"><a href={`${iconBasePath}/guides/`}>지표 해설</a><a href={`${iconBasePath}/blog/`}>블로그</a><a href={`${iconBasePath}/about/`}>About</a><a href={`${iconBasePath}/methodology/`}>Data & Methodology</a><a href={`${iconBasePath}/privacy/`}>Privacy</a><a href={`${iconBasePath}/terms/`}>Terms</a><a href={`${iconBasePath}/contact/`}>Contact</a><a href={`mailto:${operator.email}`}>{t("footer.advertising")} · {operator.email}</a></nav>
+          <nav aria-label="Footer"><a href={`${iconBasePath}/guides/`}>지표 해설</a><a href={`${iconBasePath}/blog/`}>블로그</a><a href={`${iconBasePath}/about/`}>About</a><a href={`${iconBasePath}/methodology/`}>Data & Methodology</a><a href={`${iconBasePath}/privacy/`}>Privacy</a><a href={`${iconBasePath}/terms/`}>Terms</a><a href={`${iconBasePath}/contact/`}>Contact</a><a href={`mailto:${operator.supportEmail}`}>{t("footer.advertising")}</a></nav>
           <p className="footer-operator">{operatorSummary} · {operator.phone}</p>
+          <p className="footer-support-line"><SupportMail email={operator.supportEmail} /></p>
         </div>
         <span>© 2026 BIZAITO · INDEX WORLD</span>
       </footer>

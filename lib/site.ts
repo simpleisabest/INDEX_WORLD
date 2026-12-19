@@ -7,6 +7,8 @@ export const operator = {
   mailOrderNumber: "제2026-서울강서-3402호",
   phone: "010-8040-7997",
   email: "simpleisabest@gmail.com",
+  /** 푸터 최하단 문의 한 줄 — 2026-12-20 지시(`[#132980]`·`[#132995]`) `[편지] support@indexworld.app` */
+  supportEmail: "support@indexworld.app",
 };
 
 export const siteOrigin = "https://indexworld.app";
