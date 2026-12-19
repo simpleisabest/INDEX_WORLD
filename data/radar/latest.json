@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-19T00:03:44.191Z",
+  "generated_at": "2026-12-19T23:42:18.356Z",
   "source": {
     "id": "world_bank_wdi",
     "organization": "World Bank — World Development Indicators",
@@ -17,11 +17,11 @@
     }
   },
   "licence_check": {
-    "checked_at": "2026-12-19T00:03:44.191Z",
+    "checked_at": "2026-12-19T23:42:18.356Z",
     "url": "https://datacatalog.worldbank.org/search/dataset/0037712/world-development-indicators",
-    "evidence_sha256": "cc57205ef994fb77a1459dbab6adc1fad9e06d3213d69fc05d672f0eb271a4ed"
+    "evidence_sha256": "df6372973274a80c8c8b0aa5c3bfd9cd05788c4d14f3f967750bff388b350ca5"
   },
-  "status": "live",
+  "status": "partial",
   "schedule": {
     "cadence": "daily",
     "time_kst": "06:00",
@@ -43,7 +43,7 @@
       },
       "status": "live",
       "source_last_updated": "2026-12-16",
-      "last_success_at": "2026-12-19T00:03:44.191Z",
+      "last_success_at": "2026-12-19T23:42:18.356Z",
       "latest": {
         "period": "2025",
         "value": 118618878739043
@@ -174,7 +174,7 @@
       },
       "status": "live",
       "source_last_updated": "2026-12-16",
-      "last_success_at": "2026-12-19T00:03:44.191Z",
+      "last_success_at": "2026-12-19T23:42:18.356Z",
       "latest": {
         "period": "2025",
         "value": 1881747723984.24
@@ -305,7 +305,7 @@
       },
       "status": "live",
       "source_last_updated": "2026-12-16",
-      "last_success_at": "2026-12-19T00:03:44.191Z",
+      "last_success_at": "2026-12-19T23:42:18.356Z",
       "latest": {
         "period": "2025",
         "value": 14436.9131403132
@@ -434,7 +434,7 @@
         "ko": "1인당 GDP",
         "en": "GDP per capita (current US$)"
       },
-      "status": "live",
+      "status": "stale",
       "source_last_updated": "2026-12-16",
       "last_success_at": "2026-12-19T00:03:44.191Z",
       "latest": {
@@ -565,7 +565,7 @@
         "ko": "경제성장률",
         "en": "GDP growth"
       },
-      "status": "live",
+      "status": "stale",
       "source_last_updated": "2026-12-16",
       "last_success_at": "2026-12-19T00:03:44.191Z",
       "latest": {
@@ -696,7 +696,7 @@
         "ko": "경제성장률",
         "en": "GDP growth"
       },
-      "status": "live",
+      "status": "stale",
       "source_last_updated": "2026-12-16",
       "last_success_at": "2026-12-19T00:03:44.191Z",
       "latest": {
@@ -829,7 +829,7 @@
       },
       "status": "live",
       "source_last_updated": "2026-12-16",
-      "last_success_at": "2026-12-19T00:03:44.191Z",
+      "last_success_at": "2026-12-19T23:42:18.356Z",
       "latest": {
         "period": "2025",
         "value": 3.17253034260247
@@ -960,7 +960,7 @@
       },
       "status": "live",
       "source_last_updated": "2026-12-16",
-      "last_success_at": "2026-12-19T00:03:44.191Z",
+      "last_success_at": "2026-12-19T23:42:18.356Z",
       "latest": {
         "period": "2025",
         "value": 2.12309421458659
@@ -1091,7 +1091,7 @@
       },
       "status": "live",
       "source_last_updated": "2026-12-16",
-      "last_success_at": "2026-12-19T00:03:44.191Z",
+      "last_success_at": "2026-12-19T23:42:18.356Z",
       "latest": {
         "period": "2025",
         "value": 69.7192159586291
@@ -1222,7 +1222,7 @@
       },
       "status": "live",
       "source_last_updated": "2026-12-16",
-      "last_success_at": "2026-12-19T00:03:44.191Z",
+      "last_success_at": "2026-12-19T23:42:18.356Z",
       "latest": {
         "period": "2025",
         "value": 86.5088355148709
@@ -1353,7 +1353,7 @@
       },
       "status": "live",
       "source_last_updated": "2026-12-16",
-      "last_success_at": "2026-12-19T00:03:44.191Z",
+      "last_success_at": "2026-12-19T23:42:18.356Z",
       "latest": {
         "period": "2025",
         "value": 8216360214
@@ -1484,7 +1484,7 @@
       },
       "status": "live",
       "source_last_updated": "2026-12-16",
-      "last_success_at": "2026-12-19T00:03:44.191Z",
+      "last_success_at": "2026-12-19T23:42:18.356Z",
       "latest": {
         "period": "2025",
         "value": 51684564
@@ -1615,7 +1615,7 @@
       },
       "status": "live",
       "source_last_updated": "2026-12-16",
-      "last_success_at": "2026-12-19T00:03:44.191Z",
+      "last_success_at": "2026-12-19T23:42:18.356Z",
       "latest": {
         "period": "2025",
         "value": 57.8257423217951
@@ -1746,7 +1746,7 @@
       },
       "status": "live",
       "source_last_updated": "2026-12-16",
-      "last_success_at": "2026-12-19T00:03:44.191Z",
+      "last_success_at": "2026-12-19T23:42:18.356Z",
       "latest": {
         "period": "2025",
         "value": 81.1740263306674
@@ -1877,7 +1877,7 @@
       },
       "status": "live",
       "source_last_updated": "2026-12-16",
-      "last_success_at": "2026-12-19T00:03:44.191Z",
+      "last_success_at": "2026-12-19T23:42:18.356Z",
       "latest": {
         "period": "2024",
         "value": 73.4830732048507
@@ -2008,7 +2008,7 @@
       },
       "status": "live",
       "source_last_updated": "2026-12-16",
-      "last_success_at": "2026-12-19T00:03:44.191Z",
+      "last_success_at": "2026-12-19T23:42:18.356Z",
       "latest": {
         "period": "2024",
         "value": 83.6292682926829
@@ -2139,7 +2139,7 @@
       },
       "status": "live",
       "source_last_updated": "2026-12-16",
-      "last_success_at": "2026-12-19T00:03:44.191Z",
+      "last_success_at": "2026-12-19T23:42:18.356Z",
       "latest": {
         "period": "2025",
         "value": 74.1
@@ -2254,7 +2254,7 @@
       },
       "status": "live",
       "source_last_updated": "2026-12-16",
-      "last_success_at": "2026-12-19T00:03:44.191Z",
+      "last_success_at": "2026-12-19T23:42:18.356Z",
       "latest": {
         "period": "2025",
         "value": 96.09182149
@@ -2385,7 +2385,7 @@
       },
       "status": "live",
       "source_last_updated": "2026-12-16",
-      "last_success_at": "2026-12-19T00:03:44.191Z",
+      "last_success_at": "2026-12-19T23:42:18.356Z",
       "latest": {
         "period": "2025",
         "value": 112.6
@@ -2516,7 +2516,7 @@
       },
       "status": "live",
       "source_last_updated": "2026-12-16",
-      "last_success_at": "2026-12-19T00:03:44.191Z",
+      "last_success_at": "2026-12-19T23:42:18.356Z",
       "latest": {
         "period": "2025",
         "value": 180.722206806201
@@ -2647,7 +2647,7 @@
       },
       "status": "live",
       "source_last_updated": "2026-12-16",
-      "last_success_at": "2026-12-19T00:03:44.191Z",
+      "last_success_at": "2026-12-19T23:42:18.356Z",
       "latest": {
         "period": "2025",
         "value": 20.1
@@ -2762,7 +2762,7 @@
       },
       "status": "live",
       "source_last_updated": "2026-12-16",
-      "last_success_at": "2026-12-19T00:03:44.191Z",
+      "last_success_at": "2026-12-19T23:42:18.356Z",
       "latest": {
         "period": "2025",
         "value": 48.8392916883221
@@ -2893,7 +2893,7 @@
       },
       "status": "live",
       "source_last_updated": "2026-12-16",
-      "last_success_at": "2026-12-19T00:03:44.191Z",
+      "last_success_at": "2026-12-19T23:42:18.356Z",
       "latest": {
         "period": "2023",
         "value": 2.58216029401052
@@ -3024,7 +3024,7 @@
       },
       "status": "live",
       "source_last_updated": "2026-12-16",
-      "last_success_at": "2026-12-19T00:03:44.191Z",
+      "last_success_at": "2026-12-19T23:42:18.356Z",
       "latest": {
         "period": "2023",
         "value": 4.94352
@@ -3155,7 +3155,7 @@
       },
       "status": "live",
       "source_last_updated": "2026-12-16",
-      "last_success_at": "2026-12-19T00:03:44.191Z",
+      "last_success_at": "2026-12-19T23:42:18.356Z",
       "latest": {
         "period": "2024",
         "value": 2702600
@@ -3286,7 +3286,7 @@
       },
       "status": "live",
       "source_last_updated": "2026-12-16",
-      "last_success_at": "2026-12-19T00:03:44.191Z",
+      "last_success_at": "2026-12-19T23:42:18.356Z",
       "latest": {
         "period": "2024",
         "value": 195786
@@ -3417,7 +3417,7 @@
       },
       "status": "live",
       "source_last_updated": "2026-12-16",
-      "last_success_at": "2026-12-19T00:03:44.191Z",
+      "last_success_at": "2026-12-19T23:42:18.356Z",
       "latest": {
         "period": "2025",
         "value": 27.045990376125
@@ -3524,7 +3524,7 @@
       },
       "status": "live",
       "source_last_updated": "2026-12-16",
-      "last_success_at": "2026-12-19T00:03:44.191Z",
+      "last_success_at": "2026-12-19T23:42:18.356Z",
       "latest": {
         "period": "2025",
         "value": 39.9775284413626
@@ -3631,7 +3631,7 @@
       },
       "status": "live",
       "source_last_updated": "2026-12-16",
-      "last_success_at": "2026-12-19T00:03:44.191Z",
+      "last_success_at": "2026-12-19T23:42:18.356Z",
       "latest": {
         "period": "2024",
         "value": 91.927707906267
@@ -3762,7 +3762,7 @@
       },
       "status": "live",
       "source_last_updated": "2026-12-16",
-      "last_success_at": "2026-12-19T00:03:44.191Z",
+      "last_success_at": "2026-12-19T23:42:18.356Z",
       "latest": {
         "period": "2024",
         "value": 100
@@ -3893,7 +3893,7 @@
       },
       "status": "live",
       "source_last_updated": "2026-12-16",
-      "last_success_at": "2026-12-19T00:03:44.191Z",
+      "last_success_at": "2026-12-19T23:42:18.356Z",
       "latest": {
         "period": "2024",
         "value": 3707.90397605818
@@ -4024,7 +4024,7 @@
       },
       "status": "live",
       "source_last_updated": "2026-12-16",
-      "last_success_at": "2026-12-19T00:03:44.191Z",
+      "last_success_at": "2026-12-19T23:42:18.356Z",
       "latest": {
         "period": "2025",
         "value": 12071.3217199627
@@ -4155,7 +4155,7 @@
       },
       "status": "live",
       "source_last_updated": "2026-12-16",
-      "last_success_at": "2026-12-19T00:03:44.191Z",
+      "last_success_at": "2026-12-19T23:42:18.356Z",
       "latest": {
         "period": "2023",
         "value": 4268984474.03796
@@ -4286,7 +4286,7 @@
       },
       "status": "live",
       "source_last_updated": "2026-12-16",
-      "last_success_at": "2026-12-19T00:03:44.191Z",
+      "last_success_at": "2026-12-19T23:42:18.356Z",
       "latest": {
         "period": "2023",
         "value": 76272453.877
@@ -4417,7 +4417,7 @@
       },
       "status": "live",
       "source_last_updated": "2026-12-16",
-      "last_success_at": "2026-12-19T00:03:44.191Z",
+      "last_success_at": "2026-12-19T23:42:18.356Z",
       "latest": {
         "period": "2020",
         "value": 19.7355641050053
@@ -4548,7 +4548,7 @@
       },
       "status": "live",
       "source_last_updated": "2026-12-16",
-      "last_success_at": "2026-12-19T00:03:44.191Z",
+      "last_success_at": "2026-12-19T23:42:18.356Z",
       "latest": {
         "period": "2021",
         "value": 3.6
@@ -4665,103 +4665,25 @@
       "source_url": "https://data.worldbank.org/indicator/EG.FEC.RNEW.ZS?locations=KR"
     }
   ],
-  "changes": [
+  "changes": [],
+  "failures": [
     {
-      "entry_id": "korea_wdi_population_total",
-      "indicator_code": "SP.POP.TOTL",
-      "geography": "korea",
-      "title": {
-        "ko": "총인구",
-        "en": "Total population"
-      },
-      "detected_at": "2026-12-19T00:03:44.191Z",
-      "source_last_updated": "2026-12-16",
-      "kind": "new_release",
-      "period": "2025",
-      "previous_value": null,
-      "value": 51684564
+      "entry_id": "korea_gdp_per_capita_current_usd",
+      "reason": "https://api.worldbank.org/v2/country/KOR/indicator/NY.GDP.PCAP.CD?format=json&per_page=1000&date=1960:2100: The operation was aborted due to timeout"
     },
     {
-      "entry_id": "world_urban_population_share",
-      "indicator_code": "SP.URB.TOTL.IN.ZS",
-      "geography": "world",
-      "title": {
-        "ko": "도시인구 비율",
-        "en": "Urban population share"
-      },
-      "detected_at": "2026-12-19T00:03:44.191Z",
-      "source_last_updated": "2026-12-16",
-      "kind": "new_release",
-      "period": "2025",
-      "previous_value": null,
-      "value": 57.8257423217951
+      "entry_id": "world_gdp_growth_annual",
+      "reason": "https://api.worldbank.org/v2/country/WLD/indicator/NY.GDP.MKTP.KD.ZG?format=json&per_page=1000&date=1960:2100: The operation was aborted due to timeout"
     },
     {
-      "entry_id": "world_urban_population_share",
-      "indicator_code": "SP.URB.TOTL.IN.ZS",
-      "geography": "world",
-      "title": {
-        "ko": "도시인구 비율",
-        "en": "Urban population share"
-      },
-      "detected_at": "2026-12-19T00:03:44.191Z",
-      "source_last_updated": "2026-12-16",
-      "kind": "revision",
-      "period": "2022",
-      "previous_value": 57.0722541398634,
-      "value": 57.0741905881704
-    },
-    {
-      "entry_id": "world_urban_population_share",
-      "indicator_code": "SP.URB.TOTL.IN.ZS",
-      "geography": "world",
-      "title": {
-        "ko": "도시인구 비율",
-        "en": "Urban population share"
-      },
-      "detected_at": "2026-12-19T00:03:44.191Z",
-      "source_last_updated": "2026-12-16",
-      "kind": "revision",
-      "period": "2023",
-      "previous_value": 57.3116916082902,
-      "value": 57.3146124943782
-    },
-    {
-      "entry_id": "world_urban_population_share",
-      "indicator_code": "SP.URB.TOTL.IN.ZS",
-      "geography": "world",
-      "title": {
-        "ko": "도시인구 비율",
-        "en": "Urban population share"
-      },
-      "detected_at": "2026-12-19T00:03:44.191Z",
-      "source_last_updated": "2026-12-16",
-      "kind": "revision",
-      "period": "2024",
-      "previous_value": 57.565600293551,
-      "value": 57.5678950211172
-    },
-    {
-      "entry_id": "world_urban_population_share",
-      "indicator_code": "SP.URB.TOTL.IN.ZS",
-      "geography": "world",
-      "title": {
-        "ko": "도시인구 비율",
-        "en": "Urban population share"
-      },
-      "detected_at": "2026-12-19T00:03:44.191Z",
-      "source_last_updated": "2026-12-16",
-      "kind": "revision",
-      "period": "2025",
-      "previous_value": 57.8251158115221,
-      "value": 57.8257423217951
+      "entry_id": "korea_gdp_growth_annual",
+      "reason": "https://api.worldbank.org/v2/country/KOR/indicator/NY.GDP.MKTP.KD.ZG?format=json&per_page=1000&date=1960:2100: The operation was aborted due to timeout"
     }
   ],
-  "failures": [],
   "counts": {
     "entries": 36,
-    "live": 36,
-    "stale": 0,
+    "live": 33,
+    "stale": 3,
     "observations": 880
   }
 }
