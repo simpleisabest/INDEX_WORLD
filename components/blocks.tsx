@@ -3,6 +3,7 @@
 import Image from "next/image";
 import { useLocale } from "@/components/locale-provider";
 import { FamilyGrid } from "@/components/family-grid";
+import { BrandLockup } from "@/components/brand-lockup";
 import { HeaderShareButton } from "@/components/header-share-button";
 import { shareTextFor } from "@/lib/share-copy";
 import { LanguagePicker } from "@/components/language-picker";
@@ -13,17 +14,7 @@ import { operator, operatorSummary } from "@/lib/site";
 const iconBasePath = process.env.NEXT_PUBLIC_BASE_PATH ?? "";
 
 function BrandLogo({ footer = false }: { footer?: boolean }) {
-  return (
-    <Image
-      className={footer ? "footer-brand-logo" : "brand-logo"}
-      src={`${iconBasePath}/brand/index-world-logo.webp`}
-      alt=""
-      width={2172}
-      height={724}
-      sizes={footer ? "(max-width: 360px) 135px, 180px" : "(max-width: 360px) 140px, (max-width: 760px) 165px, 220px"}
-      priority={!footer}
-    />
-  );
+  return <BrandLockup className={footer ? "brand-logo footer-brand-logo" : "brand-logo"} />;
 }
 
 export function HeaderBlock() {

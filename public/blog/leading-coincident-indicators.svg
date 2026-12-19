@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="675" viewBox="0 0 1200 675" role="img" aria-label="경기선행·동행·후행 지수 읽는 순서">
+<defs>
+<linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0d1b2a"/><stop offset="1" stop-color="#173b56"/></linearGradient>
+<linearGradient id="ac" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#8fd3ff"/><stop offset="1" stop-color="#ffd166"/></linearGradient>
+</defs>
+<rect width="1200" height="675" fill="url(#bg)"/>
+<rect x="40" y="40" width="1120" height="595" rx="28" fill="#ffffff" fill-opacity="0.05" stroke="#ffffff" stroke-opacity="0.16" stroke-width="2"/>
+<text x="84" y="126" font-family="Inter, Helvetica, Arial, sans-serif" font-size="30" font-weight="700" fill="#8fd3ff">LEADING · COINCIDENT · LAGGING</text>
+<text x="84" y="190" font-family="Inter, Helvetica, Arial, sans-serif" font-size="46" font-weight="800" fill="#ffffff">경기 지수는 같은 경제를 다른 시점에서 봅니다</text>
+<rect x="84" y="260" width="310" height="240" rx="22" fill="#8fd3ff" fill-opacity="0.12" stroke="#8fd3ff" stroke-opacity="0.6" stroke-width="2"/>
+<text x="112" y="322" font-family="Inter, Helvetica, Arial, sans-serif" font-size="34" font-weight="800" fill="#8fd3ff">선행지수</text>
+<text x="112" y="374" font-family="Inter, Helvetica, Arial, sans-serif" font-size="24" fill="#dbeafe">주가·수출입 신규주문·</text>
+<text x="112" y="408" font-family="Inter, Helvetica, Arial, sans-serif" font-size="24" fill="#dbeafe">건설수주·소비자기대</text>
+<text x="112" y="466" font-family="Inter, Helvetica, Arial, sans-serif" font-size="24" font-weight="700" fill="#ffd166">보통 6~9개월 먼저</text>
+<path d="M406 380 H446" stroke="#ffd166" stroke-width="6" stroke-linecap="round"/>
+<path d="M434 364 L450 380 L434 396" fill="none" stroke="#ffd166" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="456" y="260" width="310" height="240" rx="22" fill="#ffffff" fill-opacity="0.08" stroke="#ffffff" stroke-opacity="0.4" stroke-width="2"/>
+<text x="484" y="322" font-family="Inter, Helvetica, Arial, sans-serif" font-size="34" font-weight="800" fill="#ffffff">동행지수</text>
+<text x="484" y="374" font-family="Inter, Helvetica, Arial, sans-serif" font-size="24" fill="#e5e7eb">광공업 생산·서비스업</text>
+<text x="484" y="408" font-family="Inter, Helvetica, Arial, sans-serif" font-size="24" fill="#e5e7eb">생산·소매판매·수출액</text>
+<text x="484" y="466" font-family="Inter, Helvetica, Arial, sans-serif" font-size="24" font-weight="700" fill="#93c5fd">지금 이 순간</text>
+<path d="M778 380 H818" stroke="#ffd166" stroke-width="6" stroke-linecap="round"/>
+<path d="M806 364 L822 380 L806 396" fill="none" stroke="#ffd166" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="828" y="260" width="300" height="240" rx="22" fill="#ffffff" fill-opacity="0.04" stroke="#ffffff" stroke-opacity="0.22" stroke-width="2"/>
+<text x="856" y="322" font-family="Inter, Helvetica, Arial, sans-serif" font-size="34" font-weight="800" fill="#cbd5e1">후행지수</text>
+<text x="856" y="374" font-family="Inter, Helvetica, Arial, sans-serif" font-size="24" fill="#cbd5e1">고용·재고·설비투자</text>
+<text x="856" y="408" font-family="Inter, Helvetica, Arial, sans-serif" font-size="24" fill="#cbd5e1">회수까지의 흐름</text>
+<text x="856" y="466" font-family="Inter, Helvetica, Arial, sans-serif" font-size="24" font-weight="700" fill="#94a3b8">뒤늦게 확인</text>
+<text x="84" y="570" font-family="Inter, Helvetica, Arial, sans-serif" font-size="24" fill="#cbd5e1">지수 하나의 수준보다, 같은 기간 세 지수가 같은 방향인지가 먼저입니다.</text>
+</svg>

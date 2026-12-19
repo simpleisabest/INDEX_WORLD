@@ -39,7 +39,16 @@ button,input,select { font:inherit; }
 
 .site-header { height:92px; display:flex; align-items:center; justify-content:space-between; gap:32px; border-bottom:1px solid var(--line); }
 .brand { display:flex; align-items:center; flex:0 1 auto; min-width:0; }
-.brand-logo { display:block; width:220px; max-width:100%; height:auto; aspect-ratio:3 / 1; object-fit:contain; }
+/* 브랜드 락업 — 스쿼클 배지(mark.svg) + 워드마크(2026-12-19 로고 전면 교체) */
+.ix-brand { display:inline-flex; align-items:center; gap:9px; min-width:0; vertical-align:middle; }
+.ix-brand__mark { display:block; width:38px; height:38px; flex:none; border-radius:10px; filter:drop-shadow(0 5px 10px rgba(46,107,255,.28)); }
+.ix-brand__word { color:var(--ink); font-size:17px; font-weight:900; letter-spacing:-.035em; line-height:1; white-space:nowrap; }
+.ix-brand__word b { font-weight:900; color:var(--blue); }
+.ix-brand__word sup { margin-inline-start:2px; font-size:.45em; font-weight:800; color:var(--muted); vertical-align:super; }
+.brand-logo { display:inline-flex; }
+.footer-brand-logo { display:inline-flex; }
+.footer .ix-brand__word { font-size:15px; }
+.footer .ix-brand__mark { width:34px; height:34px; border-radius:9px; }
 .header-nav { display:flex; align-items:center; gap:38px; font-size:11px; font-weight:600; letter-spacing:.12em; }
 .korea-link { padding:10px 0; border-bottom:1px solid var(--ink); }
 .language { display:flex; align-items:center; gap:8px; }
@@ -207,7 +216,7 @@ button,input,select { font:inherit; }
 .footer { display:flex; justify-content:space-between; align-items:center; gap:30px; padding-top:25px; border-top:1px solid rgba(17,23,20,.35); font-size:9px; letter-spacing:.11em; }
 .footer p { margin:0; }
 .footer-logo-link { display:block; flex:0 0 auto; }
-.footer-brand-logo { display:block; width:180px; max-width:100%; height:auto; aspect-ratio:3 / 1; object-fit:contain; }
+.footer-brand-logo { display:inline-flex; }
 .footer-center { display:flex; align-items:center; justify-content:center; flex-wrap:wrap; gap:10px 20px; text-align:center; }
 .footer-center nav a { padding-bottom:3px; border-bottom:1px solid rgba(17,23,20,.5); }
 
@@ -219,7 +228,7 @@ button,input,select { font:inherit; }
 
 @media (max-width:760px) {
   .shell { width:min(100% - 32px,1180px); }
-  .site-header { height:72px; gap:18px; }.header-nav { gap:16px; }.korea-link { display:none; }.brand-logo { width:165px; }
+  .site-header { height:72px; gap:18px; }.header-nav { gap:16px; }.korea-link { display:none; }
   .hero { min-height:390px; padding:48px 0 45px; }.hero h1 { margin-top:22px; font-size:clamp(48px,15vw,66px); }.hero > p { margin:28px 0 0; font-size:12px; }.free-promise { margin:22px 0 0; max-width:100%; align-items:flex-start; flex-direction:column; gap:8px; }.free-promise strong { font-size:8px; }.free-promise span { font-size:9px; }.desktop-break { display:none; }.hero-index { display:none; }
   .search-wrap { width:100%; margin-bottom:-40px; }.search-panel { padding:21px 16px 20px; }.search-heading-row { align-items:start; margin-bottom:12px; }.search-heading-row span { display:none; }.search-trust { align-items:flex-start; flex-direction:column; gap:5px; margin:0 0 14px; }.search-trust strong { font-size:9px; }.search-trust span { font-size:9px; }.search-form { min-height:62px; padding-left:18px; grid-template-columns:27px 1fr 42px; }.search-form input { font-size:13px; padding-inline:10px; }.search-form button { width:40px; height:40px; }.search-suggestions { padding:14px 12px; }.search-suggestions > div { display:grid; grid-template-columns:1fr 1fr; }.search-suggestions button { min-width:0; padding-inline:8px; }.search-status p { line-height:1.7; }.search-status p span { display:inline-block; }
   .ad-slot { min-height:30px; margin-top:55px; margin-bottom:-75px; }.ad-slot > div { justify-content:space-between; padding-inline:8px; }.map-section + .ad-slot { margin-top:15px; margin-bottom:-55px; }
@@ -232,7 +241,7 @@ button,input,select { font:inherit; }
 }
 
 @media (max-width:360px) {
-  .shell { width:calc(100% - 24px); }.site-header { gap:12px; }.brand-logo { width:140px; }.footer-brand-logo { width:135px; }.language select { max-width:95px; font-size:10px; }
+  .shell { width:calc(100% - 24px); }.site-header { gap:12px; }.language select { max-width:95px; font-size:10px; }
   .hero h1 { font-size:48px; }.hero > p { font-size:12px; }.search-panel { padding-inline:12px; }.search-form { padding-left:14px; grid-template-columns:24px minmax(0,1fr) 38px; }.search-form input { font-size:11px; padding-inline:7px; }.search-form button { width:36px; height:36px; }.search-status p { font-size:9px; }
   .kpi-grid { grid-template-columns:1fr; }.kpi-card { min-height:250px; border-right:0; border-bottom:1px solid var(--line) !important; }.kpi-card:last-child { border-bottom:0 !important; }.kpi-status { white-space:normal; }
   .map-copy h2 { font-size:36px; }.map-visual { height:450px; }.share-actions button { padding:11px 12px; }.share-actions button span { margin-right:7px; }
@@ -351,7 +360,7 @@ button,input,select { font:inherit; }
 body { background:var(--paper); }
 .shell { width:min(1320px,calc(100% - 48px)); }
 .site-header { height:72px; border-bottom-color:var(--line); }
-.brand-logo { width:188px; }
+.site-header .ix-brand__mark { width:34px; height:34px; }
 .hero { min-height:0; padding:32px 0 28px; display:grid; grid-template-columns:minmax(0,1.15fr) minmax(280px,.85fr); column-gap:64px; align-items:end; }
 .hero .eyebrow { grid-column:1; color:var(--blue); }
 .hero h1 { grid-column:1; max-width:720px; margin:14px 0 0; font-size:clamp(42px,4.9vw,68px); }
@@ -463,7 +472,8 @@ body { background:var(--paper); }
 @media (max-width:760px) {
   .shell { width:min(100% - 28px,1320px); }
   .site-header { height:64px; }
-  .brand-logo { width:150px; }
+  .site-header .ix-brand__mark { width:30px; height:30px; border-radius:8px; }
+  .site-header .ix-brand__word { font-size:15px; }
   .hero { display:block; min-height:0; padding:25px 0 22px; }
   .hero h1 { margin-top:12px; font-size:clamp(40px,13.5vw,58px); }
   .hero > p { margin:18px 0 0; }
@@ -490,7 +500,8 @@ body { background:var(--paper); }
 
 @media (max-width:360px) {
   .shell { width:calc(100% - 20px); }
-  .brand-logo { width:132px; }
+  .site-header .ix-brand__mark { width:26px; height:26px; border-radius:7px; }
+  .site-header .ix-brand__word { font-size:13px; }
   .hero h1 { font-size:40px; }
   .free-promise { align-items:flex-start; flex-direction:column; }
   .search-form input { font-size:11px; }
@@ -718,8 +729,9 @@ body { background:var(--paper); }
 .footer-center nav a:hover,.footer-center nav a:focus-visible { text-decoration:underline; text-underline-offset:4px; }
 .policy-page { min-height:100vh; background:var(--paper); }
 .policy-header { min-height:82px; display:grid; grid-template-columns:auto 1fr auto; grid-template-areas:"logo nav actions"; align-items:center; gap:0 22px; border-bottom:1px solid var(--line); }
-.policy-header-logo { grid-area:logo; display:block; }
-.policy-header img { display:block; width:190px; height:auto; }
+.policy-header-logo { grid-area:logo; display:inline-flex; align-items:center; }
+.policy-header-logo .ix-brand__mark { width:36px; height:36px; }
+.policy-header-logo .ix-brand__word { font-size:16px; }
 .blog-header-actions { display:flex; align-items:center; gap:14px; }
 .policy-header-nav { grid-area:nav; display:flex; flex-wrap:wrap; justify-content:flex-end; gap:12px 22px; font-size:9px; font-weight:700; letter-spacing:.08em; }
 .policy-header-actions { grid-area:actions; display:flex; align-items:center; gap:10px; }
@@ -749,7 +761,7 @@ body { background:var(--paper); }
 .not-found-page { min-height:100vh; display:flex; flex-direction:column; background:var(--paper); }
 .not-found { min-height:auto; flex:1; display:flex; align-items:flex-start; justify-content:center; flex-direction:column; }
 .not-found > span { color:var(--warn-fg); font-size:10px; font-weight:700; letter-spacing:.13em; }.not-found h1 { margin:18px 0 10px; font-size:clamp(38px,6vw,74px); letter-spacing:-.055em; }.not-found p { color:var(--muted); }.not-found nav { display:flex; flex-wrap:wrap; gap:8px; margin-top:25px; }.not-found nav a { padding:11px 15px; border:1px solid var(--ink); border-radius:20px; font-size:10px; }.not-found nav a:first-child { color:white; background:var(--ink); }
-@media(max-width:760px){.policy-header{grid-template-columns:1fr auto;grid-template-areas:"logo actions" "nav nav";row-gap:12px;min-height:0;padding:16px 0}.policy-header img{width:160px}.policy-header-nav{justify-content:flex-start;padding-right:0}.policy-content{width:calc(100% - 28px);padding:48px 0}.policy-summary{margin-bottom:38px}.policy-footer{align-items:flex-start;flex-direction:column}.footer-center nav{justify-content:flex-start}}
+@media(max-width:760px){.policy-header{grid-template-columns:1fr auto;grid-template-areas:"logo actions" "nav nav";row-gap:12px;min-height:0;padding:16px 0}.policy-header-logo .ix-brand__mark{width:30px;height:30px;border-radius:8px}.policy-header-logo .ix-brand__word{font-size:15px}.policy-header-nav{justify-content:flex-start;padding-right:0}.policy-content{width:calc(100% - 28px);padding:48px 0}.policy-summary{margin-bottom:38px}.policy-footer{align-items:flex-start;flex-direction:column}.footer-center nav{justify-content:flex-start}}
 
 /* Indicator explainers and expanded legal pages */
 .country-selector strong { color:var(--ink); font-size:9px; font-weight:700; letter-spacing:.04em; }
@@ -1052,7 +1064,8 @@ body { background:var(--paper); }
 .ixh { background:var(--card); border-bottom:1px solid var(--line); position:relative; z-index:45; }
 .ixh-bar { display:flex; align-items:center; gap:24px; height:62px; }
 .ixh-brand { display:flex; align-items:center; flex:0 0 auto; }
-.ixh-brand img { display:block; width:158px; height:auto; aspect-ratio:3 / 1; object-fit:contain; }
+.ixh-brand .ix-brand__mark { width:38px; height:38px; border-radius:10px; }
+.ixh-brand .ix-brand__word { font-size:17px; }
 .ixh-nav { display:flex; align-items:center; gap:20px; font-size:13px; font-weight:600; color:var(--ink); letter-spacing:-.01em; }
 .ixh-nav a { padding:20px 0; }
 .ixh-nav a:hover, .ixh-nav a:focus-visible { color:var(--ink); text-decoration:underline; text-underline-offset:6px; text-decoration-thickness:2px; outline:none; }
@@ -1200,7 +1213,9 @@ body { background:var(--paper); }
 }
 @media (max-width:760px) {
   .ixh-bar { height:56px; gap:10px; }
-  .ixh-brand img { width:122px; }
+  .ixh-brand .ix-brand__mark { width:30px; height:30px; border-radius:8px; }
+  .ixh-brand .ix-brand__word { font-size:15px; }
+  .ixh-brand { gap:7px; }
   #board, #countries, #korea-housing { scroll-margin-top:14px; }
   .ixh-nav { order:3; width:100%; gap:16px; overflow-x:auto; scrollbar-width:none; font-size:12px; padding-bottom:2px; }
   .ixh-nav::-webkit-scrollbar { display:none; }
@@ -1247,7 +1262,8 @@ body { background:var(--paper); }
   .ixb-cross { grid-template-columns:1fr; }
 }
 @media (max-width:360px) {
-  .ixh-brand img { width:104px; }
+  .ixh-brand .ix-brand__mark { width:26px; height:26px; border-radius:7px; }
+  .ixh-brand .ix-brand__word { font-size:13px; }
   .ixh-search { flex:1 1 100%; order:2; min-width:0; margin-left:0; height:32px; }
   .ixb-tile-value { font-size:20px; }
   .ixb-tile-foot .ix-spark { width:70px; height:20px; }
@@ -1308,10 +1324,5 @@ body { background:var(--paper); }
 [data-theme="dark"] .share-section .footer { border-top-color:rgba(17,23,20,.35); }
 [data-theme="dark"] .share-section .footer-center nav a { border-bottom-color:rgba(17,23,20,.5); }
 
-/* 다크 모드에서는 로고 판을 흰색으로 둔다(로고의 'INDEX'가 남색이라 어두운 배경에서 사라짐). */
-[data-theme="dark"] .ixh-brand,
-[data-theme="dark"] .policy-header-logo,
-[data-theme="dark"] .brand-logo,
-[data-theme="dark"] .footer-brand-logo { background:#fff; border-radius:8px; padding:3px 8px; }
-[data-theme="dark"] .ixh-brand img,
-[data-theme="dark"] .policy-header-logo img { display:block; }
+/* 다크 모드도 같은 배지·워드마크가 그대로 보인다(글자색이 테마 토큰 --ink 라 흰 판이 필요 없다). */
+[data-theme="dark"] .ix-brand__word { color:var(--ink); }

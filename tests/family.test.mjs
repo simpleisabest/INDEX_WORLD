@@ -7,7 +7,7 @@ const locales = ['en', 'ko', 'ja', 'es', 'pt', 'de', 'fr', 'zh-CN', 'zh-TW', 'hi
 test('the BIZAITO family grid is translated in all 13 dictionaries', async () => {
   const keys = [
     'family.eyebrow', 'family.title', 'family.body', 'family.current', 'family.visit',
-    'family.inquiry', 'family.kakao',
+    'family.inquiry',
     ...Array.from({ length: 8 }, (_, index) => `family.name.${index}`),
     ...Array.from({ length: 8 }, (_, index) => `family.tag.${index}`),
     ...Array.from({ length: 8 }, (_, index) => `family.desc.${index}`),
@@ -29,12 +29,13 @@ test('the family card grid sits directly above the home footer and links the eig
   ]) assert.ok(family.includes(url), url);
 });
 
-test('customer inquiries stay on email and the KakaoTalk channel without click-to-call links', async () => {
+test('customer inquiries stay on email without click-to-call or KakaoTalk links', async () => {
   for (const file of ['../components/blocks.tsx', '../components/blog-shell.tsx', '../components/policy-page.tsx', '../app/contact/page.tsx']) {
     const source = await readFile(new URL(file, import.meta.url), 'utf8');
     assert.doesNotMatch(source, /tel:/, file);
+    assert.doesNotMatch(source, /pf\.kakao\.com|카카오톡|카톡/, file);
   }
   const contact = await readFile(new URL('../app/contact/page.tsx', import.meta.url), 'utf8');
-  assert.ok(contact.includes('https://pf.kakao.com/_TxhpeX'));
-  assert.match(contact, /이메일과 카카오톡 채널로만/);
+  assert.match(contact, /mailto:\$\{operator\.email\}/);
+  assert.match(contact, /이메일로만/);
 });

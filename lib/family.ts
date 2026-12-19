@@ -20,7 +20,6 @@ export const familySites = [
 
 export const familyContact = {
   email: "simpleisabest@gmail.com",
-  kakaoChannel: "https://pf.kakao.com/_TxhpeX",
 } as const;
 
 export const familyIcons: Record<FamilyIcon, readonly string[]> = {

@@ -151,9 +151,9 @@ export const batch10Posts: BlogPost[] = [
             type: "links",
             title: "함께 보면 좋은 지표",
             items: [
-              { label: "경상수지 읽는 법", href: "/blog/current-account-surplus-feeling" },
-              { label: "실질임금과 명목임금", href: "/blog/real-vs-nominal-wage" },
-              { label: "거시지표를 함께 보는 순서", href: "/blog/macro-indicators-together" },
+              { label: "경상수지 읽는 법", href: "/blog/current-account-surplus-feeling/" },
+              { label: "실질임금과 명목임금", href: "/blog/real-vs-nominal-wage/" },
+              { label: "거시지표를 함께 보는 순서", href: "/blog/macro-indicators-together/" },
             ],
           },
           {
@@ -202,7 +202,7 @@ export const batch10Posts: BlogPost[] = [
     ],
     related: ["current-account-surplus-feeling", "real-vs-nominal-wage", "macro-indicators-together"],
     image: { src: "/blog/terms-of-trade-gdi.svg", alt: "교역조건과 GDI를 읽는 순서 도해" },
-    hashtags: ["교역조건", "GDI", "무역손익", "실질소득", "지표읽기", "경제공부"],
+    hashtags: ["#교역조건", "#GDI", "#무역손익", "#실질소득", "#지표읽기", "#경제공부"],
   },
   {
     slug: "potential-growth-rate",
@@ -349,9 +349,9 @@ export const batch10Posts: BlogPost[] = [
             type: "links",
             title: "함께 보면 좋은 지표",
             items: [
-              { label: "거시지표를 함께 보는 순서", href: "/blog/macro-indicators-together" },
-              { label: "실질임금과 명목임금", href: "/blog/real-vs-nominal-wage" },
-              { label: "교역조건과 GDI", href: "/blog/terms-of-trade-gdi" },
+              { label: "거시지표를 함께 보는 순서", href: "/blog/macro-indicators-together/" },
+              { label: "실질임금과 명목임금", href: "/blog/real-vs-nominal-wage/" },
+              { label: "교역조건과 GDI", href: "/blog/terms-of-trade-gdi/" },
             ],
           },
           {
@@ -400,7 +400,7 @@ export const batch10Posts: BlogPost[] = [
     ],
     related: ["macro-indicators-together", "real-vs-nominal-wage", "terms-of-trade-gdi"],
     image: { src: "/blog/potential-growth-rate.svg", alt: "잠재성장률과 성장 갭 읽기 도해" },
-    hashtags: ["잠재성장률", "생산성", "인구구조", "성장갭", "지표읽기", "경제공부"],
+    hashtags: ["#잠재성장률", "#생산성", "#인구구조", "#성장갭", "#지표읽기", "#경제공부"],
   },
   {
     slug: "housing-price-index",
@@ -543,9 +543,9 @@ export const batch10Posts: BlogPost[] = [
             type: "links",
             title: "함께 보면 좋은 지표",
             items: [
-              { label: "거시지표를 함께 보는 순서", href: "/blog/macro-indicators-together" },
-              { label: "금리 기초 읽기", href: "/blog/interest-rate-basics" },
-              { label: "교역조건과 GDI", href: "/blog/terms-of-trade-gdi" },
+              { label: "거시지표를 함께 보는 순서", href: "/blog/macro-indicators-together/" },
+              { label: "금리 기초 읽기", href: "/blog/interest-rate-basics/" },
+              { label: "교역조건과 GDI", href: "/blog/terms-of-trade-gdi/" },
             ],
           },
           {
@@ -594,6 +594,6 @@ export const batch10Posts: BlogPost[] = [
     ],
     related: ["macro-indicators-together", "interest-rate-basics", "terms-of-trade-gdi"],
     image: { src: "/blog/housing-price-index.svg", alt: "주택가격지수 읽는 순서 도해" },
-    hashtags: ["주택가격지수", "매매가격", "전세가격", "월세통계", "부동산지표", "지표읽기"],
+    hashtags: ["#주택가격지수", "#매매가격", "#전세가격", "#월세통계", "#부동산지표", "#지표읽기"],
   },
 ];

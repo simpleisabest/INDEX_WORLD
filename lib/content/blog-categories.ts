@@ -170,7 +170,7 @@ export const INDEX_CATEGORIES: IndexCategory[] = [
       "두 지표의 경계를 다뤄요.",
     ],
     keywords: ["GDP", "GNI", "국민계정", "국내총생산"],
-    posts: ["gdp-vs-gni"],
+    posts: ["gdp-vs-gni", "gdp-three-approaches"],
   },
   {
     slug: "nominal-ppp",
