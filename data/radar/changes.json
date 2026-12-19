@@ -1768,5 +1768,95 @@
     "period": "2021",
     "previous_value": null,
     "value": 3.6
+  },
+  {
+    "entry_id": "korea_wdi_population_total",
+    "indicator_code": "SP.POP.TOTL",
+    "geography": "korea",
+    "title": {
+      "ko": "총인구",
+      "en": "Total population"
+    },
+    "detected_at": "2026-12-19T00:03:44.191Z",
+    "source_last_updated": "2026-12-16",
+    "kind": "new_release",
+    "period": "2025",
+    "previous_value": null,
+    "value": 51684564
+  },
+  {
+    "entry_id": "world_urban_population_share",
+    "indicator_code": "SP.URB.TOTL.IN.ZS",
+    "geography": "world",
+    "title": {
+      "ko": "도시인구 비율",
+      "en": "Urban population share"
+    },
+    "detected_at": "2026-12-19T00:03:44.191Z",
+    "source_last_updated": "2026-12-16",
+    "kind": "new_release",
+    "period": "2025",
+    "previous_value": null,
+    "value": 57.8257423217951
+  },
+  {
+    "entry_id": "world_urban_population_share",
+    "indicator_code": "SP.URB.TOTL.IN.ZS",
+    "geography": "world",
+    "title": {
+      "ko": "도시인구 비율",
+      "en": "Urban population share"
+    },
+    "detected_at": "2026-12-19T00:03:44.191Z",
+    "source_last_updated": "2026-12-16",
+    "kind": "revision",
+    "period": "2022",
+    "previous_value": 57.0722541398634,
+    "value": 57.0741905881704
+  },
+  {
+    "entry_id": "world_urban_population_share",
+    "indicator_code": "SP.URB.TOTL.IN.ZS",
+    "geography": "world",
+    "title": {
+      "ko": "도시인구 비율",
+      "en": "Urban population share"
+    },
+    "detected_at": "2026-12-19T00:03:44.191Z",
+    "source_last_updated": "2026-12-16",
+    "kind": "revision",
+    "period": "2023",
+    "previous_value": 57.3116916082902,
+    "value": 57.3146124943782
+  },
+  {
+    "entry_id": "world_urban_population_share",
+    "indicator_code": "SP.URB.TOTL.IN.ZS",
+    "geography": "world",
+    "title": {
+      "ko": "도시인구 비율",
+      "en": "Urban population share"
+    },
+    "detected_at": "2026-12-19T00:03:44.191Z",
+    "source_last_updated": "2026-12-16",
+    "kind": "revision",
+    "period": "2024",
+    "previous_value": 57.565600293551,
+    "value": 57.5678950211172
+  },
+  {
+    "entry_id": "world_urban_population_share",
+    "indicator_code": "SP.URB.TOTL.IN.ZS",
+    "geography": "world",
+    "title": {
+      "ko": "도시인구 비율",
+      "en": "Urban population share"
+    },
+    "detected_at": "2026-12-19T00:03:44.191Z",
+    "source_last_updated": "2026-12-16",
+    "kind": "revision",
+    "period": "2025",
+    "previous_value": 57.8251158115221,
+    "value": 57.8257423217951
   }
 ]
