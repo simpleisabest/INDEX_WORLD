@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="675" viewBox="0 0 1200 675" role="img" aria-label="GDP를 계산하는 생산·지출·소득 세 접근이 GDP로 모이는 그림">
+<defs>
+<linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#f4f8ff"/><stop offset="1" stop-color="#eefaf5"/></linearGradient>
+</defs>
+<rect width="1200" height="675" fill="url(#bg)"/>
+<text x="64" y="96" font-family="Inter, Helvetica, Arial, sans-serif" font-size="26" font-weight="700" fill="#2563eb">GDP · THREE APPROACHES</text>
+<text x="64" y="152" font-family="Inter, Helvetica, Arial, sans-serif" font-size="42" font-weight="800" fill="#0f172a">같은 경제를 세 방향에서 세면 같은 값이 됩니다</text>
+<rect x="64" y="220" width="300" height="250" rx="22" fill="#ffffff" stroke="#2563eb" stroke-width="2"/>
+<circle cx="106" cy="264" r="22" fill="#2563eb"/>
+<text x="106" y="272" text-anchor="middle" font-family="Inter, Helvetica, Arial, sans-serif" font-size="22" font-weight="700" fill="#ffffff">1</text>
+<text x="142" y="274" font-family="Inter, Helvetica, Arial, sans-serif" font-size="28" font-weight="800" fill="#0f172a">생산 접근</text>
+<text x="88" y="330" font-family="Inter, Helvetica, Arial, sans-serif" font-size="24" font-weight="700" fill="#1d4ed8">Σ(매출 − 중간재)</text>
+<text x="88" y="378" font-family="Inter, Helvetica, Arial, sans-serif" font-size="21" fill="#334155">각 산업이 새로 더한</text>
+<text x="88" y="408" font-family="Inter, Helvetica, Arial, sans-serif" font-size="21" fill="#334155">부가가치를 모두 합함</text>
+<text x="88" y="448" font-family="Inter, Helvetica, Arial, sans-serif" font-size="21" font-weight="700" fill="#0f766e">농업 · 제조업 · 서비스업</text>
+<path d="M372 345 H412" stroke="#0f766e" stroke-width="5" stroke-linecap="round"/>
+<path d="M402 333 L416 345 L402 357" fill="none" stroke="#0f766e" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="424" y="220" width="300" height="250" rx="22" fill="#ffffff" stroke="#0f766e" stroke-width="2"/>
+<circle cx="466" cy="264" r="22" fill="#0f766e"/>
+<text x="466" y="272" text-anchor="middle" font-family="Inter, Helvetica, Arial, sans-serif" font-size="22" font-weight="700" fill="#ffffff">2</text>
+<text x="502" y="274" font-family="Inter, Helvetica, Arial, sans-serif" font-size="28" font-weight="800" fill="#0f172a">지출 접근</text>
+<text x="448" y="330" font-family="Inter, Helvetica, Arial, sans-serif" font-size="24" font-weight="700" fill="#0f766e">C + I + G + (X − M)</text>
+<text x="448" y="378" font-family="Inter, Helvetica, Arial, sans-serif" font-size="21" fill="#334155">최종 소비재와 서비스를</text>
+<text x="448" y="408" font-family="Inter, Helvetica, Arial, sans-serif" font-size="21" fill="#334155">산 쪽을 모두 더함</text>
+<text x="448" y="448" font-family="Inter, Helvetica, Arial, sans-serif" font-size="21" font-weight="700" fill="#b45309">수입은 빼고 수출은 더함</text>
+<path d="M732 345 H772" stroke="#b45309" stroke-width="5" stroke-linecap="round"/>
+<path d="M762 333 L776 345 L762 357" fill="none" stroke="#b45309" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="784" y="220" width="300" height="250" rx="22" fill="#ffffff" stroke="#b45309" stroke-width="2"/>
+<circle cx="826" cy="264" r="22" fill="#b45309"/>
+<text x="826" y="272" text-anchor="middle" font-family="Inter, Helvetica, Arial, sans-serif" font-size="22" font-weight="700" fill="#ffffff">3</text>
+<text x="862" y="274" font-family="Inter, Helvetica, Arial, sans-serif" font-size="28" font-weight="800" fill="#0f172a">소득 접근</text>
+<text x="808" y="330" font-family="Inter, Helvetica, Arial, sans-serif" font-size="24" font-weight="700" fill="#b45309">임금 + 영업잉여 + 세금</text>
+<text x="808" y="378" font-family="Inter, Helvetica, Arial, sans-serif" font-size="21" fill="#334155">생산 과정에서 만들어진</text>
+<text x="808" y="408" font-family="Inter, Helvetica, Arial, sans-serif" font-size="21" fill="#334155">소득을 받은 곳끼리 더함</text>
+<text x="808" y="448" font-family="Inter, Helvetica, Arial, sans-serif" font-size="21" font-weight="700" fill="#6d28d9">노동 · 자본 · 정부</text>
+<rect x="420" y="520" width="360" height="92" rx="22" fill="#0f172a"/>
+<text x="600" y="560" text-anchor="middle" font-family="Inter, Helvetica, Arial, sans-serif" font-size="26" font-weight="800" fill="#ffffff">원칙적으로 같아야 하는 값</text>
+<text x="600" y="594" text-anchor="middle" font-family="Inter, Helvetica, Arial, sans-serif" font-size="24" font-weight="700" fill="#ffd166">GDP</text>
+<path d="M214 470 V520" stroke="#0f766e" stroke-width="4" stroke-dasharray="6 6"/>
+<path d="M574 470 V520" stroke="#0f766e" stroke-width="4" stroke-dasharray="6 6"/>
+<path d="M934 470 V520 H780" stroke="#b45309" stroke-width="4" stroke-dasharray="6 6" fill="none"/>
+</svg>

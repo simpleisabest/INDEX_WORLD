@@ -1,8 +1,8 @@
 "use client";
 
-import Image from "next/image";
 import { FormEvent } from "react";
 import { useLocale } from "@/components/locale-provider";
+import { BrandLockup } from "@/components/brand-lockup";
 import { LanguagePicker } from "@/components/language-picker";
 import { HeaderShareButton } from "@/components/header-share-button";
 import { ThemeToggle } from "@/components/theme-toggle";
@@ -76,7 +76,7 @@ export function IndexHeader() {
     <header className="ixh">
       <div className="ixh-bar shell">
         <a className="ixh-brand" href={`${basePath}/`} aria-label="INDEX WORLD Home">
-          <Image src={`${basePath}/brand/index-world-logo.webp`} alt="INDEX WORLD" width={2172} height={724} priority sizes="(max-width: 760px) 122px, 158px" />
+          <BrandLockup />
         </a>
 
         <nav className="ixh-nav" aria-label={isKo ? "주요 메뉴" : "Main menu"}>

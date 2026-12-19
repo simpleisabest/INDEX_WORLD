@@ -23,6 +23,9 @@ export function BlogShell({ children }: { children: ReactNode }) {
           <p className="policy-operator">{operatorSummary}</p>
         </div>
         <div className="policy-contact-links">
+          {/* 2026-12-19 — 블로그 하단에도 이용약관·개인정보 처리방침 링크를 둔다 */}
+          <a href={`${basePath}/privacy/`}>개인정보 처리방침</a>
+          <a href={`${basePath}/terms/`}>이용약관</a>
           <a href={`mailto:${operator.email}`}>{operator.email}</a>
           <span className="policy-contact-phone">{operator.phone}</span>
         </div>

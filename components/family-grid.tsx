@@ -66,7 +66,6 @@ export function FamilyGrid({ current }: { current: string }) {
         <p className="family-inquiry">
           {t("family.inquiry")}
           <a className="family-pill" href={`mailto:${familyContact.email}`}>{familyContact.email}</a>
-          <a className="family-pill" href={familyContact.kakaoChannel} target="_blank" rel="noopener noreferrer">{t("family.kakao")}</a>
         </p>
       </div>
     </section>

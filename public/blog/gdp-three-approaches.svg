@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="675" viewBox="0 0 1200 675" role="img" aria-label="GDP 생산·지출·소득 세 가지 접근 도해">
+<defs>
+<linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0d1b2a"/><stop offset="1" stop-color="#173b56"/></linearGradient>
+<linearGradient id="ac" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#8fd3ff"/><stop offset="1" stop-color="#ffd166"/></linearGradient>
+</defs>
+<rect width="1200" height="675" fill="url(#bg)"/>
+<rect x="40" y="40" width="1120" height="595" rx="28" fill="#ffffff" fill-opacity="0.05" stroke="#ffffff" stroke-opacity="0.16" stroke-width="2"/>
+<text x="84" y="112" font-family="Inter, Helvetica, Arial, sans-serif" font-size="26" font-weight="700" fill="#8fd3ff">PRODUCTION · EXPENDITURE · INCOME</text>
+<text x="84" y="170" font-family="Inter, Helvetica, Arial, sans-serif" font-size="46" font-weight="800" fill="#ffffff">GDP는 세 방향에서 계산합니다</text>
+<rect x="84" y="228" width="320" height="256" rx="22" fill="#8fd3ff" fill-opacity="0.12" stroke="#8fd3ff" stroke-opacity="0.6" stroke-width="2"/>
+<text x="112" y="286" font-family="Inter, Helvetica, Arial, sans-serif" font-size="30" font-weight="800" fill="#8fd3ff">① 생산 접근</text>
+<text x="112" y="338" font-family="Inter, Helvetica, Arial, sans-serif" font-size="26" font-weight="700" fill="#ffffff">부가가치의 합</text>
+<text x="112" y="392" font-family="Inter, Helvetica, Arial, sans-serif" font-size="22" fill="#dbeafe">매출에서 중간재를 뺀 값</text>
+<text x="112" y="428" font-family="Inter, Helvetica, Arial, sans-serif" font-size="22" fill="#dbeafe">산업별로 더한 뒤 합계</text>
+<rect x="440" y="228" width="320" height="256" rx="22" fill="#ffffff" fill-opacity="0.08" stroke="#ffffff" stroke-opacity="0.4" stroke-width="2"/>
+<text x="468" y="286" font-family="Inter, Helvetica, Arial, sans-serif" font-size="30" font-weight="800" fill="#ffffff">② 지출 접근</text>
+<text x="468" y="338" font-family="Inter, Helvetica, Arial, sans-serif" font-size="26" font-weight="700" fill="#ffd166">C + I + G + (X − M)</text>
+<text x="468" y="392" font-family="Inter, Helvetica, Arial, sans-serif" font-size="22" fill="#e5e7eb">소비·투자·정부지출</text>
+<text x="468" y="428" font-family="Inter, Helvetica, Arial, sans-serif" font-size="22" fill="#e5e7eb">수출에서 수입을 뺀 순수출</text>
+<rect x="796" y="228" width="320" height="256" rx="22" fill="#ffffff" fill-opacity="0.06" stroke="#ffffff" stroke-opacity="0.3" stroke-width="2"/>
+<text x="824" y="286" font-family="Inter, Helvetica, Arial, sans-serif" font-size="30" font-weight="800" fill="#ffd166">③ 소득 접근</text>
+<text x="824" y="338" font-family="Inter, Helvetica, Arial, sans-serif" font-size="26" font-weight="700" fill="#ffffff">임금 + 영업잉여 + 세금</text>
+<text x="824" y="392" font-family="Inter, Helvetica, Arial, sans-serif" font-size="22" fill="#e5e7eb">생산 과정에서 만들어진</text>
+<text x="824" y="428" font-family="Inter, Helvetica, Arial, sans-serif" font-size="22" fill="#e5e7eb">소득을 받은 곳끼리 더함</text>
+<text x="84" y="556" font-family="Inter, Helvetica, Arial, sans-serif" font-size="24" fill="#cbd5e1">세 방법은 원칙적으로 같은 값이 나와야 합니다. 실제 발표에는 통계 불일치가 남습니다.</text>
+<rect x="84" y="584" width="120" height="8" rx="4" fill="url(#ac)"/>
+</svg>

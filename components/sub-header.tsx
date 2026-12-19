@@ -1,7 +1,7 @@
 "use client";
 
-import Image from "next/image";
 import { HeaderShareButton } from "@/components/header-share-button";
+import { BrandLockup } from "@/components/brand-lockup";
 import { ThemeToggle } from "@/components/theme-toggle";
 import { shareTextFor } from "@/lib/share-copy";
 
@@ -18,7 +18,7 @@ export function SubHeader({ links = [], navLabel = "페이지 메뉴" }: { links
   return (
     <header className="policy-header shell">
       <a className="policy-header-logo" href={`${basePath}/`} aria-label="INDEX WORLD Home">
-        <Image src={`${basePath}/brand/index-world-logo.webp`} alt="INDEX WORLD" width={2172} height={724} priority />
+        <BrandLockup />
       </a>
       {links.length > 0 ? (
         <nav className="policy-header-nav" aria-label={navLabel}>

@@ -80,6 +80,25 @@ export const batch7Posts: BlogPost[] = [
         ],
       },
       {
+        id: "import-price-check",
+        heading: "수입 물가 지표를 볼 때 확인할 것",
+        blocks: [
+          { type: "p", text: "수입물가지수는 수입하는 시점의 가격을 지수로 만든 값이에요. 환율이 오르면 같은 달러 가격이라도 원화로 환산한 수입 단가가 먼저 올라요. 다만 지표가 올랐다고 해서 모두 환율 때문은 아니에요. 국제 원자재 가격이 오른 것인지, 수입하는 품목 구성이 바뀐 것인지 나눠서 봐야 해요." },
+          { type: "p", text: "통계표에는 보통 전월 대비와 전년 동월 대비가 함께 실려요. 환율이 짧은 기간에 크게 움직인 달에는 두 숫자의 차이가 크게 벌어질 수 있어요. 어느 기준인지 확인하지 않으면 같은 지표를 보고도 서로 다른 이야기를 하게 돼요." },
+          {
+            type: "table",
+            caption: "수입 단가가 움직인 이유를 나눠 보는 순서",
+            head: ["확인할 것", "어디서 보나", "읽는 법"],
+            rows: [
+              ["환율", "원/달러 환율 추이", "계약 시점과 결제 시점 사이에 얼마나 움직였는지"],
+              ["국제 가격", "원유·곡물 등 국제 원자재 가격", "환율과 같은 방향인지, 반대 방향인지"],
+              ["품목 구성", "수입물가지수의 품목별 기여도", "특정 품목이 전체 상승을 끌었는지"],
+            ],
+          },
+          { type: "note", title: "수입 단가와 소비자 가격 사이", text: "수입물가지수는 소비자물가지수보다 먼저 움직이는 경우가 많지만, 그 폭이 소비자 가격에 그대로 옮겨지는 것은 아니에요. 유통 단계의 비용과 재고, 경쟁 상황에 따라 반영되는 정도가 달라져요." },
+        ],
+      },
+      {
         id: "how-to-read",
         heading: "기사에서 확인할 세 가지",
         blocks: [
@@ -192,6 +211,25 @@ export const batch7Posts: BlogPost[] = [
         ],
       },
       {
+        id: "what-to-watch",
+        heading: "역전을 확인한 뒤에 함께 보는 숫자들",
+        blocks: [
+          { type: "p", text: "역전 여부만 따로 보면 왜 그런 모양이 생겼는지 알기 어려워요. 단기 금리가 높은 이유가 정책 금리 인상 때문인지, 장기 금리가 낮은 이유가 성장 기대 때문인지에 따라 같은 역전도 다른 뜻을 가져요. 그래서 만기별 금리와 함께 물가, 신용 스프레드, 고용 지표를 나란히 놓고 봐요." },
+          { type: "p", text: "명목 금리로 본 역전이 물가를 뺀 실질 금리에서도 나타나는지도 확인할 필요가 있어요. 기사에 인용된 숫자가 명목인지 실질인지에 따라 같은 시기의 곡선도 다르게 보일 수 있어요." },
+          {
+            type: "table",
+            caption: "역전과 함께 확인하는 지표",
+            head: ["지표", "확인할 점"],
+            rows: [
+              ["만기별 국채 금리", "어느 만기 조합이, 얼마의 폭으로 뒤집혔는지"],
+              ["물가 상승률", "명목 금리와 실질 금리의 차이를 가늠하기 위해"],
+              ["신용 스프레드", "회사채와 국채 금리의 간격이 함께 벌어졌는지"],
+              ["고용·성장 지표", "역전이 시작된 뒤 실물 지표가 어떻게 움직였는지"],
+            ],
+          },
+        ],
+      },
+      {
         id: "limits",
         heading: "숫자로 알 수 없는 것",
         blocks: [
@@ -231,7 +269,7 @@ export const batch7Posts: BlogPost[] = [
       { publisher: "한국은행 경제통계시스템", title: "국고채 금리(만기별)", url: "https://ecos.bok.or.kr" },
       { publisher: "미국 재무부", title: "Daily Treasury Par Yield Curve Rates", url: "https://home.treasury.gov/resource-center/data-chart-center/interest-rates" },
     ],
-    related: ["yield-curve-basics", "yield-curve-shape", "bond-yield", "base-vs-market-rate"],
+    related: ["yield-curve-basics", "yield-curve-shape", "bond-price-yield-inverse", "base-vs-market-rate"],
     image: { src: "/blog/yield-curve-inversion-meaning.jpg", alt: "만기별 금리 곡선이 뒤집힌 모양을 정리한 카드" },
     hashtags: ["#수익률곡선", "#장단기금리", "#금리역전", "#국채", "#INDEXWORLD"],
   },
@@ -305,6 +343,26 @@ export const batch7Posts: BlogPost[] = [
         ],
       },
       {
+        id: "two-numbers",
+        heading: "경상수지와 무역수지, 기사에서 자주 섞이는 두 숫자",
+        blocks: [
+          { type: "p", text: "무역수지는 상품 수출에서 상품 수입을 뺀 값이에요. 경상수지는 여기에 서비스수지, 본원소득수지, 이전소득수지를 더한 값이에요. 그래서 두 숫자는 같은 기간에도 다를 수 있고, 방향이 반대로 가는 달도 있어요." },
+          { type: "p", text: "서비스수지에는 여행·운송·컨설팅 같은 거래가, 본원소득수지에는 배당·이자 같은 해외 투자 수익이 담겨요. 무역수지는 흑자인데 경상수지가 줄었다면 어느 계정에서 차이가 났는지부터 찾아보세요." },
+          {
+            type: "table",
+            caption: "두 숫자가 담고 있는 것",
+            head: ["구분", "포함하는 것", "확인할 곳"],
+            rows: [
+              ["무역수지", "상품 수출에서 상품 수입을 뺀 값", "관세청 무역통계"],
+              ["서비스수지", "여행·운송·사업서비스 등의 거래", "한국은행 국제수지"],
+              ["본원소득수지", "임금·배당·이자 등 해외 투자 수익", "한국은행 국제수지"],
+              ["이전소득수지", "대가 없이 주고받는 송금·지원", "한국은행 국제수지"],
+            ],
+          },
+          { type: "note", title: "같은 기간, 다른 발표", text: "무역수지는 관세청 통계를 바탕으로 빠르게 발표되고, 경상수지는 한국은행이 계정별로 정리해 조금 늦게 공개해요. 두 숫자를 비교할 때는 같은 기간의 자료인지 먼저 확인해요." },
+        ],
+      },
+      {
         id: "how-to-check",
         heading: "발표 자료에서 확인할 순서",
         blocks: [
@@ -343,7 +401,7 @@ export const batch7Posts: BlogPost[] = [
       { publisher: "한국은행", title: "국제수지 통계(경상수지 구성)", url: "https://ecos.bok.or.kr" },
       { publisher: "한국은행", title: "국제수지 보도자료", url: "https://www.bok.or.kr" },
     ],
-    related: ["current-account", "exchange-rate-basics", "macro-indicators-together"],
+    related: ["current-account-basics", "exchange-rate-basics", "macro-indicators-together"],
     image: { src: "/blog/current-account-surplus-feeling.jpg", alt: "경상수지 네 계정의 구성을 정리한 카드" },
     hashtags: ["#경상수지", "#국제수지", "#무역수지", "#본원소득", "#INDEXWORLD"],
   },

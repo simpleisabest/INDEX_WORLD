@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="675" viewBox="0 0 1200 675" role="img" aria-label="밀가루에서 빵까지 부가가치를 단계별로 더하는 예시">
+<rect width="1200" height="675" fill="#f8fafc"/>
+<text x="64" y="92" font-family="Inter, Helvetica, Arial, sans-serif" font-size="26" font-weight="700" fill="#0f766e">VALUE ADDED · 가정 예시</text>
+<text x="64" y="148" font-family="Inter, Helvetica, Arial, sans-serif" font-size="42" font-weight="800" fill="#0f172a">매출을 다 더하면 안 되고, 새로 더한 값만 더합니다</text>
+<rect x="64" y="210" width="250" height="220" rx="20" fill="#ffffff" stroke="#cbd5e1" stroke-width="2"/>
+<text x="88" y="258" font-family="Inter, Helvetica, Arial, sans-serif" font-size="26" font-weight="800" fill="#0f172a">밀 농가</text>
+<text x="88" y="304" font-family="Inter, Helvetica, Arial, sans-serif" font-size="22" fill="#334155">매출 500원</text>
+<text x="88" y="338" font-family="Inter, Helvetica, Arial, sans-serif" font-size="22" fill="#64748b">중간재 0원</text>
+<text x="88" y="394" font-family="Inter, Helvetica, Arial, sans-serif" font-size="26" font-weight="800" fill="#0f766e">부가가치 500</text>
+<path d="M326 320 H366" stroke="#94a3b8" stroke-width="5" stroke-linecap="round"/>
+<path d="M356 308 L370 320 L356 332" fill="none" stroke="#94a3b8" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="378" y="210" width="250" height="220" rx="20" fill="#ffffff" stroke="#cbd5e1" stroke-width="2"/>
+<text x="402" y="258" font-family="Inter, Helvetica, Arial, sans-serif" font-size="26" font-weight="800" fill="#0f172a">제분소</text>
+<text x="402" y="304" font-family="Inter, Helvetica, Arial, sans-serif" font-size="22" fill="#334155">매출 800원</text>
+<text x="402" y="338" font-family="Inter, Helvetica, Arial, sans-serif" font-size="22" fill="#64748b">중간재 500원</text>
+<text x="402" y="394" font-family="Inter, Helvetica, Arial, sans-serif" font-size="26" font-weight="800" fill="#0f766e">부가가치 300</text>
+<path d="M640 320 H680" stroke="#94a3b8" stroke-width="5" stroke-linecap="round"/>
+<path d="M670 308 L684 320 L670 332" fill="none" stroke="#94a3b8" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="692" y="210" width="250" height="220" rx="20" fill="#ffffff" stroke="#cbd5e1" stroke-width="2"/>
+<text x="716" y="258" font-family="Inter, Helvetica, Arial, sans-serif" font-size="26" font-weight="800" fill="#0f172a">빵집</text>
+<text x="716" y="304" font-family="Inter, Helvetica, Arial, sans-serif" font-size="22" fill="#334155">매출 1,500원</text>
+<text x="716" y="338" font-family="Inter, Helvetica, Arial, sans-serif" font-size="22" fill="#64748b">중간재 800원</text>
+<text x="716" y="394" font-family="Inter, Helvetica, Arial, sans-serif" font-size="26" font-weight="800" fill="#0f766e">부가가치 700</text>
+<rect x="978" y="210" width="158" height="220" rx="20" fill="#0f172a"/>
+<text x="1057" y="270" text-anchor="middle" font-family="Inter, Helvetica, Arial, sans-serif" font-size="24" font-weight="700" fill="#94a3b8">세 단계 합계</text>
+<text x="1057" y="330" text-anchor="middle" font-family="Inter, Helvetica, Arial, sans-serif" font-size="40" font-weight="800" fill="#ffd166">1,500</text>
+<text x="1057" y="376" text-anchor="middle" font-family="Inter, Helvetica, Arial, sans-serif" font-size="22" fill="#ffffff">GDP</text>
+<rect x="64" y="474" width="1072" height="140" rx="20" fill="#fee2e2"/>
+<text x="92" y="522" font-family="Inter, Helvetica, Arial, sans-serif" font-size="24" font-weight="800" fill="#b91c1c">매출을 그대로 다 더하면 2,800원 — 중간재가 두 번, 세 번 계산됩니다</text>
+<text x="92" y="566" font-family="Inter, Helvetica, Arial, sans-serif" font-size="22" fill="#7f1d1d">그래서 생산 접근은 매출(500+800+1,500)이 아니라 부가가치(500+300+700)를 더합니다.</text>
+</svg>
