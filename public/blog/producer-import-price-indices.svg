@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="675" viewBox="0 0 1200 675" role="img" aria-label="생산자물가지수와 수입물가지수 읽는 법 도해">
+<defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0d1b2a"/><stop offset="1" stop-color="#173b56"/></linearGradient></defs>
+<rect width="1200" height="675" fill="url(#bg)"/>
+<rect x="40" y="40" width="1120" height="595" rx="28" fill="#ffffff" fill-opacity="0.05" stroke="#ffffff" stroke-opacity="0.16" stroke-width="2"/>
+<text x="84" y="124" font-family="Inter, Pretendard, 'Noto Sans KR', Helvetica, Arial, sans-serif" font-size="28" font-weight="700" fill="#8fd3ff">PPI · IMPORT PRICE INDICES</text>
+<text x="84" y="190" font-family="Inter, Pretendard, 'Noto Sans KR', Helvetica, Arial, sans-serif" font-size="46" font-weight="800" fill="#ffffff">생산자·수입물가지수, 소비자물가보다 먼저 움직입니다</text>
+<rect x="84" y="250" width="500" height="230" rx="22" fill="#8fd3ff" fill-opacity="0.12" stroke="#8fd3ff" stroke-opacity="0.6" stroke-width="2"/>
+<text x="116" y="310" font-family="Inter, Pretendard, 'Noto Sans KR', Helvetica, Arial, sans-serif" font-size="34" font-weight="800" fill="#8fd3ff">생산자물가지수 (PPI)</text>
+<text x="116" y="360" font-family="Inter, Pretendard, 'Noto Sans KR', Helvetica, Arial, sans-serif" font-size="24" fill="#dbeafe">국내 생산자가 국내 시장에 출하하는</text>
+<text x="116" y="398" font-family="Inter, Pretendard, 'Noto Sans KR', Helvetica, Arial, sans-serif" font-size="24" fill="#dbeafe">상품·서비스의 가격 변동</text>
+<text x="116" y="448" font-family="Inter, Pretendard, 'Noto Sans KR', Helvetica, Arial, sans-serif" font-size="24" font-weight="700" fill="#ffd166">공장 출하 단계의 가격</text>
+<rect x="616" y="250" width="500" height="230" rx="22" fill="#ffffff" fill-opacity="0.08" stroke="#ffffff" stroke-opacity="0.4" stroke-width="2"/>
+<text x="648" y="310" font-family="Inter, Pretendard, 'Noto Sans KR', Helvetica, Arial, sans-serif" font-size="34" font-weight="800" fill="#ffffff">수입물가지수</text>
+<text x="648" y="360" font-family="Inter, Pretendard, 'Noto Sans KR', Helvetica, Arial, sans-serif" font-size="24" fill="#e5e7eb">수입 원재료·중간재·소비재의</text>
+<text x="648" y="398" font-family="Inter, Pretendard, 'Noto Sans KR', Helvetica, Arial, sans-serif" font-size="24" fill="#e5e7eb">계약통화·원화 기준 가격 변동</text>
+<text x="648" y="448" font-family="Inter, Pretendard, 'Noto Sans KR', Helvetica, Arial, sans-serif" font-size="24" font-weight="700" fill="#93c5fd">환율과 국제 원자재 가격이 먼저 닿는 곳</text>
+<text x="84" y="560" font-family="Inter, Pretendard, 'Noto Sans KR', Helvetica, Arial, sans-serif" font-size="24" fill="#cbd5e1">물가 지표는 ‘어느 단계의 가격을 재는지’가 다릅니다.</text>
+<rect x="84" y="588" width="150" height="8" rx="4" fill="#ffd166"/>
+</svg>

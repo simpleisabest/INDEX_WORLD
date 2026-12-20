@@ -131,7 +131,7 @@ export const INDEX_CATEGORIES: IndexCategory[] = [
       "바스켓과 가중치를 다뤄요.",
     ],
     keywords: ["소비자물가", "CPI", "물가 바스켓", "체감물가"],
-    posts: ["cpi-basket-weights", "variance-across-categories", "cpi-vs-gdp-deflator"],
+    posts: ["cpi-basket-weights", "variance-across-categories", "cpi-vs-gdp-deflator", "producer-import-price-indices"],
   },
   {
     slug: "core-inflation",
