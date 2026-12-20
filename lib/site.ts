@@ -5,7 +5,7 @@ export const operator = {
   representative: "유광호",
   businessNumber: "496-11-03655",
   mailOrderNumber: "제2026-서울강서-3402호",
-  phone: "010-8040-7997",
+  phone: "0507-0179-3889",
   email: "simpleisabest@gmail.com",
   /** 푸터 최하단 문의 한 줄 — 2026-12-20 지시(`[#132980]`·`[#132995]`) `[편지] support@indexworld.app` */
   supportEmail: "support@indexworld.app",
