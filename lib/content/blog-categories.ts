@@ -235,7 +235,7 @@ export const INDEX_CATEGORIES: IndexCategory[] = [
       "지표의 시차를 다뤄요.",
     ],
     keywords: ["선행지표", "동행지표", "후행지표", "경기순환"],
-    posts: ["leading-coincident-lagging", "why-markets-move-before-rates"],
+    posts: ["leading-coincident-lagging", "why-markets-move-before-rates", "sentiment-indices-csi-bsi"],
   },
   {
     slug: "data-reading",

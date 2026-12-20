@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="675" viewBox="0 0 1200 675" role="img" aria-label="설문 지표를 읽을 때 확인할 네 가지 도해">
+<defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#101826"/><stop offset="1" stop-color="#1f3550"/></linearGradient></defs>
+<rect width="1200" height="675" fill="url(#bg)"/>
+<text x="72" y="96" font-family="Inter, Pretendard, 'Noto Sans KR', Helvetica, Arial, sans-serif" font-size="40" font-weight="800" fill="#ffffff">설문 지표를 읽을 때 확인할 네 가지</text>
+<rect x="72" y="140" width="520" height="150" rx="20" fill="#ffffff" fill-opacity="0.06" stroke="#67e8b0" stroke-opacity="0.5" stroke-width="2"/>
+<text x="100" y="196" font-family="Inter, Pretendard, 'Noto Sans KR', Helvetica, Arial, sans-serif" font-size="27" font-weight="700" fill="#67e8b0">① 실적치인지 전망치인지</text>
+<text x="100" y="242" font-family="Inter, Pretendard, 'Noto Sans KR', Helvetica, Arial, sans-serif" font-size="23" fill="#dbeafe">BSI는 실적치와 전망치가 따로 발표됩니다.</text>
+<rect x="608" y="140" width="520" height="150" rx="20" fill="#ffffff" fill-opacity="0.06" stroke="#67e8b0" stroke-opacity="0.5" stroke-width="2"/>
+<text x="636" y="196" font-family="Inter, Pretendard, 'Noto Sans KR', Helvetica, Arial, sans-serif" font-size="27" font-weight="700" fill="#67e8b0">② 100 기준선과의 거리</text>
+<text x="636" y="242" font-family="Inter, Pretendard, 'Noto Sans KR', Helvetica, Arial, sans-serif" font-size="23" fill="#dbeafe">기준보다 얼마나 위·아래인지 봅니다.</text>
+<rect x="72" y="318" width="520" height="150" rx="20" fill="#ffffff" fill-opacity="0.06" stroke="#67e8b0" stroke-opacity="0.5" stroke-width="2"/>
+<text x="100" y="374" font-family="Inter, Pretendard, 'Noto Sans KR', Helvetica, Arial, sans-serif" font-size="27" font-weight="700" fill="#67e8b0">③ 조사 대상과 응답 시점</text>
+<text x="100" y="420" font-family="Inter, Pretendard, 'Noto Sans KR', Helvetica, Arial, sans-serif" font-size="23" fill="#dbeafe">누구를 언제 물었는지가 숫자를 바꿉니다.</text>
+<rect x="608" y="318" width="520" height="150" rx="20" fill="#ffffff" fill-opacity="0.06" stroke="#67e8b0" stroke-opacity="0.5" stroke-width="2"/>
+<text x="636" y="374" font-family="Inter, Pretendard, 'Noto Sans KR', Helvetica, Arial, sans-serif" font-size="27" font-weight="700" fill="#67e8b0">④ 실제 지표와의 대조</text>
+<text x="636" y="420" font-family="Inter, Pretendard, 'Noto Sans KR', Helvetica, Arial, sans-serif" font-size="23" fill="#dbeafe">체감과 소비·생산 통계를 나란히 봅니다.</text>
+<text x="72" y="566" font-family="Inter, Pretendard, 'Noto Sans KR', Helvetica, Arial, sans-serif" font-size="24" fill="#94a3b8">지표는 정의와 메커니즘을 설명하는 자료이며, 투자 판단의 근거가 아닙니다.</text>
+</svg>

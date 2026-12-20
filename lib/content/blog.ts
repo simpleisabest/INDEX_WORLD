@@ -9,6 +9,7 @@ import { batch9Posts } from "./blog-batch9.ts";
 import { batch10Posts } from "./blog-batch10.ts";
 import { batch11Posts } from "./blog-batch11.ts";
 import { batch12Posts } from "./blog-batch12.ts";
+import { batch13Posts } from "./blog-batch13.ts";
 import { INDEX_CATEGORIES } from "./blog-categories.ts";
 import { withBlogUpgrade202612 } from "./upgrade-2026-12-p1.ts";
 import { withBlogUpgrade202612P2 } from "./upgrade-2026-12-p2.ts";
@@ -778,7 +779,7 @@ const basePosts: BlogPost[] = [
   }
 ];
 
-export const blogPosts: BlogPost[] = withBlogUpgrade202612P2(withBlogUpgrade202612([...basePosts, ...batch2Posts, ...batch3Posts, ...batch4Posts, ...batch5Posts, ...batch6Posts, ...batch7Posts, ...batch8Posts, ...batch9Posts, ...batch10Posts, ...batch11Posts, ...batch12Posts]));
+export const blogPosts: BlogPost[] = withBlogUpgrade202612P2(withBlogUpgrade202612([...basePosts, ...batch2Posts, ...batch3Posts, ...batch4Posts, ...batch5Posts, ...batch6Posts, ...batch7Posts, ...batch8Posts, ...batch9Posts, ...batch10Posts, ...batch11Posts, ...batch12Posts, ...batch13Posts]));
 
 export function blogPost(slug: string): BlogPost | undefined {
   return blogPosts.find((post) => post.slug === slug);
