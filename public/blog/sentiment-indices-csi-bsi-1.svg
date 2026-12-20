@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="675" viewBox="0 0 1200 675" role="img" aria-label="지수 100의 의미와 계산 구조 도해">
+<defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#101826"/><stop offset="1" stop-color="#1f3550"/></linearGradient></defs>
+<rect width="1200" height="675" fill="url(#bg)"/>
+<text x="72" y="96" font-family="Inter, Pretendard, 'Noto Sans KR', Helvetica, Arial, sans-serif" font-size="40" font-weight="800" fill="#ffffff">100은 ‘긍정과 부정이 같다’는 뜻입니다</text>
+<rect x="72" y="140" width="520" height="190" rx="20" fill="#ffffff" fill-opacity="0.06" stroke="#67e8b0" stroke-opacity="0.5" stroke-width="2"/>
+<text x="100" y="196" font-family="Inter, Pretendard, 'Noto Sans KR', Helvetica, Arial, sans-serif" font-size="28" font-weight="700" fill="#67e8b0">100보다 크면</text>
+<text x="100" y="242" font-family="Inter, Pretendard, 'Noto Sans KR', Helvetica, Arial, sans-serif" font-size="24" fill="#dbeafe">긍정 응답이 부정 응답보다 많음</text>
+<text x="100" y="278" font-family="Inter, Pretendard, 'Noto Sans KR', Helvetica, Arial, sans-serif" font-size="24" fill="#dbeafe">예: 102 → 긍정이 2만큼 더 많음</text>
+<text x="100" y="310" font-family="Inter, Pretendard, 'Noto Sans KR', Helvetica, Arial, sans-serif" font-size="21" fill="#94a3b8">(설문·산출 방식에 따라 표준화 값)</text>
+<rect x="608" y="140" width="520" height="190" rx="20" fill="#ffffff" fill-opacity="0.06" stroke="#f87171" stroke-opacity="0.5" stroke-width="2"/>
+<text x="636" y="196" font-family="Inter, Pretendard, 'Noto Sans KR', Helvetica, Arial, sans-serif" font-size="28" font-weight="700" fill="#fca5a5">100보다 작으면</text>
+<text x="636" y="242" font-family="Inter, Pretendard, 'Noto Sans KR', Helvetica, Arial, sans-serif" font-size="24" fill="#dbeafe">부정 응답이 긍정 응답보다 많음</text>
+<text x="636" y="278" font-family="Inter, Pretendard, 'Noto Sans KR', Helvetica, Arial, sans-serif" font-size="24" fill="#dbeafe">예: 94 → 부정이 6만큼 더 많음</text>
+<text x="636" y="310" font-family="Inter, Pretendard, 'Noto Sans KR', Helvetica, Arial, sans-serif" font-size="21" fill="#94a3b8">0에 가까울수록 부정이 압도적</text>
+<rect x="72" y="366" width="1056" height="120" rx="20" fill="#ffffff" fill-opacity="0.04" stroke="#ffffff" stroke-opacity="0.2" stroke-width="2"/>
+<text x="100" y="414" font-family="Inter, Pretendard, 'Noto Sans KR', Helvetica, Arial, sans-serif" font-size="25" fill="#ffffff">응답 예시 — “6개월 뒤 경기가 좋아질까?”</text>
+<text x="100" y="456" font-family="Inter, Pretendard, 'Noto Sans KR', Helvetica, Arial, sans-serif" font-size="23" fill="#cbd5e1">좋아질 것 40% · 비슷할 것 35% · 나빠질 것 25% → 긍정−부정 = +15 → 지수 115 (단순 예시)</text>
+<text x="72" y="566" font-family="Inter, Pretendard, 'Noto Sans KR', Helvetica, Arial, sans-serif" font-size="23" fill="#94a3b8">지수의 계산식과 기준 시점은 기관마다 다르므로, 발표 기관의 설명을 함께 봅니다.</text>
+</svg>

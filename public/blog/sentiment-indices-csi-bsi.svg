@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="675" viewBox="0 0 1200 675" role="img" aria-label="소비자심리지수와 기업경기실사지수 읽는 법 도해">
+<defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0d1b2a"/><stop offset="1" stop-color="#173b56"/></linearGradient></defs>
+<rect width="1200" height="675" fill="url(#bg)"/>
+<rect x="40" y="40" width="1120" height="595" rx="28" fill="#ffffff" fill-opacity="0.05" stroke="#ffffff" stroke-opacity="0.16" stroke-width="2"/>
+<text x="84" y="124" font-family="Inter, Pretendard, 'Noto Sans KR', Helvetica, Arial, sans-serif" font-size="28" font-weight="700" fill="#8fd3ff">CSI · BSI · SURVEY INDICES</text>
+<text x="84" y="190" font-family="Inter, Pretendard, 'Noto Sans KR', Helvetica, Arial, sans-serif" font-size="46" font-weight="800" fill="#ffffff">설문으로 만든 경기 지표, 100이 기준선입니다</text>
+<rect x="84" y="250" width="500" height="230" rx="22" fill="#8fd3ff" fill-opacity="0.12" stroke="#8fd3ff" stroke-opacity="0.6" stroke-width="2"/>
+<text x="116" y="310" font-family="Inter, Pretendard, 'Noto Sans KR', Helvetica, Arial, sans-serif" font-size="34" font-weight="800" fill="#8fd3ff">소비자심리지수 (CSI)</text>
+<text x="116" y="360" font-family="Inter, Pretendard, 'Noto Sans KR', Helvetica, Arial, sans-serif" font-size="24" fill="#dbeafe">가계가 느끼는 경기·생활형편·소비지출</text>
+<text x="116" y="398" font-family="Inter, Pretendard, 'Noto Sans KR', Helvetica, Arial, sans-serif" font-size="24" fill="#dbeafe">한국은행 소비자동향조사</text>
+<text x="116" y="448" font-family="Inter, Pretendard, 'Noto Sans KR', Helvetica, Arial, sans-serif" font-size="24" font-weight="700" fill="#ffd166">100보다 크면 긍정 응답이 더 많음</text>
+<rect x="616" y="250" width="500" height="230" rx="22" fill="#ffffff" fill-opacity="0.08" stroke="#ffffff" stroke-opacity="0.4" stroke-width="2"/>
+<text x="648" y="310" font-family="Inter, Pretendard, 'Noto Sans KR', Helvetica, Arial, sans-serif" font-size="34" font-weight="800" fill="#ffffff">기업경기실사지수 (BSI)</text>
+<text x="648" y="360" font-family="Inter, Pretendard, 'Noto Sans KR', Helvetica, Arial, sans-serif" font-size="24" fill="#e5e7eb">기업이 보는 매출·수익성·업황</text>
+<text x="648" y="398" font-family="Inter, Pretendard, 'Noto Sans KR', Helvetica, Arial, sans-serif" font-size="24" fill="#e5e7eb">실적치와 전망치를 나눠 발표</text>
+<text x="648" y="448" font-family="Inter, Pretendard, 'Noto Sans KR', Helvetica, Arial, sans-serif" font-size="24" font-weight="700" fill="#93c5fd">체감과 실제 지표는 다를 수 있음</text>
+<text x="84" y="560" font-family="Inter, Pretendard, 'Noto Sans KR', Helvetica, Arial, sans-serif" font-size="24" fill="#cbd5e1">100은 기준선일 뿐, 숫자 하나로 경기 전체를 단정하지 않습니다.</text>
+<rect x="84" y="588" width="150" height="8" rx="4" fill="#ffd166"/>
+</svg>
