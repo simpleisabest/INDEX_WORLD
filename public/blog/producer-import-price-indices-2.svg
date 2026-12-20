@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="675" viewBox="0 0 1200 675" role="img" aria-label="생산자·수입물가지수를 읽을 때 확인할 네 가지 도해">
+<defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#101826"/><stop offset="1" stop-color="#1f3550"/></linearGradient></defs>
+<rect width="1200" height="675" fill="url(#bg)"/>
+<text x="72" y="96" font-family="Inter, Pretendard, 'Noto Sans KR', Helvetica, Arial, sans-serif" font-size="40" font-weight="800" fill="#ffffff">읽을 때 확인할 네 가지</text>
+<rect x="72" y="140" width="520" height="150" rx="20" fill="#ffffff" fill-opacity="0.06" stroke="#67e8b0" stroke-opacity="0.5" stroke-width="2"/>
+<text x="100" y="196" font-family="Inter, Pretendard, 'Noto Sans KR', Helvetica, Arial, sans-serif" font-size="27" font-weight="700" fill="#67e8b0">① 무엇을 재는 지수인지</text>
+<text x="100" y="242" font-family="Inter, Pretendard, 'Noto Sans KR', Helvetica, Arial, sans-serif" font-size="23" fill="#dbeafe">국내 출하(PPI)인지 수입 단계인지 구분합니다.</text>
+<rect x="608" y="140" width="520" height="150" rx="20" fill="#ffffff" fill-opacity="0.06" stroke="#67e8b0" stroke-opacity="0.5" stroke-width="2"/>
+<text x="636" y="196" font-family="Inter, Pretendard, 'Noto Sans KR', Helvetica, Arial, sans-serif" font-size="27" font-weight="700" fill="#67e8b0">② 계약통화 기준인지 원화 기준인지</text>
+<text x="636" y="242" font-family="Inter, Pretendard, 'Noto Sans KR', Helvetica, Arial, sans-serif" font-size="23" fill="#dbeafe">수입물가는 환율 효과가 들어간 기준을 구분합니다.</text>
+<rect x="72" y="318" width="520" height="150" rx="20" fill="#ffffff" fill-opacity="0.06" stroke="#67e8b0" stroke-opacity="0.5" stroke-width="2"/>
+<text x="100" y="374" font-family="Inter, Pretendard, 'Noto Sans KR', Helvetica, Arial, sans-serif" font-size="27" font-weight="700" fill="#67e8b0">③ 전월비인지 전년 동월비인지</text>
+<text x="100" y="420" font-family="Inter, Pretendard, 'Noto Sans KR', Helvetica, Arial, sans-serif" font-size="23" fill="#dbeafe">계절·기저 효과를 가려내야 방향이 보입니다.</text>
+<rect x="608" y="318" width="520" height="150" rx="20" fill="#ffffff" fill-opacity="0.06" stroke="#67e8b0" stroke-opacity="0.5" stroke-width="2"/>
+<text x="636" y="374" font-family="Inter, Pretendard, 'Noto Sans KR', Helvetica, Arial, sans-serif" font-size="27" font-weight="700" fill="#67e8b0">④ 어느 품목이 움직였는지</text>
+<text x="636" y="420" font-family="Inter, Pretendard, 'Noto Sans KR', Helvetica, Arial, sans-serif" font-size="23" fill="#dbeafe">전체 지수보다 품목별 기여도를 함께 봅니다.</text>
+<text x="72" y="560" font-family="Inter, Pretendard, 'Noto Sans KR', Helvetica, Arial, sans-serif" font-size="23" fill="#94a3b8">지수는 발표 기관·기준 연도·가중치가 바뀌면 과거와 곧바로 비교하기 어려울 수 있습니다.</text>
+</svg>

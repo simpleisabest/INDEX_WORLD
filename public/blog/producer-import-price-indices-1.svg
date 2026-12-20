@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="675" viewBox="0 0 1200 675" role="img" aria-label="수입물가에서 소비자물가로 이어지는 물가 흐름 도해">
+<defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#101826"/><stop offset="1" stop-color="#1f3550"/></linearGradient></defs>
+<rect width="1200" height="675" fill="url(#bg)"/>
+<text x="72" y="96" font-family="Inter, Pretendard, 'Noto Sans KR', Helvetica, Arial, sans-serif" font-size="40" font-weight="800" fill="#ffffff">물가는 한 단계씩 옮겨 갑니다</text>
+<rect x="72" y="140" width="320" height="200" rx="20" fill="#ffffff" fill-opacity="0.06" stroke="#f59e0b" stroke-opacity="0.7" stroke-width="2"/>
+<text x="100" y="196" font-family="Inter, Pretendard, 'Noto Sans KR', Helvetica, Arial, sans-serif" font-size="26" font-weight="700" fill="#fcd34d">① 국제 원자재·환율</text>
+<text x="100" y="240" font-family="Inter, Pretendard, 'Noto Sans KR', Helvetica, Arial, sans-serif" font-size="22" fill="#dbeafe">원유·곡물·금속 가격</text>
+<text x="100" y="276" font-family="Inter, Pretendard, 'Noto Sans KR', Helvetica, Arial, sans-serif" font-size="22" fill="#dbeafe">원/달러 등 환율 변동</text>
+<text x="100" y="316" font-family="Inter, Pretendard, 'Noto Sans KR', Helvetica, Arial, sans-serif" font-size="20" fill="#94a3b8">가장 먼저 움직이는 값</text>
+<rect x="440" y="140" width="320" height="200" rx="20" fill="#ffffff" fill-opacity="0.06" stroke="#8fd3ff" stroke-opacity="0.7" stroke-width="2"/>
+<text x="468" y="196" font-family="Inter, Pretendard, 'Noto Sans KR', Helvetica, Arial, sans-serif" font-size="26" font-weight="700" fill="#8fd3ff">② 수입물가지수</text>
+<text x="468" y="240" font-family="Inter, Pretendard, 'Noto Sans KR', Helvetica, Arial, sans-serif" font-size="22" fill="#dbeafe">원재료·중간재·자본재·소비재</text>
+<text x="468" y="276" font-family="Inter, Pretendard, 'Noto Sans KR', Helvetica, Arial, sans-serif" font-size="22" fill="#dbeafe">계약통화 기준 · 원화 기준</text>
+<text x="468" y="316" font-family="Inter, Pretendard, 'Noto Sans KR', Helvetica, Arial, sans-serif" font-size="20" fill="#94a3b8">수입 단계의 가격</text>
+<rect x="808" y="140" width="320" height="200" rx="20" fill="#ffffff" fill-opacity="0.06" stroke="#67e8b0" stroke-opacity="0.7" stroke-width="2"/>
+<text x="836" y="196" font-family="Inter, Pretendard, 'Noto Sans KR', Helvetica, Arial, sans-serif" font-size="26" font-weight="700" fill="#67e8b0">③ 생산자물가지수</text>
+<text x="836" y="240" font-family="Inter, Pretendard, 'Noto Sans KR', Helvetica, Arial, sans-serif" font-size="22" fill="#dbeafe">공산품·농림수산품</text>
+<text x="836" y="276" font-family="Inter, Pretendard, 'Noto Sans KR', Helvetica, Arial, sans-serif" font-size="22" fill="#dbeafe">전력·가스·수도, 서비스</text>
+<text x="836" y="316" font-family="Inter, Pretendard, 'Noto Sans KR', Helvetica, Arial, sans-serif" font-size="20" fill="#94a3b8">국내 출하 단계의 가격</text>
+<path d="M400 240 H432" stroke="#cbd5e1" stroke-width="4"/><path d="M424 230 L436 240 L424 250" fill="none" stroke="#cbd5e1" stroke-width="4"/>
+<path d="M768 240 H800" stroke="#cbd5e1" stroke-width="4"/><path d="M792 230 L804 240 L792 250" fill="none" stroke="#cbd5e1" stroke-width="4"/>
+<rect x="72" y="380" width="1056" height="130" rx="20" fill="#ffffff" fill-opacity="0.05" stroke="#ffffff" stroke-opacity="0.25" stroke-width="2"/>
+<text x="100" y="428" font-family="Inter, Pretendard, 'Noto Sans KR', Helvetica, Arial, sans-serif" font-size="26" font-weight="700" fill="#ffffff">④ 소비자물가지수 (CPI) — 소비자가 실제로 사는 가격</text>
+<text x="100" y="470" font-family="Inter, Pretendard, 'Noto Sans KR', Helvetica, Arial, sans-serif" font-size="22" fill="#cbd5e1">유통 마진·임대료·인건비·세금을 거치므로 전가 시점과 폭은 품목마다 다릅니다.</text>
+<text x="72" y="580" font-family="Inter, Pretendard, 'Noto Sans KR', Helvetica, Arial, sans-serif" font-size="22" fill="#94a3b8">단계가 올라간다고 가격이 똑같이 오르지는 않습니다. 비용 구조와 계약 시점에 따라 전가율이 달라집니다.</text>
+</svg>
