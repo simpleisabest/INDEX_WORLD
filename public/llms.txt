@@ -1,0 +1,38 @@
+# INDEX WORLD™ (indexworld.app)
+
+> 세계 각국의 인구·경제·물가·에너지 데이터를 한 화면에서 검색하고 비교하는 글로벌 데이터 플랫폼입니다. 출처가 확인된 공식 통계만 골라 국가별 숫자를 나란히 놓고, 값마다 기준연도를 함께 표시합니다. 100% 무료, 회원가입 없이 바로 사용합니다.
+> 운영: 비자이토(BIZAITO) · INDEX WORLD · 문의: support@indexworld.app
+
+## 주요 페이지
+
+- [홈](https://indexworld.app/): 주요국 지표 비교 매트릭스와 한국 검증 지표를 보여 줍니다.
+- [지표 해설](https://indexworld.app/guides/): 인구·물가·성장·금리·고용 등 지표를 읽는 방법을 설명합니다.
+- [블로그](https://indexworld.app/blog/): 경제 지표를 읽는 기준을 다룹니다.
+- [데이터 출처·산출 방법](https://indexworld.app/methodology/): 출처·기준시점·단위·버전·라이선스를 추적하고 산출식을 밝힙니다.
+- [소개](https://indexworld.app/about/)
+- [문의](https://indexworld.app/contact/)
+
+### 한국 검증 지표
+
+- [대한민국 총인구](https://indexworld.app/korea/population/)
+- [인구 연간 증감](https://indexworld.app/korea/population-change/)
+- [소비자물가 상승률](https://indexworld.app/korea/consumer-price-inflation/)
+- [1인당 GDP](https://indexworld.app/korea/gdp-per-capita/)
+- [실업률](https://indexworld.app/korea/unemployment-rate/)
+- [출생시 기대수명](https://indexworld.app/korea/life-expectancy/)
+- [아파트 매매가격지수](https://indexworld.app/korea/apartment-price-index/)
+- [아파트 전세가격지수](https://indexworld.app/korea/jeonse-price-index/)
+- [미분양 주택](https://indexworld.app/korea/unsold-housing/)
+- [주택 인허가](https://indexworld.app/korea/housing-permits/)
+
+## 운영 원칙
+
+- 국가 간 비교 수치는 World Bank World Development Indicators 공개 API(CC BY 4.0)의 최신 연간 관측치를 사용하며, 국가별 기준연도가 다르면 표에 표시합니다.
+- 국내 지표는 각 공식 출처의 검증된 값만 공개하며, 세계은행 지표와 분리해 보여 줍니다.
+- 모든 공개 값은 출처·기준시점·단위·라이선스를 추적할 수 있어야 한다는 원칙을 따릅니다.
+
+## 안내
+
+- 이용약관: https://indexworld.app/terms/
+- 개인정보처리방침: https://indexworld.app/privacy/
+- 사이트맵: https://indexworld.app/sitemap.xml
