@@ -37,6 +37,7 @@ export async function generateMetadata({ params }: { params: Promise<{ slug: str
       description: category.description,
       siteName: "INDEX WORLD",
       locale: "ko_KR",
+      images: [{ url: `${origin}/og-image.png`, width: 1200, height: 630, alt: `${category.name} | INDEX WORLD` }],
     },
   };
 }
