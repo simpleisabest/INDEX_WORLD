@@ -9,7 +9,7 @@ export const metadata: Metadata = {
 };
 
 export default function Privacy() {
-  return <PolicyPage eyebrow="PRIVACY POLICY · 개인정보처리방침" title="개인정보처리방침" summary="INDEX WORLD(이하 “서비스”)는 회원가입 없이 이용할 수 있는 공개 데이터 탐색 서비스입니다. 이 방침은 서비스가 어떤 정보를 처리하고, 어떤 목적으로 얼마 동안 보관하며, 이용자가 어떤 권리를 어떻게 행사할 수 있는지 설명합니다.">
+  return <PolicyPage eyebrow="PRIVACY POLICY · 개인정보처리방침" title="개인정보처리방침" summary="INDEX WORLD(이하 “서비스”)는 회원가입 없이 이용할 수 있는 공개 데이터 탐색 서비스입니다. 이 방침은 서비스가 어떤 정보를 처리하고, 어떤 목적으로 얼마 동안 보관하며, 이용자가 어떤 권리를 어떻게 행사할 수 있는지 설명합니다." path="/privacy/">
     <section>
       <h2>1. 처리하는 개인정보 항목과 수집 방법</h2>
       <p>서비스는 이름, 주민등록번호, 주소, 결제수단처럼 이용자를 직접 식별하는 정보를 요구하지 않으며, 회원 계정이나 데이터베이스 기반 개인 프로필을 운영하지 않습니다. 다만 서비스를 제공하는 과정에서 다음 정보가 자동 또는 이용자의 선택으로 처리될 수 있습니다.</p>
