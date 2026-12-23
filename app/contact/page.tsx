@@ -16,7 +16,7 @@ const inquiryTypes = [
 ] as const;
 
 export default function Contact() {
-  return <PolicyPage eyebrow="CONTACT · 문의" title="문의하기" summary="INDEX WORLD는 공식 출처의 데이터를 검증해 공개합니다. 데이터 오류 제보와 정정 요청을 가장 중요하게 처리하며, 어떤 문의든 확인 후 회신합니다." updated="2026-12-05">
+  return <PolicyPage eyebrow="CONTACT · 문의" title="문의하기" summary="INDEX WORLD는 공식 출처의 데이터를 검증해 공개합니다. 데이터 오류 제보와 정정 요청을 가장 중요하게 처리하며, 어떤 문의든 확인 후 회신합니다." updated="2026-12-05" path="/contact/">
     <section>
       <h2>이메일 문의</h2>
       <p>모든 문의는 <a href={`mailto:${operator.email}`}>{operator.email}</a>로 받습니다. 제목에 문의 유형을 적어 주시면 더 빠르게 담당을 확인할 수 있습니다. 예: <code>[데이터 오류] 아파트 매매가격지수 2026-09</code>.</p>
