@@ -15,9 +15,10 @@ const policyLinks = [
   { href: "/contact/", label: "Contact" },
 ];
 
-export function PolicyPage({ eyebrow, title, summary, children, updated = "2026-12-05", updatedLabel = "Last updated" }: { eyebrow: string; title: string; summary: string; children: ReactNode; updated?: string; updatedLabel?: string }) {
+export function PolicyPage({ eyebrow, title, summary, children, updated = "2026-12-05", updatedLabel = "Last updated", jsonLd }: { eyebrow: string; title: string; summary: string; children: ReactNode; updated?: string; updatedLabel?: string; jsonLd?: unknown }) {
   return (
     <main className="policy-page">
+      {jsonLd ? <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd).replace(/</g, "\\u003c") }} /> : null}
       <SubHeader links={policyLinks} navLabel="Policy navigation" />
       <article className="policy-content shell">
         <p className="policy-eyebrow">{eyebrow}</p>
