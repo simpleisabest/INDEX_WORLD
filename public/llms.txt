@@ -6,6 +6,8 @@
 ## 주요 페이지
 
 - [홈](https://indexworld.app/): 주요국 지표 비교 매트릭스와 한국 검증 지표를 보여 줍니다.
+- [인덱스 월드 레이더](https://indexworld.app/ko/radar/): 세계은행 World Development Indicators를 매일 자동 수집한 최신 공식 지표. 경제·주택·금리·물가·환율·인구·고용 7개 카테고리.
+- [Index World Radar](https://indexworld.app/en/radar/): the same daily World Bank WDI readings in English.
 - [지표 해설](https://indexworld.app/guides/): 인구·물가·성장·금리·고용 등 지표를 읽는 방법을 설명합니다.
 - [블로그](https://indexworld.app/blog/): 경제 지표를 읽는 기준을 다룹니다.
 - [데이터 출처·산출 방법](https://indexworld.app/methodology/): 출처·기준시점·단위·버전·라이선스를 추적하고 산출식을 밝힙니다.
