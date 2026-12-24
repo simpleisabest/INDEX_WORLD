@@ -7,3 +7,23 @@
 .blog-crumb { display:flex; flex-wrap:wrap; align-items:center; gap:6px; margin-bottom:10px; color:var(--muted); font-size:.85rem; font-weight:700; }
 .blog-crumb a { color:var(--muted); text-decoration:none; }
 .blog-crumb a:hover { color:var(--blue); }
+
+/* 2026-12-24 — 카테고리 페이지 GEO·AEO 보강 블록(FAQ·글 목록 표·안쪽 링크). 기존 토큰만 사용한다. */
+.blog-cat-guide { padding: 26px 0 6px; border-top: 1px solid var(--line, #dde3ea); }
+.blog-cat-guide h2 { margin: 0 0 8px; font-size: 18px; color: var(--fg, #0b1220); }
+.blog-cat-guide__lead { margin: 0 0 18px; color: var(--muted); font-size: 13px; line-height: 1.85; }
+.blog-cat-guide__faq { display: grid; gap: 16px; }
+.blog-cat-guide__faq h3 { margin: 0 0 6px; font-size: 15.5px; line-height: 1.55; color: var(--fg, #0b1220); }
+.blog-cat-guide__faq p { margin: 0; color: var(--muted); font-size: 13px; line-height: 1.85; }
+.blog-cat-guide__table-wrap { margin: 20px 0 0; overflow-x: auto; border: 1px solid var(--line, #dde3ea); border-radius: 12px; }
+.blog-cat-guide__table { width: 100%; border-collapse: collapse; font-size: 12.5px; line-height: 1.6; }
+.blog-cat-guide__table caption { padding: 10px 12px; color: var(--muted); font-size: 12px; font-weight: 800; text-align: left; border-bottom: 1px solid var(--line, #dde3ea); }
+.blog-cat-guide__table th, .blog-cat-guide__table td { padding: 9px 12px; border-bottom: 1px solid var(--line, #dde3ea); text-align: left; vertical-align: top; }
+.blog-cat-guide__table thead th { font-size: 11.5px; letter-spacing: .02em; white-space: nowrap; }
+.blog-cat-guide__table tbody tr:last-child td { border-bottom: 0; }
+.blog-cat-guide__table a { color: var(--blue); font-weight: 700; text-decoration: underline; text-underline-offset: 2px; }
+.blog-cat-guide__links { display: flex; flex-wrap: wrap; gap: 8px; margin: 16px 0 0; padding: 0; list-style: none; }
+.blog-cat-guide__links li { margin: 0; }
+.blog-cat-guide__links a { display: inline-flex; padding: 8px 14px; border: 1px solid var(--line, #dde3ea); border-radius: 999px; background: var(--card); color: inherit; font-size: 12.5px; font-weight: 800; text-decoration: none; }
+.blog-cat-guide__links a:hover { border-color: var(--blue); color: var(--blue); }
+.blog-cat-guide__copy { margin: 16px 0 0; color: var(--muted); font-size: 11.5px; }

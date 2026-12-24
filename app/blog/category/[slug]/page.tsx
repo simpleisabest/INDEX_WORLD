@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import { notFound } from "next/navigation";
 import { BlogShell } from "@/components/blog-shell";
+import { BlogCategoryGuide } from "@/components/blog-category-guide";
 import "@/app/blog-categories.css";
 import {
   blogChrome,
@@ -121,6 +122,8 @@ export default async function BlogCategoryPage({ params }: { params: Promise<{ s
             ))}
           </nav>
         </section>
+
+        <BlogCategoryGuide category={category} posts={posts} />
 
         <p className="policy-note">{blogDisclaimer}</p>
       </article>
