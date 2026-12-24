@@ -259,8 +259,8 @@ export const batch13Posts: BlogPost[] = [
                 "href": "https://seo100point.com"
               },
               {
-                "label": "문의 메일 asizio@naver.com",
-                "href": "mailto:asizio@naver.com"
+                "label": "문의 메일 support@indexworld.app",
+                "href": "mailto:support@indexworld.app"
               }
             ]
           },
