@@ -138,7 +138,33 @@ const copy = {
     back: "← INDEX WORLD 홈",
     homeRadar: "홈 레이더 섹션 보기",
     updatedLabel: "자동 수집",
-    navLabel: "레이다 페이지 메뉴",
+    navLabel: "레이더 페이지 메뉴",
+    faqHeading: "인덱스 월드 레이더, 자주 묻는 질문",
+    faqLead: "레이더가 언제, 무엇을, 어떻게 모으는지 아래 질문과 답을 그대로 읽어도 바로 확인할 수 있습니다.",
+    faqs: [
+      {
+        q: "인덱스 월드 레이더는 언제 갱신되나요?",
+        a: "세계은행 World Development Indicators 공개 API를 매일 오전 6시(KST)에 자동으로 수집합니다. 실제 반영 시각은 화면 상단의 마지막 수집 시각에서 확인할 수 있고, 값마다 기준연도를 함께 표시합니다.",
+      },
+      {
+        q: "어떤 지수를 볼 수 있나요?",
+        a: "명목 GDP, 1인당 GDP, 경제성장률, 소비자물가 상승률, 총인구, 기대수명, 인터넷 사용자 비율, 전력 소비 등 18개 지표를 세계와 대한민국 두 기준으로 36개 시계열로 보여 줍니다.",
+      },
+      {
+        q: "이 숫자를 그대로 인용해도 되나요?",
+        a: "레이더 값은 세계은행 공개 API 응답을 원자료 릴리스 날짜와 CC BY 4.0 라이선스 표기와 함께 그대로 기록한 것입니다. 인용할 때는 기준연도와 출처(World Bank, WDI)를 함께 밝혀 주십시오.",
+      },
+    ],
+    howTo: {
+      name: "인덱스 월드 레이더에서 지표 읽는 방법",
+      description: "카테고리를 고르고, 기준연도와 세계·대한민국 값을 비교한 뒤, 원자료 출처를 확인하는 3단계입니다.",
+      steps: [
+        { name: "카테고리 고르기", text: "경제·주택·금리·물가·환율·인구·고용 중 관심 있는 지수 카테고리를 누릅니다." },
+        { name: "값 비교하기", text: "같은 행의 세계와 대한민국 값, 기준연도, 전년 대비 변화를 나란히 봅니다." },
+        { name: "출처 확인하기", text: "원자료 출처 링크에서 세계은행 World Development Indicators 페이지와 라이선스를 확인합니다." },
+      ],
+    },
+    copyright: "INDEX WORLD · 비자이토(BIZAITO)",
   },
   en: {
     eyebrow: "INDEX WORLD RADAR · WORLD BANK WDI",
@@ -168,6 +194,32 @@ const copy = {
     homeRadar: "Open the radar section on the home page",
     updatedLabel: "Auto-collected",
     navLabel: "Radar page menu",
+    faqHeading: "Index World Radar: frequently asked questions",
+    faqLead: "The answers below explain when the radar updates, what it collects and how to cite a reading.",
+    faqs: [
+      {
+        q: "How often does the Index World Radar update?",
+        a: "Official World Bank World Development Indicators are collected automatically every day at 06:00 KST. The exact time appears as the last-collected stamp at the top of this page, and every value keeps its own reference year.",
+      },
+      {
+        q: "Which indices are on the radar?",
+        a: "Eighteen indicators such as GDP, GDP per capita, GDP growth, consumer price inflation, total population, life expectancy, internet users and electricity use are shown for the world and the Republic of Korea as 36 series.",
+      },
+      {
+        q: "Can I cite these numbers?",
+        a: "Radar readings record the public World Bank API response exactly as returned, with the source release date and CC BY 4.0 licence. When citing, state the reference year and credit the World Bank World Development Indicators.",
+      },
+    ],
+    howTo: {
+      name: "How to read the Index World Radar",
+      description: "Pick a category, compare the world and Korea values with their reference year, then check the original source in three steps.",
+      steps: [
+        { name: "Choose a category", text: "Select one of the seven index categories: economy, housing, interest rates, prices, exchange rates, population or employment." },
+        { name: "Compare the values", text: "On the same row, read the world value, the Republic of Korea value, the reference year and the year-on-year change side by side." },
+        { name: "Check the source", text: "Open the source dataset link to confirm the World Bank World Development Indicators page and licence." },
+      ],
+    },
+    copyright: "INDEX WORLD · BIZAITO",
   },
 } as const;
 
@@ -201,9 +253,36 @@ function formatCollected(iso: string, lang: RadarLang) {
 export function radarDirectoryJsonLd(lang: RadarLang) {
   const url = `https://indexworld.app/${lang}/radar/`;
   const isKo = lang === "ko";
+  const text = copy[lang];
   return {
     "@context": "https://schema.org",
     "@graph": [
+      {
+        "@type": "WebApplication",
+        "@id": `${url}#app`,
+        name: isKo ? "INDEX WORLD 레이더" : "INDEX WORLD Radar",
+        url,
+        applicationCategory: "DataApplication",
+        operatingSystem: "Web",
+        inLanguage: isKo ? "ko-KR" : "en-US",
+        description: text.summary,
+        offers: { "@type": "Offer", price: "0", priceCurrency: isKo ? "KRW" : "USD" },
+      },
+      {
+        "@type": "FAQPage",
+        "@id": `${url}#faq`,
+        mainEntity: text.faqs.map((faq) => ({
+          "@type": "Question",
+          name: faq.q,
+          acceptedAnswer: { "@type": "Answer", text: faq.a },
+        })),
+      },
+      {
+        "@type": "HowTo",
+        name: text.howTo.name,
+        description: text.howTo.description,
+        step: text.howTo.steps.map((step) => ({ "@type": "HowToStep", name: step.name, text: step.text })),
+      },
       {
         "@type": "WebPage",
         "@id": `${url}#webpage`,
@@ -361,6 +440,19 @@ export function RadarDirectory({ lang }: { lang: RadarLang }) {
           </p>
         </section>
 
+        <section className="radar-faq" aria-labelledby="radar-faq-heading">
+          <h2 id="radar-faq-heading">{text.faqHeading}</h2>
+          <p>{text.faqLead}</p>
+          <div className="radar-faq__list">
+            {text.faqs.map((faq) => (
+              <div key={faq.q}>
+                <h3>{faq.q}</h3>
+                <p>{faq.a}</p>
+              </div>
+            ))}
+          </div>
+        </section>
+
         <p className="policy-updated">
           {text.updatedLabel} · {formatCollected(snapshot.generated_at, lang)} KST
         </p>
@@ -376,6 +468,7 @@ export function RadarDirectory({ lang }: { lang: RadarLang }) {
         <div>
           <a href={`${basePath}/`}>{text.back}</a>
           <p className="policy-operator">{operatorSummary}</p>
+          <p className="radar-directory__copyright">© {new Date().getFullYear()} {text.copyright}</p>
         </div>
         <div className="policy-contact-links">
           <SupportMail email={operator.supportEmail} />

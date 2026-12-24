@@ -16,6 +16,13 @@ export const metadata: Metadata = {
     siteName: "INDEX WORLD",
     locale: "ko_KR",
     type: "website",
+    images: [{ url: "/og-image.png", width: 1200, height: 630, alt: "인덱스 월드 레이더 — 세상의 모든 지수, 인덱스 월드" }],
+  },
+  twitter: {
+    card: "summary_large_image",
+    title: "인덱스 월드 레이더 | INDEX WORLD",
+    description: "세상의 모든 지수, 인덱스 월드. 세계은행 공식 통계를 매일 자동으로 수집합니다.",
+    images: ["/og-image.png"],
   },
 };
 
