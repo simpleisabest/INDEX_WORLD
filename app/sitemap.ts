@@ -3,6 +3,7 @@ import { verifiedDataRecords } from "@/lib/data/verified-records";
 import { populationObservations } from "@/lib/data/population";
 import { explainers } from "@/lib/content/explainers";
 import { blogPosts, INDEX_CATEGORIES, indexCategoryPath, postPath } from "@/lib/content/blog";
+import radarLatest from "@/data/radar/latest.json";
 
 export const dynamic = "force-static";
 
@@ -25,8 +26,24 @@ function retrievedAt(indicatorIds: string[]) {
 export default function sitemap(): MetadataRoute.Sitemap {
   if ((process.env.NEXT_PUBLIC_BASE_PATH ?? "") === "/preview") return [];
   const latestData = retrievedAt([...verifiedDataRecords.map(record => record.id), "population_total"]);
+  const radarGenerated = new Date((radarLatest as { generated_at: string }).generated_at);
+  const radarModified = Number.isNaN(radarGenerated.getTime()) ? latestData : radarGenerated;
   return [
     { url: `${origin}/`, lastModified: latestData, changeFrequency: "weekly", priority: 1 },
+    {
+      url: `${origin}/ko/radar/`,
+      lastModified: radarModified,
+      changeFrequency: "daily" as const,
+      priority: 0.8,
+      alternates: { languages: { ko: `${origin}/ko/radar/`, en: `${origin}/en/radar/` } },
+    },
+    {
+      url: `${origin}/en/radar/`,
+      lastModified: radarModified,
+      changeFrequency: "daily" as const,
+      priority: 0.8,
+      alternates: { languages: { ko: `${origin}/ko/radar/`, en: `${origin}/en/radar/` } },
+    },
     { url: `${origin}/guides/`, lastModified: editorialRevision, changeFrequency: "monthly", priority: 0.8 },
     { url: `${origin}/blog/`, lastModified: editorialRevision, changeFrequency: "monthly", priority: 0.8 },
     ...INDEX_CATEGORIES.map(category => ({
