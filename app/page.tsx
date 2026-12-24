@@ -1,4 +1,5 @@
 import { PopularDataBlock, ShareBlock } from "@/components/blocks";
+import { KoAeoBlock } from "@/components/ko-aeo-block";
 import { IndexHeader } from "@/components/index-header";
 import { WorldBoard } from "@/components/world-board";
 import { reviewedMolitSeries } from "@/lib/data/verified-molit";
@@ -71,6 +72,7 @@ export default function Home() {
       <DiscoveryBlock />
       <PartnerCta />
       <ShareBlock />
+      <KoAeoBlock />
     </main>
   );
 }
