@@ -83,6 +83,8 @@ export default function RootLayout({ children }: Readonly<{ children: React.Reac
         <LocaleProvider>{children}</LocaleProvider>
         <PixelTracker />
         <ServiceWorkerRegistration />
+        {/* 2026-12-23 — 우측 하단 엠바고 배지(원형 고래 로고 + 2027.01.01 공개 · 이름 숨김). 2027-01-01 00:00 KST 자동 해제 */}
+        <script src="/embargo-badge.js" data-embargo="2027-01-01" defer />
       </body>
     </html>
   );
