@@ -19,7 +19,7 @@ export const familySites = [
 ] as const satisfies readonly { key: string; iconSrc: string; shotSrc: string; url: string; icon: FamilyIcon }[];
 
 export const familyContact = {
-  email: "simpleisabest@gmail.com",
+  email: "support@indexworld.app",
 } as const;
 
 export const familyIcons: Record<FamilyIcon, readonly string[]> = {

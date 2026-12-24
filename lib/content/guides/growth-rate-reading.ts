@@ -230,7 +230,7 @@ export const growthRateReading: BlogPost = {
         "프랜차이즈·청소·에어컨·전국 지점·네트워크 사업자 전용몰 구축",
         "365일 자동 블로그·숏폼 영업 시스템",
         "진단 퍼널·결제·안내를 한 화면으로",
-        "문의: asizio@naver.com"
+        "문의: support@indexworld.app"
       ]
     },
     {

@@ -163,7 +163,7 @@ export const batch10Posts: BlogPost[] = [
               { label: "오토액션 — 매일 검색 유입 글이 자동 발행되는 시스템", href: "https://autoaction.site" },
               { label: "내 사이트 무료 진단 — 100점 만점 점수와 고칠 곳", href: "https://seo100point.com" },
               { label: "당근 모임 ‘AI·ChatGPT·Codex·Claude’", href: "https://www.daangn.com/kr/group/791226/" },
-              { label: "문의 메일 asizio@naver.com", href: "mailto:asizio@naver.com" },
+              { label: "문의 메일 support@indexworld.app", href: "mailto:support@indexworld.app" },
             ],
           },
           {
@@ -361,7 +361,7 @@ export const batch10Posts: BlogPost[] = [
               { label: "오토액션 — 매일 검색 유입 글이 자동 발행되는 시스템", href: "https://autoaction.site" },
               { label: "내 사이트 무료 진단 — 100점 만점 점수와 고칠 곳", href: "https://seo100point.com" },
               { label: "당근 모임 ‘AI·ChatGPT·Codex·Claude’", href: "https://www.daangn.com/kr/group/791226/" },
-              { label: "문의 메일 asizio@naver.com", href: "mailto:asizio@naver.com" },
+              { label: "문의 메일 support@indexworld.app", href: "mailto:support@indexworld.app" },
             ],
           },
           {
@@ -555,7 +555,7 @@ export const batch10Posts: BlogPost[] = [
               { label: "오토액션 — 매일 검색 유입 글이 자동 발행되는 시스템", href: "https://autoaction.site" },
               { label: "내 사이트 무료 진단 — 100점 만점 점수와 고칠 곳", href: "https://seo100point.com" },
               { label: "당근 모임 ‘AI·ChatGPT·Codex·Claude’", href: "https://www.daangn.com/kr/group/791226/" },
-              { label: "문의 메일 asizio@naver.com", href: "mailto:asizio@naver.com" },
+              { label: "문의 메일 support@indexworld.app", href: "mailto:support@indexworld.app" },
             ],
           },
           {
