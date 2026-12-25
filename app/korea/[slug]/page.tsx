@@ -24,7 +24,15 @@ export async function generateMetadata({ params }: { params: Promise<{ slug: str
     title: `${explainer.title.ko} 해설 | INDEX WORLD`,
     description: explainer.description.ko,
     alternates: { canonical: `/korea/${explainer.slug}/` },
-    openGraph: { title: `${explainer.title.ko} 해설`, description: explainer.description.ko, url: `https://indexworld.app/korea/${explainer.slug}/`, type: "article" },
+    openGraph: {
+      title: `${explainer.title.ko} 해설`,
+      description: explainer.description.ko,
+      url: `https://indexworld.app/korea/${explainer.slug}/`,
+      siteName: "INDEX WORLD",
+      locale: "ko_KR",
+      type: "article",
+      images: [{ url: "https://indexworld.app/og-image.png", width: 1200, height: 630, alt: `${explainer.title.ko} 해설 | INDEX WORLD` }],
+    },
   };
 }
 
