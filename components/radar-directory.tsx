@@ -471,6 +471,8 @@ export function RadarDirectory({ lang }: { lang: RadarLang }) {
           <p className="radar-directory__copyright">© {new Date().getFullYear()} {text.copyright}</p>
         </div>
         <div className="policy-contact-links">
+          <a href={`${basePath}/privacy/`}>{isKo ? "개인정보 처리방침" : "Privacy"}</a>
+          <a href={`${basePath}/terms/`}>{isKo ? "이용약관" : "Terms"}</a>
           <SupportMail email={operator.supportEmail} />
           <span className="policy-contact-phone">{operator.phone}</span>
         </div>
