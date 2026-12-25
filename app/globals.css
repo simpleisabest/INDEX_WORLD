@@ -793,8 +793,9 @@ body { background:var(--paper); }
 .policy-content details.explainer-table summary { cursor:pointer; color:var(--blue); font-size:11px; font-weight:700; }
 .explainer-caveats-en { opacity:.8; }
 .explainer-faq div { padding:14px 0; border-top:1px solid var(--line); }
-.explainer-faq dt { font-weight:700; font-size:13px; }
-.explainer-faq dd { margin:7px 0 0; color:var(--muted); font-size:13px; line-height:1.8; }
+.explainer-faq h3 { margin:0; font-weight:700; font-size:13px; }
+.explainer-faq p { margin:7px 0 0; color:var(--muted); font-size:13px; line-height:1.8; }
+.explainer-copyright { margin:20px 0 0; color:var(--muted); font-size:11.5px; }
 .explainer-links { list-style:none; padding:0 !important; }
 .explainer-links li { padding:12px 0; border-top:1px solid var(--line); }
 .explainer-links a { display:block; font-size:13px; font-weight:700; text-decoration:none; }

@@ -94,6 +94,26 @@ export default async function ExplainerPage({ params }: { params: Promise<{ slug
         { "@type": "ListItem", position: 3, name: explainer.title.ko, item: `https://indexworld.app/korea/${explainer.slug}/` },
       ],
     },
+    {
+      "@context": "https://schema.org", "@type": "Service",
+      name: "INDEX WORLD 지표 해설",
+      serviceType: "경제·인구 통계 지표 정의·해설",
+      description: "World Bank WDI 등 공식 통계 지표의 정의·산출 방식·추이를 출처와 기준시점과 함께 설명하는 무료 해설입니다.",
+      url: `https://indexworld.app/korea/${explainer.slug}/`,
+      provider: { "@type": "Organization", name: "INDEX WORLD", url: "https://indexworld.app/" },
+      areaServed: "KR",
+      offers: { "@type": "Offer", price: "0", priceCurrency: "KRW" },
+    },
+    {
+      "@context": "https://schema.org", "@type": "HowTo",
+      name: `${explainer.title.ko} 읽는 순서`,
+      description: `${explainer.title.ko} 지표를 정의·기준시점·실제 값 순서로 확인하는 3단계입니다.`,
+      step: [
+        { "@type": "HowToStep", name: "정의 확인", text: "지표가 무엇을 재는 값인지 정의와 산출 방식에서 먼저 확인합니다." },
+        { "@type": "HowToStep", name: "기준연도·값 비교", text: "표와 차트에서 기준연도와 전년 대비 변화, 최저·최고 시점을 함께 확인합니다." },
+        { "@type": "HowToStep", name: "출처·라이선스 확인", text: "원자료 출처와 기준시점, 라이선스를 확인하고 인용할 때 함께 밝힙니다." },
+      ],
+    },
   ];
 
   return <PolicyPage eyebrow={explainer.eyebrow} title={`${explainer.title.ko} 해설`} summary={explainer.summary.ko} updated={retrievedAt} updatedLabel="데이터 수집일">
@@ -144,7 +164,7 @@ export default async function ExplainerPage({ params }: { params: Promise<{ slug
 
     <section>
       <h2>자주 묻는 질문</h2>
-      <dl className="explainer-faq">{explainer.faq.map(item => <div key={item.question.ko}><dt>{item.question.ko}</dt><dd>{item.answer.ko}</dd></div>)}</dl>
+      <div className="explainer-faq">{explainer.faq.map(item => <div key={item.question.ko}><h3>{item.question.ko}</h3><p>{item.answer.ko}</p></div>)}</div>
     </section>
 
     <section>
@@ -166,5 +186,6 @@ export default async function ExplainerPage({ params }: { params: Promise<{ slug
       <ul className="explainer-links">{related.map(item => <li key={item.slug}><a href={`${basePath}/korea/${item.slug}/`}>{item.title.ko} 해설 →</a><span>{item.description.ko}</span></li>)}</ul>
       <p><a href={`${basePath}/#verified-indicators`}>전체 검증 지표 탐색하기</a> · <a href={`${basePath}/methodology/`}>데이터 방법론</a> · <a href={`${basePath}/contact/`}>오류 제보</a></p>
     </section>
+    <p className="explainer-copyright">© 2026 INDEX WORLD · 비자이토(BIZAITO). 모든 권리는 보호됩니다.</p>
   </PolicyPage>;
 }
