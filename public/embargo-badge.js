@@ -268,9 +268,9 @@
     var wide = (w.innerWidth || 390) >= 1024;
     if (wide) {
       return [
-        { right: "24px", bottom: "68px" },
+        { right: "24px", bottom: "404px" },
         { right: "100px", bottom: "68px" },
-        { left: "288px", bottom: "100px" },
+        { left: "288px", bottom: "60px" },
       ];
     }
     return [
